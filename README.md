@@ -105,3 +105,13 @@ all 187 retained rows. The [individual reduction steps](ressteps/RESULTS.md)
 use vertex permutations, degree-two deletion and forced coincidences.
 The ten counts still allow coincident vertices. Their conversion to the
 injective counts in the paper and the final evaluation remain open.
+
+## The injective heptagon table
+
+For every odd prime, [the two original word counts](distinct/RESULTS.md)
+equal the two published table expressions with injective graph counts.
+The proof excludes coincidences modulo sign on ten graphs. It treats
+the other two graphs by a four-clique argument for primes at least five.
+At three it evaluates the tetrahedron and proves that larger graphs
+have no injective maps. The evaluation of the remaining branch equations
+and the unspecialized formal coefficient calculation are still open.

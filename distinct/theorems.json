@@ -1,0 +1,303 @@
+{
+  "Farey.stepDet": {
+    "unit": "distinct",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "distinct",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Assignments.seedDet": {
+    "unit": "distinct",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3745,
+    "Challenge": 584
+  },
+  "Separate.apart_pairs": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 24,
+    "Solution": 6971,
+    "Challenge": 761
+  },
+  "Separate.apart_normal": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 40,
+    "Solution": 6986,
+    "Challenge": 762
+  },
+  "Separate.agree": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 50,
+    "Solution": 6995,
+    "Challenge": 763
+  },
+  "Separate.unforced": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 55,
+    "Solution": 6999,
+    "Challenge": 764
+  },
+  "Separate.recode": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 67,
+    "Solution": 7010,
+    "Challenge": 765
+  },
+  "Separate.edit_apart": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 81,
+    "Solution": 7023,
+    "Challenge": 766
+  },
+  "Separate.put_apart": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 95,
+    "Solution": 7036,
+    "Challenge": 767
+  },
+  "Separate.erase": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 103,
+    "Solution": 7042,
+    "Challenge": 768
+  },
+  "Separate.branch": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 123,
+    "Solution": 7061,
+    "Challenge": 769
+  },
+  "Separate.start": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 134,
+    "Solution": 7071,
+    "Challenge": 770
+  },
+  "Separate.finish": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 138,
+    "Solution": 7074,
+    "Challenge": 771
+  },
+  "Separate.blocked": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 149,
+    "Solution": 7084,
+    "Challenge": 772
+  },
+  "Separate.conflict": {
+    "unit": "distinct",
+    "source": "distinct/Separate.lean",
+    "line": 159,
+    "Solution": 7093,
+    "Challenge": 773
+  },
+  "DistinctRows.exactB": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 10,
+    "Solution": 7111,
+    "Challenge": 781
+  },
+  "DistinctRows.exactC": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 36,
+    "Solution": 7136,
+    "Challenge": 782
+  },
+  "DistinctRows.exactD": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 52,
+    "Solution": 7151,
+    "Challenge": 783
+  },
+  "DistinctRows.exactE": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 90,
+    "Solution": 7188,
+    "Challenge": 784
+  },
+  "DistinctRows.exactF": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 104,
+    "Solution": 7201,
+    "Challenge": 785
+  },
+  "DistinctRows.exactG": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 206,
+    "Solution": 7302,
+    "Challenge": 786
+  },
+  "DistinctRows.exactH": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 246,
+    "Solution": 7341,
+    "Challenge": 787
+  },
+  "DistinctRows.exactI": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 276,
+    "Solution": 7370,
+    "Challenge": 788
+  },
+  "DistinctRows.exactK": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 432,
+    "Solution": 7525,
+    "Challenge": 789
+  },
+  "DistinctRows.exactL": {
+    "unit": "distinct",
+    "source": "distinct/DistinctRows.lean",
+    "line": 456,
+    "Solution": 7548,
+    "Challenge": 790
+  },
+  "DistinctIndex.stable": {
+    "unit": "distinct",
+    "source": "distinct/DistinctIndex.lean",
+    "line": 16,
+    "Solution": 7648,
+    "Challenge": 804
+  },
+  "DistinctIndex.agree": {
+    "unit": "distinct",
+    "source": "distinct/DistinctIndex.lean",
+    "line": 27,
+    "Solution": 7658,
+    "Challenge": 805
+  },
+  "DistinctIndex.eval": {
+    "unit": "distinct",
+    "source": "distinct/DistinctIndex.lean",
+    "line": 55,
+    "Solution": 7683,
+    "Challenge": 809
+  },
+  "DistinctIndex.from_index": {
+    "unit": "distinct",
+    "source": "distinct/DistinctIndex.lean",
+    "line": 60,
+    "Solution": 7687,
+    "Challenge": 810
+  },
+  "DistinctIndex.from_transversal": {
+    "unit": "distinct",
+    "source": "distinct/DistinctIndex.lean",
+    "line": 67,
+    "Solution": 7693,
+    "Challenge": 811
+  },
+  "SmallIndex.identify": {
+    "unit": "distinct",
+    "source": "distinct/SmallIndex.lean",
+    "line": 10,
+    "Solution": 7706,
+    "Challenge": 822
+  },
+  "SmallIndex.repeated": {
+    "unit": "distinct",
+    "source": "distinct/SmallIndex.lean",
+    "line": 13,
+    "Solution": 7708,
+    "Challenge": 823
+  },
+  "SmallIndex.too_many": {
+    "unit": "distinct",
+    "source": "distinct/SmallIndex.lean",
+    "line": 23,
+    "Solution": 7717,
+    "Challenge": 824
+  },
+  "SmallIndex.character": {
+    "unit": "distinct",
+    "source": "distinct/SmallIndex.lean",
+    "line": 42,
+    "Solution": 7733,
+    "Challenge": 829
+  },
+  "SmallIndex.three": {
+    "unit": "distinct",
+    "source": "distinct/SmallIndex.lean",
+    "line": 72,
+    "Solution": 7760,
+    "Challenge": 830
+  },
+  "SmallIndex.tetra_value": {
+    "unit": "distinct",
+    "source": "distinct/SmallIndex.lean",
+    "line": 81,
+    "Solution": 7768,
+    "Challenge": 831
+  },
+  "SevenTable.exactA": {
+    "unit": "distinct",
+    "source": "distinct/SevenTable.lean",
+    "line": 32,
+    "Solution": 7832,
+    "Challenge": 857
+  },
+  "SevenTable.exactJ": {
+    "unit": "distinct",
+    "source": "distinct/SevenTable.lean",
+    "line": 35,
+    "Solution": 7834,
+    "Challenge": 858
+  },
+  "SevenTable.translate": {
+    "unit": "distinct",
+    "source": "distinct/SevenTable.lean",
+    "line": 38,
+    "Solution": 7836,
+    "Challenge": 859
+  },
+  "SevenTable.regular": {
+    "unit": "distinct",
+    "source": "distinct/SevenTable.lean",
+    "line": 89,
+    "Solution": 7886,
+    "Challenge": 860
+  },
+  "SevenTable.small": {
+    "unit": "distinct",
+    "source": "distinct/SevenTable.lean",
+    "line": 116,
+    "Solution": 7912,
+    "Challenge": 861
+  },
+  "SevenTable.from_words": {
+    "unit": "distinct",
+    "source": "distinct/SevenTable.lean",
+    "line": 122,
+    "Solution": 7917,
+    "Challenge": 862
+  }
+}
