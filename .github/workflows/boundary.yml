@@ -1,0 +1,29 @@
+name: Palomar boundary
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Full frozen proof commit
+        required: true
+        type: string
+      authorization_relationship:
+        description: Author relationship
+        required: true
+        type: choice
+        options:
+          - I am a responsible author or maintainer
+permissions:
+  contents: read
+jobs:
+  check:
+    if: ${{ inputs.commit == github.sha }}
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ inputs.commit }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: friev3boundary01
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"boundary","formalization_metadata_path":"boundary/formalization.yaml","comparator_config_path":"boundary/comparator.json","authorization_relationship":"${{ inputs.authorization_relationship }}"}

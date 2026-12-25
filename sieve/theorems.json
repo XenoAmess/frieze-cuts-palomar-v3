@@ -1,0 +1,303 @@
+{
+  "Farey.stepDet": {
+    "unit": "sieve",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Arcs.backward": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 9,
+    "Solution": 1872,
+    "Challenge": 248
+  },
+  "Arcs.back": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 16,
+    "Solution": 1878,
+    "Challenge": 249
+  },
+  "Arcs.rotate": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 23,
+    "Solution": 1884,
+    "Challenge": 250
+  },
+  "Arcs.complement": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 38,
+    "Solution": 1898,
+    "Challenge": 251
+  },
+  "Arcs.across": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 54,
+    "Solution": 1912,
+    "Challenge": 255
+  },
+  "Arcs.suffix": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 73,
+    "Solution": 1930,
+    "Challenge": 256
+  },
+  "Arcs.undo": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 90,
+    "Solution": 1946,
+    "Challenge": 257
+  },
+  "Arcs.forward": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 100,
+    "Solution": 1955,
+    "Challenge": 258
+  },
+  "Arcs.internal": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 111,
+    "Solution": 1965,
+    "Challenge": 259
+  },
+  "Arcs.canonical": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 132,
+    "Solution": 1984,
+    "Challenge": 262
+  },
+  "Arcs.cut_red": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 162,
+    "Solution": 2012,
+    "Challenge": 266
+  },
+  "Arcs.common_flag": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 166,
+    "Solution": 2015,
+    "Challenge": 267
+  },
+  "Arcs.whole_flag": {
+    "unit": "sieve",
+    "source": "sieve/Arcs.lean",
+    "line": 174,
+    "Solution": 2022,
+    "Challenge": 268
+  },
+  "Labelled.mass": {
+    "unit": "sieve",
+    "source": "sieve/Labelled.lean",
+    "line": 7,
+    "Solution": 2048,
+    "Challenge": 277
+  },
+  "Labelled.eq_total": {
+    "unit": "sieve",
+    "source": "sieve/Labelled.lean",
+    "line": 17,
+    "Solution": 2057,
+    "Challenge": 278
+  },
+  "Labelled.ordinary": {
+    "unit": "sieve",
+    "source": "sieve/Labelled.lean",
+    "line": 25,
+    "Solution": 2063,
+    "Challenge": 281
+  },
+  "Labelled.product": {
+    "unit": "sieve",
+    "source": "sieve/Labelled.lean",
+    "line": 62,
+    "Solution": 2099,
+    "Challenge": 282
+  },
+  "Labelled.obstruction": {
+    "unit": "sieve",
+    "source": "sieve/Labelled.lean",
+    "line": 78,
+    "Solution": 2114,
+    "Challenge": 283
+  },
+  "Anchors.shift_len": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 10,
+    "Solution": 2150,
+    "Challenge": 295
+  },
+  "Anchors.back_shift": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 14,
+    "Solution": 2153,
+    "Challenge": 297
+  },
+  "Anchors.shift_back": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 22,
+    "Solution": 2160,
+    "Challenge": 299
+  },
+  "Anchors.shift_ok": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 34,
+    "Solution": 2171,
+    "Challenge": 300
+  },
+  "Anchors.itinerary": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 46,
+    "Solution": 2181,
+    "Challenge": 305
+  },
+  "Anchors.graph_walk": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 54,
+    "Solution": 2188,
+    "Challenge": 306
+  },
+  "Anchors.injective": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 60,
+    "Solution": 2193,
+    "Challenge": 307
+  },
+  "Anchors.onto": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 66,
+    "Solution": 2198,
+    "Challenge": 308
+  },
+  "Anchors.labelled": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 81,
+    "Solution": 2211,
+    "Challenge": 311
+  },
+  "Anchors.fixed_count": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 111,
+    "Solution": 2238,
+    "Challenge": 317
+  },
+  "Anchors.all_edges": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 128,
+    "Solution": 2253,
+    "Challenge": 320
+  },
+  "Anchors.list_valid": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 134,
+    "Solution": 2258,
+    "Challenge": 321
+  },
+  "Anchors.sieve": {
+    "unit": "sieve",
+    "source": "sieve/Anchors.lean",
+    "line": 139,
+    "Solution": 2262,
+    "Challenge": 322
+  },
+  "Directed.oriented_table": {
+    "unit": "sieve",
+    "source": "sieve/Directed.lean",
+    "line": 12,
+    "Solution": 2293,
+    "Challenge": 335
+  },
+  "Directed.directed": {
+    "unit": "sieve",
+    "source": "sieve/Directed.lean",
+    "line": 21,
+    "Solution": 2300,
+    "Challenge": 338
+  },
+  "Directed.cardinality": {
+    "unit": "sieve",
+    "source": "sieve/Directed.lean",
+    "line": 42,
+    "Solution": 2320,
+    "Challenge": 339
+  },
+  "Directed.enumeration": {
+    "unit": "sieve",
+    "source": "sieve/Directed.lean",
+    "line": 50,
+    "Solution": 2327,
+    "Challenge": 340
+  },
+  "Residues.inverse_exists": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2342,
+    "Challenge": 350
+  },
+  "Residues.cancel": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 45,
+    "Solution": 2376,
+    "Challenge": 353
+  },
+  "Residues.nontrivial": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 49,
+    "Solution": 2379,
+    "Challenge": 354
+  },
+  "Residues.involution": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 56,
+    "Solution": 2385,
+    "Challenge": 355
+  },
+  "Residues.neg_power": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 69,
+    "Solution": 2396,
+    "Challenge": 359
+  },
+  "Residues.edges": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 88,
+    "Solution": 2413,
+    "Challenge": 366
+  },
+  "Residues.normalized": {
+    "unit": "sieve",
+    "source": "sieve/Residues.lean",
+    "line": 111,
+    "Solution": 2435,
+    "Challenge": 368
+  }
+}

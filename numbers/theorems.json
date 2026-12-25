@@ -1,0 +1,198 @@
+{
+  "Farey.stepDet": {
+    "unit": "numbers",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Completion.ends": {
+    "unit": "numbers",
+    "source": "numbers/Completion.lean",
+    "line": 11,
+    "Solution": 1754,
+    "Challenge": 252
+  },
+  "Completion.success": {
+    "unit": "numbers",
+    "source": "numbers/Completion.lean",
+    "line": 22,
+    "Solution": 1764,
+    "Challenge": 253
+  },
+  "Completion.inject": {
+    "unit": "numbers",
+    "source": "numbers/Completion.lean",
+    "line": 30,
+    "Solution": 1771,
+    "Challenge": 254
+  },
+  "Completion.length": {
+    "unit": "numbers",
+    "source": "numbers/Completion.lean",
+    "line": 34,
+    "Solution": 1774,
+    "Challenge": 255
+  },
+  "Completion.bijection": {
+    "unit": "numbers",
+    "source": "numbers/Completion.lean",
+    "line": 41,
+    "Solution": 1779,
+    "Challenge": 259
+  },
+  "Completion.interior": {
+    "unit": "numbers",
+    "source": "numbers/Completion.lean",
+    "line": 66,
+    "Solution": 1803,
+    "Challenge": 260
+  },
+  "Masks.zero": {
+    "unit": "numbers",
+    "source": "numbers/Masks.lean",
+    "line": 11,
+    "Solution": 1820,
+    "Challenge": 272
+  },
+  "Masks.pair_bit": {
+    "unit": "numbers",
+    "source": "numbers/Masks.lean",
+    "line": 19,
+    "Solution": 1827,
+    "Challenge": 273
+  },
+  "Masks.common": {
+    "unit": "numbers",
+    "source": "numbers/Masks.lean",
+    "line": 37,
+    "Solution": 1844,
+    "Challenge": 277
+  },
+  "Census.agree": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 10,
+    "Solution": 1868,
+    "Challenge": 296
+  },
+  "Census.at_middle": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 17,
+    "Solution": 1874,
+    "Challenge": 297
+  },
+  "Census.enumeration": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 29,
+    "Solution": 1885,
+    "Challenge": 298
+  },
+  "Census.recorded": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 36,
+    "Solution": 1891,
+    "Challenge": 299
+  },
+  "Census.clash": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 48,
+    "Solution": 1902,
+    "Challenge": 300
+  },
+  "Census.fibre": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 57,
+    "Solution": 1910,
+    "Challenge": 301
+  },
+  "Census.sum_cast": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 74,
+    "Solution": 1926,
+    "Challenge": 302
+  },
+  "Census.paired": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 79,
+    "Solution": 1930,
+    "Challenge": 303
+  },
+  "Census.certified": {
+    "unit": "numbers",
+    "source": "numbers/Census.lean",
+    "line": 92,
+    "Solution": 1941,
+    "Challenge": 307
+  },
+  "SmallWords.first_two": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 10,
+    "Solution": 1957,
+    "Challenge": 318
+  },
+  "SmallWords.all_obstructed": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 29,
+    "Solution": 1975,
+    "Challenge": 319
+  },
+  "SmallWords.three_five": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 52,
+    "Solution": 1996,
+    "Challenge": 320
+  },
+  "SmallWords.three_six": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 54,
+    "Solution": 1998,
+    "Challenge": 321
+  },
+  "SmallWords.three_seven": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 56,
+    "Solution": 2000,
+    "Challenge": 322
+  },
+  "SmallWords.five_five": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 58,
+    "Solution": 2002,
+    "Challenge": 323
+  },
+  "SmallWords.five_six": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 60,
+    "Solution": 2004,
+    "Challenge": 324
+  },
+  "SmallWords.five_seven": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 62,
+    "Solution": 2006,
+    "Challenge": 325
+  },
+  "SmallWords.mod_ten": {
+    "unit": "numbers",
+    "source": "numbers/SmallWords.lean",
+    "line": 65,
+    "Solution": 2008,
+    "Challenge": 326
+  }
+}

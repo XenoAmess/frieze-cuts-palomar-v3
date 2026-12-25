@@ -1,0 +1,338 @@
+{
+  "Farey.stepDet": {
+    "unit": "extension",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Strata.cart_mem": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 11,
+    "Solution": 992,
+    "Challenge": 168
+  },
+  "Strata.cart_size": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 15,
+    "Solution": 995,
+    "Challenge": 169
+  },
+  "Strata.nodup_map": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 24,
+    "Solution": 1003,
+    "Challenge": 170
+  },
+  "Strata.cart_nd": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 39,
+    "Solution": 1017,
+    "Challenge": 171
+  },
+  "Strata.words_nd": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 57,
+    "Solution": 1033,
+    "Challenge": 175
+  },
+  "Strata.words_mem": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 66,
+    "Solution": 1041,
+    "Challenge": 176
+  },
+  "Strata.sol_mem": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 86,
+    "Solution": 1059,
+    "Challenge": 179
+  },
+  "Strata.sol_nd": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 90,
+    "Solution": 1062,
+    "Challenge": 180
+  },
+  "Strata.cast_nat": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 97,
+    "Solution": 1066,
+    "Challenge": 183
+  },
+  "Strata.lift_red": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 101,
+    "Solution": 1069,
+    "Challenge": 184
+  },
+  "Strata.split_int": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 112,
+    "Solution": 1078,
+    "Challenge": 187
+  },
+  "Strata.cons_eq": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 127,
+    "Solution": 1092,
+    "Challenge": 188
+  },
+  "Strata.split_injective": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 129,
+    "Solution": 1093,
+    "Challenge": 189
+  },
+  "Strata.lifts": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 145,
+    "Solution": 1108,
+    "Challenge": 190
+  },
+  "Strata.crt_perm": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 158,
+    "Solution": 1120,
+    "Challenge": 191
+  },
+  "Strata.cuts_down": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 183,
+    "Solution": 1143,
+    "Challenge": 195
+  },
+  "Strata.count_cart": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 190,
+    "Solution": 1149,
+    "Challenge": 196
+  },
+  "Strata.split_count": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 200,
+    "Solution": 1158,
+    "Challenge": 197
+  },
+  "Strata.projected": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 208,
+    "Solution": 1165,
+    "Challenge": 198
+  },
+  "Strata.reduced_partition": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 215,
+    "Solution": 1171,
+    "Challenge": 199
+  },
+  "Strata.strata": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 235,
+    "Solution": 1190,
+    "Challenge": 200
+  },
+  "Strata.four": {
+    "unit": "extension",
+    "source": "extra/Strata.lean",
+    "line": 275,
+    "Solution": 1227,
+    "Challenge": 210
+  },
+  "Binary.next_paths": {
+    "unit": "extension",
+    "source": "extra/Binary.lean",
+    "line": 17,
+    "Solution": 1264,
+    "Challenge": 232
+  },
+  "Binary.initial": {
+    "unit": "extension",
+    "source": "extra/Binary.lean",
+    "line": 29,
+    "Solution": 1275,
+    "Challenge": 233
+  },
+  "Binary.transitions": {
+    "unit": "extension",
+    "source": "extra/Binary.lean",
+    "line": 37,
+    "Solution": 1282,
+    "Challenge": 234
+  },
+  "Binary.invariant": {
+    "unit": "extension",
+    "source": "extra/Binary.lean",
+    "line": 47,
+    "Solution": 1291,
+    "Challenge": 235
+  },
+  "Binary.binary_count": {
+    "unit": "extension",
+    "source": "extra/Binary.lean",
+    "line": 67,
+    "Solution": 1310,
+    "Challenge": 236
+  },
+  "Diagonals.gaps_mem": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 12,
+    "Solution": 1344,
+    "Challenge": 248
+  },
+  "Diagonals.gaps_nd": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 26,
+    "Solution": 1357,
+    "Challenge": 249
+  },
+  "Diagonals.exact_tests": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 37,
+    "Solution": 1367,
+    "Challenge": 250
+  },
+  "Diagonals.no_repetition": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 48,
+    "Solution": 1377,
+    "Challenge": 251
+  },
+  "Diagonals.gaps_size": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 57,
+    "Solution": 1385,
+    "Challenge": 252
+  },
+  "Diagonals.size": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 67,
+    "Solution": 1394,
+    "Challenge": 253
+  },
+  "Diagonals.power_size": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 82,
+    "Solution": 1408,
+    "Challenge": 254
+  },
+  "Diagonals.subset_spec": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 89,
+    "Solution": 1414,
+    "Challenge": 255
+  },
+  "Diagonals.subsets_nd": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 103,
+    "Solution": 1427,
+    "Challenge": 256
+  },
+  "Diagonals.checks_size": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 118,
+    "Solution": 1440,
+    "Challenge": 258
+  },
+  "Diagonals.short_checks": {
+    "unit": "extension",
+    "source": "extra/Diagonals.lean",
+    "line": 123,
+    "Solution": 1444,
+    "Challenge": 259
+  },
+  "Totals.ok": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 8,
+    "Solution": 1457,
+    "Challenge": 269
+  },
+  "Totals.step_mat": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 13,
+    "Solution": 1461,
+    "Challenge": 270
+  },
+  "Totals.expand": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 23,
+    "Solution": 1469,
+    "Challenge": 275
+  },
+  "Totals.paths_succ": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 38,
+    "Solution": 1482,
+    "Challenge": 278
+  },
+  "Totals.paths_zero": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 44,
+    "Solution": 1487,
+    "Challenge": 279
+  },
+  "Totals.last_step": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 51,
+    "Solution": 1493,
+    "Challenge": 280
+  },
+  "Totals.words_walks": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 66,
+    "Solution": 1507,
+    "Challenge": 281
+  },
+  "Totals.anchored": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 82,
+    "Solution": 1521,
+    "Challenge": 284
+  },
+  "Totals.odd_counts": {
+    "unit": "extension",
+    "source": "extra/Totals.lean",
+    "line": 92,
+    "Solution": 1530,
+    "Challenge": 285
+  }
+}

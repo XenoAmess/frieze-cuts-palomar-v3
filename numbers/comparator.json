@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Farey.stepDet",
+    "Completion.ends",
+    "Completion.success",
+    "Completion.inject",
+    "Completion.length",
+    "Completion.bijection",
+    "Completion.interior",
+    "Masks.zero",
+    "Masks.pair_bit",
+    "Masks.common",
+    "Census.agree",
+    "Census.at_middle",
+    "Census.enumeration",
+    "Census.recorded",
+    "Census.clash",
+    "Census.fibre",
+    "Census.sum_cast",
+    "Census.paired",
+    "Census.certified",
+    "SmallWords.first_two",
+    "SmallWords.all_obstructed",
+    "SmallWords.three_five",
+    "SmallWords.three_six",
+    "SmallWords.three_seven",
+    "SmallWords.five_five",
+    "SmallWords.five_six",
+    "SmallWords.five_seven",
+    "SmallWords.mod_ten"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

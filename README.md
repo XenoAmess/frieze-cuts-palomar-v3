@@ -1,0 +1,50 @@
+# Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime
+
+Jin Xu · [Preprint v3](https://doi.org/10.5281/zenodo.25636225)
+
+These are partial formal proofs for the paper, using Lean 4.37.1 with Std.
+Each project is self-contained. Run `lake build` in the desired subdirectory.
+Challenge gives statement templates with deliberate proof holes.
+All proof bodies are in Solution. The files are independent.
+
+- [General statements](general/RESULTS.md) include the walk and sieve arguments, the local
+  matrix estimates and the algebra of the explicit branch systems.
+- [Boundary evaluations](boundary/RESULTS.md) handle the recorded systems at 3, 5 and 7.
+- [Source locations](theorems.json) refer to files in the preprint supplement.
+
+The six projects check 305 declarations and one auxiliary determinant lemma. They do not amount to a formal
+derivation of all the paper's results. In particular the proofs of pair estimates,
+asymptotic limits and the completeness of the graph-to-polynomial translation rely on
+the paper and its computational supplement. Formal comparison does not certify that
+translation or the correspondence between prose and definitions.
+
+The original Lean code is distributed under the MIT licence. OpenAI Codex was used
+in the research, programming, proof development, statement extraction and writing.
+
+## Additional proofs
+
+The [extension](extension/RESULTS.md) covers additional proofs included in the v3 supplement.
+The additions cover solution counts, CRT strata identities, diagonal enumeration and the
+four-cycle example. The source index in that directory distinguishes new proofs from the
+original modules. The extension does not change the published bundle or the original projects.
+
+## Graph arguments
+
+The [graph project](graph/RESULTS.md) treats proper colourings on quotients,
+transversals of signed vector classes, deletion of vertices of degree at most two,
+partition inversion and injectivity obstructions. The graph enumeration and the
+translation of remaining graphs into branch equations are still separate steps.
+
+## Labelled sieves
+
+The [sieve project](sieve/RESULTS.md) passes from cyclic cuts to unordered labelled
+diagonals and proves the two weighted counting identities at every odd prime.
+The graph counts are represented by closed walk classes grouped by initial edge.
+This does not evaluate all the resulting graph counts or prove the limit laws.
+
+## Counts from matrix words
+
+The [numerical proofs](numbers/RESULTS.md) enumerate middle segments, prove unique
+completion and count compatible profiles with multiplicities. They check the six
+small-prime rows at 3 and 5 directly from the definitions and prove the two
+examples modulo ten. They make no use of the residual graph table.

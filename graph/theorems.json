@@ -1,0 +1,268 @@
+{
+  "Farey.stepDet": {
+    "unit": "graph",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Chromatic.palette": {
+    "unit": "graph",
+    "source": "graph/Chromatic.lean",
+    "line": 12,
+    "Solution": 968,
+    "Challenge": 158
+  },
+  "Chromatic.descent": {
+    "unit": "graph",
+    "source": "graph/Chromatic.lean",
+    "line": 29,
+    "Solution": 983,
+    "Challenge": 169
+  },
+  "Chromatic.chromatic": {
+    "unit": "graph",
+    "source": "graph/Chromatic.lean",
+    "line": 39,
+    "Solution": 992,
+    "Challenge": 170
+  },
+  "Chromatic.contribution": {
+    "unit": "graph",
+    "source": "graph/Chromatic.lean",
+    "line": 108,
+    "Solution": 1059,
+    "Challenge": 173
+  },
+  "Chromatic.loop_zero": {
+    "unit": "graph",
+    "source": "graph/Chromatic.lean",
+    "line": 132,
+    "Solution": 1082,
+    "Challenge": 174
+  },
+  "Delete.same_iff": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 9,
+    "Solution": 1095,
+    "Challenge": 185
+  },
+  "Delete.select_classes": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 12,
+    "Solution": 1097,
+    "Challenge": 186
+  },
+  "Delete.transversal_exists": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 44,
+    "Solution": 1128,
+    "Challenge": 187
+  },
+  "Delete.sym_edge": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 67,
+    "Solution": 1150,
+    "Challenge": 188
+  },
+  "Delete.sym_line": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 71,
+    "Solution": 1153,
+    "Challenge": 189
+  },
+  "Delete.adj_inv": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 77,
+    "Solution": 1157,
+    "Challenge": 191
+  },
+  "Delete.line_inv": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 81,
+    "Solution": 1160,
+    "Challenge": 192
+  },
+  "Delete.measure": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 88,
+    "Solution": 1166,
+    "Challenge": 193
+  },
+  "Delete.degree": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 107,
+    "Solution": 1184,
+    "Challenge": 194
+  },
+  "Delete.twice": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 112,
+    "Solution": 1188,
+    "Challenge": 195
+  },
+  "Delete.sizes": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 122,
+    "Solution": 1197,
+    "Challenge": 196
+  },
+  "Delete.parallel": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 153,
+    "Solution": 1227,
+    "Challenge": 201
+  },
+  "Delete.two_lines": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 166,
+    "Solution": 1239,
+    "Challenge": 202
+  },
+  "Delete.deletion": {
+    "unit": "graph",
+    "source": "graph/Delete.lean",
+    "line": 180,
+    "Solution": 1252,
+    "Challenge": 204
+  },
+  "Mobius.factor": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 30,
+    "Solution": 1322,
+    "Challenge": 250
+  },
+  "Mobius.singleton": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 36,
+    "Solution": 1327,
+    "Challenge": 251
+  },
+  "Mobius.insertion": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 41,
+    "Solution": 1331,
+    "Challenge": 252
+  },
+  "Mobius.flatten": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 78,
+    "Solution": 1367,
+    "Challenge": 253
+  },
+  "Mobius.canonical": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 94,
+    "Solution": 1382,
+    "Challenge": 254
+  },
+  "Mobius.remove_fresh": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 110,
+    "Solution": 1396,
+    "Challenge": 257
+  },
+  "Mobius.parent": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 119,
+    "Solution": 1404,
+    "Challenge": 258
+  },
+  "Mobius.child_nd": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 139,
+    "Solution": 1423,
+    "Challenge": 259
+  },
+  "Mobius.partitions_nd": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 154,
+    "Solution": 1437,
+    "Challenge": 260
+  },
+  "Mobius.attached": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 182,
+    "Solution": 1464,
+    "Challenge": 261
+  },
+  "Mobius.flat_total": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 198,
+    "Solution": 1479,
+    "Challenge": 262
+  },
+  "Mobius.sum_congr": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 206,
+    "Solution": 1486,
+    "Challenge": 263
+  },
+  "Mobius.recurrence": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 213,
+    "Solution": 1492,
+    "Challenge": 264
+  },
+  "Mobius.inversion": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 228,
+    "Solution": 1506,
+    "Challenge": 265
+  },
+  "Mobius.by_partition": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 252,
+    "Solution": 1529,
+    "Challenge": 266
+  },
+  "Mobius.quotient_maps": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 264,
+    "Solution": 1539,
+    "Challenge": 268
+  },
+  "Mobius.common_parallel": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 285,
+    "Solution": 1558,
+    "Challenge": 271
+  },
+  "Mobius.three_common": {
+    "unit": "graph",
+    "source": "graph/Mobius.lean",
+    "line": 293,
+    "Solution": 1565,
+    "Challenge": 272
+  }
+}
