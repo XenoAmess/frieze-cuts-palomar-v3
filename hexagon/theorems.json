@@ -1,0 +1,968 @@
+{
+  "Farey.stepDet": {
+    "unit": "hexagon",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "hexagon",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Embeddings.symm": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 15,
+    "Solution": 2545,
+    "Challenge": 355
+  },
+  "Embeddings.compose": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 20,
+    "Solution": 2549,
+    "Challenge": 356
+  },
+  "Embeddings.swap_edge": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 25,
+    "Solution": 2553,
+    "Challenge": 357
+  },
+  "Embeddings.keep": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 28,
+    "Solution": 2555,
+    "Challenge": 358
+  },
+  "Embeddings.border": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 38,
+    "Solution": 2563,
+    "Challenge": 361
+  },
+  "Embeddings.canonical": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 52,
+    "Solution": 2573,
+    "Challenge": 368
+  },
+  "Embeddings.evaluate": {
+    "unit": "hexagon",
+    "source": "hexagon/Embeddings.lean",
+    "line": 75,
+    "Solution": 2594,
+    "Challenge": 371
+  },
+  "WalkIndex.step_pos": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 9,
+    "Solution": 2607,
+    "Challenge": 381
+  },
+  "WalkIndex.reading": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 12,
+    "Solution": 2609,
+    "Challenge": 382
+  },
+  "WalkIndex.walk_edges": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 24,
+    "Solution": 2620,
+    "Challenge": 383
+  },
+  "WalkIndex.closed_ends": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 40,
+    "Solution": 2635,
+    "Challenge": 384
+  },
+  "WalkIndex.cycle_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 46,
+    "Solution": 2640,
+    "Challenge": 385
+  },
+  "WalkIndex.chord": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 59,
+    "Solution": 2652,
+    "Challenge": 386
+  },
+  "WalkIndex.chord_list": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 70,
+    "Solution": 2662,
+    "Challenge": 387
+  },
+  "WalkIndex.append_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 78,
+    "Solution": 2669,
+    "Challenge": 388
+  },
+  "WalkIndex.bounded": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 82,
+    "Solution": 2672,
+    "Challenge": 389
+  },
+  "WalkIndex.copy": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 88,
+    "Solution": 2677,
+    "Challenge": 390
+  },
+  "WalkIndex.equiv_iff": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 94,
+    "Solution": 2682,
+    "Challenge": 391
+  },
+  "WalkIndex.matching": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkIndex.lean",
+    "line": 110,
+    "Solution": 2697,
+    "Challenge": 392
+  },
+  "WalkCover.tour_length": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 13,
+    "Solution": 2729,
+    "Challenge": 405
+  },
+  "WalkCover.place": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 15,
+    "Solution": 2730,
+    "Challenge": 406
+  },
+  "WalkCover.inside": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 27,
+    "Solution": 2741,
+    "Challenge": 407
+  },
+  "WalkCover.closed_tour": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 33,
+    "Solution": 2746,
+    "Challenge": 408
+  },
+  "WalkCover.recover_word": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 60,
+    "Solution": 2772,
+    "Challenge": 409
+  },
+  "WalkCover.nonzero": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 83,
+    "Solution": 2794,
+    "Challenge": 410
+  },
+  "WalkCover.cycle_live": {
+    "unit": "hexagon",
+    "source": "hexagon/WalkCover.lean",
+    "line": 96,
+    "Solution": 2806,
+    "Challenge": 411
+  },
+  "GraphMass.restrict": {
+    "unit": "hexagon",
+    "source": "hexagon/GraphMass.lean",
+    "line": 16,
+    "Solution": 2829,
+    "Challenge": 427
+  },
+  "GraphMass.mass_one": {
+    "unit": "hexagon",
+    "source": "hexagon/GraphMass.lean",
+    "line": 27,
+    "Solution": 2839,
+    "Challenge": 428
+  },
+  "GraphMass.realize": {
+    "unit": "hexagon",
+    "source": "hexagon/GraphMass.lean",
+    "line": 65,
+    "Solution": 2876,
+    "Challenge": 429
+  },
+  "GraphMass.index_odd": {
+    "unit": "hexagon",
+    "source": "hexagon/GraphMass.lean",
+    "line": 84,
+    "Solution": 2894,
+    "Challenge": 430
+  },
+  "GraphMass.index_two": {
+    "unit": "hexagon",
+    "source": "hexagon/GraphMass.lean",
+    "line": 96,
+    "Solution": 2904,
+    "Challenge": 433
+  },
+  "GraphMass.by_edges": {
+    "unit": "hexagon",
+    "source": "hexagon/GraphMass.lean",
+    "line": 113,
+    "Solution": 2920,
+    "Challenge": 434
+  },
+  "Relabel.image": {
+    "unit": "hexagon",
+    "source": "hexagon/Relabel.lean",
+    "line": 15,
+    "Solution": 2936,
+    "Challenge": 448
+  },
+  "Relabel.rename_index": {
+    "unit": "hexagon",
+    "source": "hexagon/Relabel.lean",
+    "line": 30,
+    "Solution": 2950,
+    "Challenge": 449
+  },
+  "Relabel.rename": {
+    "unit": "hexagon",
+    "source": "hexagon/Relabel.lean",
+    "line": 59,
+    "Solution": 2978,
+    "Challenge": 450
+  },
+  "Relabel.cycle_within": {
+    "unit": "hexagon",
+    "source": "hexagon/Relabel.lean",
+    "line": 65,
+    "Solution": 2983,
+    "Challenge": 451
+  },
+  "Relabel.transport": {
+    "unit": "hexagon",
+    "source": "hexagon/Relabel.lean",
+    "line": 85,
+    "Solution": 3000,
+    "Challenge": 459
+  },
+  "Batches.valid": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 15,
+    "Solution": 3018,
+    "Challenge": 473
+  },
+  "Batches.admissible": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 24,
+    "Solution": 3026,
+    "Challenge": 474
+  },
+  "Batches.binary_exact": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 37,
+    "Solution": 3036,
+    "Challenge": 483
+  },
+  "Batches.compatible_exact": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 50,
+    "Solution": 3048,
+    "Challenge": 484
+  },
+  "Batches.member": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 85,
+    "Solution": 3079,
+    "Challenge": 502
+  },
+  "Batches.bijective": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 93,
+    "Solution": 3086,
+    "Challenge": 503
+  },
+  "Batches.coverage": {
+    "unit": "hexagon",
+    "source": "hexagon/Batches.lean",
+    "line": 108,
+    "Solution": 3100,
+    "Challenge": 504
+  },
+  "Weights.tested": {
+    "unit": "hexagon",
+    "source": "hexagon/Weights.lean",
+    "line": 7,
+    "Solution": 3114,
+    "Challenge": 513
+  },
+  "Weights.block": {
+    "unit": "hexagon",
+    "source": "hexagon/Weights.lean",
+    "line": 25,
+    "Solution": 3129,
+    "Challenge": 523
+  },
+  "Weights.empty": {
+    "unit": "hexagon",
+    "source": "hexagon/Weights.lean",
+    "line": 59,
+    "Solution": 3162,
+    "Challenge": 524
+  },
+  "Weights.collect": {
+    "unit": "hexagon",
+    "source": "hexagon/Weights.lean",
+    "line": 68,
+    "Solution": 3169,
+    "Challenge": 527
+  },
+  "Weights.original": {
+    "unit": "hexagon",
+    "source": "hexagon/Weights.lean",
+    "line": 87,
+    "Solution": 3187,
+    "Challenge": 528
+  },
+  "HexData.row0_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 54,
+    "Solution": 3258,
+    "Challenge": 583
+  },
+  "HexData.row1_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 55,
+    "Solution": 3259,
+    "Challenge": 584
+  },
+  "HexData.row2_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 56,
+    "Solution": 3260,
+    "Challenge": 585
+  },
+  "HexData.row3_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 57,
+    "Solution": 3261,
+    "Challenge": 586
+  },
+  "HexData.row4_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 58,
+    "Solution": 3262,
+    "Challenge": 587
+  },
+  "HexData.row5_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 59,
+    "Solution": 3263,
+    "Challenge": 588
+  },
+  "HexData.row6_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 60,
+    "Solution": 3264,
+    "Challenge": 589
+  },
+  "HexData.row7_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 61,
+    "Solution": 3265,
+    "Challenge": 590
+  },
+  "HexData.row8_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 62,
+    "Solution": 3266,
+    "Challenge": 591
+  },
+  "HexData.row9_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 63,
+    "Solution": 3267,
+    "Challenge": 592
+  },
+  "HexData.row10_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 64,
+    "Solution": 3268,
+    "Challenge": 593
+  },
+  "HexData.row11_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 65,
+    "Solution": 3269,
+    "Challenge": 594
+  },
+  "HexData.row12_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 66,
+    "Solution": 3270,
+    "Challenge": 595
+  },
+  "HexData.row13_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 67,
+    "Solution": 3271,
+    "Challenge": 596
+  },
+  "HexData.row14_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 68,
+    "Solution": 3272,
+    "Challenge": 597
+  },
+  "HexData.row15_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 69,
+    "Solution": 3273,
+    "Challenge": 598
+  },
+  "HexData.row16_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 70,
+    "Solution": 3274,
+    "Challenge": 599
+  },
+  "HexData.row17_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 71,
+    "Solution": 3275,
+    "Challenge": 600
+  },
+  "HexData.row18_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 72,
+    "Solution": 3276,
+    "Challenge": 601
+  },
+  "HexData.row19_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 73,
+    "Solution": 3277,
+    "Challenge": 602
+  },
+  "HexData.row20_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 74,
+    "Solution": 3278,
+    "Challenge": 603
+  },
+  "HexData.row21_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 75,
+    "Solution": 3279,
+    "Challenge": 604
+  },
+  "HexData.row22_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 76,
+    "Solution": 3280,
+    "Challenge": 605
+  },
+  "HexData.row23_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 77,
+    "Solution": 3281,
+    "Challenge": 606
+  },
+  "HexData.row24_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 78,
+    "Solution": 3282,
+    "Challenge": 607
+  },
+  "HexData.row25_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 79,
+    "Solution": 3283,
+    "Challenge": 608
+  },
+  "HexData.row26_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 80,
+    "Solution": 3284,
+    "Challenge": 609
+  },
+  "HexData.row27_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 81,
+    "Solution": 3285,
+    "Challenge": 610
+  },
+  "HexData.row28_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 82,
+    "Solution": 3286,
+    "Challenge": 611
+  },
+  "HexData.row29_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 83,
+    "Solution": 3287,
+    "Challenge": 612
+  },
+  "HexData.row30_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 84,
+    "Solution": 3288,
+    "Challenge": 613
+  },
+  "HexData.row31_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 85,
+    "Solution": 3289,
+    "Challenge": 614
+  },
+  "HexData.row32_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 86,
+    "Solution": 3290,
+    "Challenge": 615
+  },
+  "HexData.row33_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 87,
+    "Solution": 3291,
+    "Challenge": 616
+  },
+  "HexData.row34_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 88,
+    "Solution": 3292,
+    "Challenge": 617
+  },
+  "HexData.row35_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 89,
+    "Solution": 3293,
+    "Challenge": 618
+  },
+  "HexData.row36_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 90,
+    "Solution": 3294,
+    "Challenge": 619
+  },
+  "HexData.row37_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 91,
+    "Solution": 3295,
+    "Challenge": 620
+  },
+  "HexData.row38_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 92,
+    "Solution": 3296,
+    "Challenge": 621
+  },
+  "HexData.row39_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 93,
+    "Solution": 3297,
+    "Challenge": 622
+  },
+  "HexData.row40_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 94,
+    "Solution": 3298,
+    "Challenge": 623
+  },
+  "HexData.row41_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 95,
+    "Solution": 3299,
+    "Challenge": 624
+  },
+  "HexData.row42_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 96,
+    "Solution": 3300,
+    "Challenge": 625
+  },
+  "HexData.row43_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 97,
+    "Solution": 3301,
+    "Challenge": 626
+  },
+  "HexData.row44_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 98,
+    "Solution": 3302,
+    "Challenge": 627
+  },
+  "HexData.row45_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 99,
+    "Solution": 3303,
+    "Challenge": 628
+  },
+  "HexData.row46_ok": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 100,
+    "Solution": 3304,
+    "Challenge": 629
+  },
+  "HexData.checked": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 102,
+    "Solution": 3306,
+    "Challenge": 631
+  },
+  "HexData.first": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 105,
+    "Solution": 3308,
+    "Challenge": 632
+  },
+  "HexData.size": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 106,
+    "Solution": 3309,
+    "Challenge": 633
+  },
+  "HexData.distinct": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 107,
+    "Solution": 3310,
+    "Challenge": 634
+  },
+  "HexData.complete": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 108,
+    "Solution": 3311,
+    "Challenge": 635
+  },
+  "HexData.raw": {
+    "unit": "hexagon",
+    "source": "hexagon/HexData.lean",
+    "line": 109,
+    "Solution": 3312,
+    "Challenge": 636
+  },
+  "HexRows.positions": {
+    "unit": "hexagon",
+    "source": "hexagon/HexRows.lean",
+    "line": 7,
+    "Solution": 3320,
+    "Challenge": 644
+  },
+  "HexRows.labelled": {
+    "unit": "hexagon",
+    "source": "hexagon/HexRows.lean",
+    "line": 11,
+    "Solution": 3323,
+    "Challenge": 645
+  },
+  "HexRows.representatives": {
+    "unit": "hexagon",
+    "source": "hexagon/HexRows.lean",
+    "line": 16,
+    "Solution": 3327,
+    "Challenge": 646
+  },
+  "HexRows.normalized": {
+    "unit": "hexagon",
+    "source": "hexagon/HexRows.lean",
+    "line": 30,
+    "Solution": 3340,
+    "Challenge": 647
+  },
+  "HexRows.counts": {
+    "unit": "hexagon",
+    "source": "hexagon/HexRows.lean",
+    "line": 36,
+    "Solution": 3345,
+    "Challenge": 648
+  },
+  "Wheel.initial": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 27,
+    "Solution": 3373,
+    "Challenge": 671
+  },
+  "Wheel.normal": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 30,
+    "Solution": 3375,
+    "Challenge": 672
+  },
+  "Wheel.difference": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 34,
+    "Solution": 3378,
+    "Challenge": 673
+  },
+  "Wheel.represented": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 40,
+    "Solution": 3383,
+    "Challenge": 674
+  },
+  "Wheel.unique": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 52,
+    "Solution": 3394,
+    "Challenge": 675
+  },
+  "Wheel.one_to_one": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 62,
+    "Solution": 3403,
+    "Challenge": 676
+  },
+  "Wheel.formula": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 70,
+    "Solution": 3410,
+    "Challenge": 677
+  },
+  "Wheel.complete": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 82,
+    "Solution": 3421,
+    "Challenge": 678
+  },
+  "Wheel.injection": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 113,
+    "Solution": 3450,
+    "Challenge": 681
+  },
+  "Wheel.criterion": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 125,
+    "Solution": 3460,
+    "Challenge": 682
+  },
+  "Wheel.invariant": {
+    "unit": "hexagon",
+    "source": "hexagon/Wheel.lean",
+    "line": 131,
+    "Solution": 3465,
+    "Challenge": 683
+  },
+  "WheelSteps.sample": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelSteps.lean",
+    "line": 22,
+    "Solution": 3490,
+    "Challenge": 702
+  },
+  "WheelSteps.no_dup": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelSteps.lean",
+    "line": 35,
+    "Solution": 3502,
+    "Challenge": 703
+  },
+  "WheelSteps.excluded": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelSteps.lean",
+    "line": 50,
+    "Solution": 3516,
+    "Challenge": 704
+  },
+  "WheelSteps.three": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelSteps.lean",
+    "line": 76,
+    "Solution": 3540,
+    "Challenge": 707
+  },
+  "WheelSteps.five": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelSteps.lean",
+    "line": 77,
+    "Solution": 3541,
+    "Challenge": 708
+  },
+  "WheelSteps.values": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelSteps.lean",
+    "line": 78,
+    "Solution": 3542,
+    "Challenge": 709
+  },
+  "WheelMass.weight": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelMass.lean",
+    "line": 10,
+    "Solution": 3561,
+    "Challenge": 719
+  },
+  "WheelMass.unique_mass": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelMass.lean",
+    "line": 19,
+    "Solution": 3569,
+    "Challenge": 720
+  },
+  "WheelMass.wheel_index": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelMass.lean",
+    "line": 52,
+    "Solution": 3601,
+    "Challenge": 721
+  },
+  "WheelMass.unchanged": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelMass.lean",
+    "line": 77,
+    "Solution": 3625,
+    "Challenge": 722
+  },
+  "WheelMass.scale_right": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelMass.lean",
+    "line": 103,
+    "Solution": 3650,
+    "Challenge": 723
+  },
+  "WheelMass.independent": {
+    "unit": "hexagon",
+    "source": "hexagon/WheelMass.lean",
+    "line": 108,
+    "Solution": 3654,
+    "Challenge": 724
+  },
+  "HexTerminal.row_is_wheel": {
+    "unit": "hexagon",
+    "source": "hexagon/HexTerminal.lean",
+    "line": 8,
+    "Solution": 3687,
+    "Challenge": 733
+  },
+  "HexTerminal.wheel_value": {
+    "unit": "hexagon",
+    "source": "hexagon/HexTerminal.lean",
+    "line": 11,
+    "Solution": 3689,
+    "Challenge": 734
+  },
+  "HexTerminal.coded_E": {
+    "unit": "hexagon",
+    "source": "hexagon/HexTerminal.lean",
+    "line": 29,
+    "Solution": 3706,
+    "Challenge": 735
+  },
+  "HexTerminal.remove": {
+    "unit": "hexagon",
+    "source": "hexagon/HexTerminal.lean",
+    "line": 40,
+    "Solution": 3715,
+    "Challenge": 737
+  },
+  "HexTerminal.split": {
+    "unit": "hexagon",
+    "source": "hexagon/HexTerminal.lean",
+    "line": 46,
+    "Solution": 3720,
+    "Challenge": 738
+  },
+  "HexTerminal.from_words": {
+    "unit": "hexagon",
+    "source": "hexagon/HexTerminal.lean",
+    "line": 53,
+    "Solution": 3726,
+    "Challenge": 739
+  }
+}

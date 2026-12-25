@@ -62,3 +62,11 @@ The [prism proofs](prism/RESULTS.md) derive the contribution of the triangular
 prism to each length-six sieve. They prove the placement count for every
 oriented base edge, the exceptional cases, and the coefficients 3 and 27
 starting with the labelled words. The rest of each sum is kept explicit.
+
+## Hexagon weights
+
+The [hexagon proofs](hexagon/RESULTS.md) start with the two counts of matrix
+words. They check both weights for each of 47 graph representatives and
+account for every nonempty subset of the nine diagonals exactly once. The
+five-spoke wheel is evaluated with and without injectivity at all odd primes.
+The other 46 terms remain in the sum. The prism is studied separately above.
