@@ -79,3 +79,12 @@ SixWords.original includes the two exceptional primes. The proof uses
 the prism and the wheel evaluations, sums the other 45 rows by [vertex
 deletion and identification](sixsteps/RESULTS.md), and proves the normalization by ordered edges.
 The length-seven and asymptotic questions are outside this comparison.
+
+## Heptagon weights
+
+The [length-seven proofs](heptagon/RESULTS.md) start from the two filters
+on matrix words at any odd prime. They check both integer weights on 382
+graphs using the 21 binary solutions and the labelled diagonal sets. Rotations
+and reflections transport witnesses, and a permutation proof accounts for
+all 16,383 nonempty sets exactly once. The two sums in HeptRows.counts still
+contain graph counts. Their evaluation remains open.

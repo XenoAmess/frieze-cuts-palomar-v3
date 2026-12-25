@@ -1,0 +1,233 @@
+{
+  "Farey.stepDet": {
+    "unit": "heptagon",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "heptagon",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "CutBits.stable": {
+    "unit": "heptagon",
+    "source": "heptagon/CutBits.lean",
+    "line": 5,
+    "Solution": 3208,
+    "Challenge": 480
+  },
+  "CutBits.enumeration": {
+    "unit": "heptagon",
+    "source": "heptagon/CutBits.lean",
+    "line": 13,
+    "Solution": 3215,
+    "Challenge": 481
+  },
+  "CutBits.indexed": {
+    "unit": "heptagon",
+    "source": "heptagon/CutBits.lean",
+    "line": 38,
+    "Solution": 3237,
+    "Challenge": 486
+  },
+  "CutBits.seven": {
+    "unit": "heptagon",
+    "source": "heptagon/CutBits.lean",
+    "line": 47,
+    "Solution": 3245,
+    "Challenge": 487
+  },
+  "Motions.verified": {
+    "unit": "heptagon",
+    "source": "heptagon/Motions.lean",
+    "line": 43,
+    "Solution": 3286,
+    "Challenge": 525
+  },
+  "Motions.bit": {
+    "unit": "heptagon",
+    "source": "heptagon/Motions.lean",
+    "line": 45,
+    "Solution": 3287,
+    "Challenge": 526
+  },
+  "Motions.permute": {
+    "unit": "heptagon",
+    "source": "heptagon/Motions.lean",
+    "line": 58,
+    "Solution": 3299,
+    "Challenge": 527
+  },
+  "Motions.sends": {
+    "unit": "heptagon",
+    "source": "heptagon/Motions.lean",
+    "line": 71,
+    "Solution": 3311,
+    "Challenge": 528
+  },
+  "CarrySeven.read_lookup": {
+    "unit": "heptagon",
+    "source": "heptagon/CarrySeven.lean",
+    "line": 7,
+    "Solution": 3326,
+    "Challenge": 536
+  },
+  "CarrySeven.followed": {
+    "unit": "heptagon",
+    "source": "heptagon/CarrySeven.lean",
+    "line": 11,
+    "Solution": 3329,
+    "Challenge": 537
+  },
+  "CarrySeven.passes": {
+    "unit": "heptagon",
+    "source": "heptagon/CarrySeven.lean",
+    "line": 22,
+    "Solution": 3338,
+    "Challenge": 540
+  },
+  "CarrySeven.preserves": {
+    "unit": "heptagon",
+    "source": "heptagon/CarrySeven.lean",
+    "line": 58,
+    "Solution": 3373,
+    "Challenge": 541
+  },
+  "SevenPack.labels": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 24,
+    "Solution": 3402,
+    "Challenge": 561
+  },
+  "SevenPack.length": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 30,
+    "Solution": 3406,
+    "Challenge": 563
+  },
+  "SevenPack.valid_group": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 42,
+    "Solution": 3416,
+    "Challenge": 572
+  },
+  "SevenPack.certified": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 55,
+    "Solution": 3428,
+    "Challenge": 573
+  },
+  "SevenPack.join_mask": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 75,
+    "Solution": 3446,
+    "Challenge": 578
+  },
+  "SevenPack.collected": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 80,
+    "Solution": 3450,
+    "Challenge": 579
+  },
+  "SevenPack.expanded": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 88,
+    "Solution": 3457,
+    "Challenge": 580
+  },
+  "SevenPack.all_pass": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenPack.lean",
+    "line": 91,
+    "Solution": 3459,
+    "Challenge": 581
+  },
+  "SevenData.first": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenData.lean",
+    "line": 176,
+    "Solution": 3641,
+    "Challenge": 633
+  },
+  "SevenData.checked": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenData.lean",
+    "line": 178,
+    "Solution": 3642,
+    "Challenge": 634
+  },
+  "SevenData.size": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenData.lean",
+    "line": 183,
+    "Solution": 3646,
+    "Challenge": 635
+  },
+  "SevenData.complete": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenData.lean",
+    "line": 197,
+    "Solution": 3658,
+    "Challenge": 636
+  },
+  "SevenData.distinct": {
+    "unit": "heptagon",
+    "source": "heptagon/SevenData.lean",
+    "line": 202,
+    "Solution": 3662,
+    "Challenge": 637
+  },
+  "HeptRows.distinct_graphs": {
+    "unit": "heptagon",
+    "source": "heptagon/HeptRows.lean",
+    "line": 12,
+    "Solution": 3673,
+    "Challenge": 646
+  },
+  "HeptRows.positions": {
+    "unit": "heptagon",
+    "source": "heptagon/HeptRows.lean",
+    "line": 17,
+    "Solution": 3677,
+    "Challenge": 647
+  },
+  "HeptRows.labelled": {
+    "unit": "heptagon",
+    "source": "heptagon/HeptRows.lean",
+    "line": 21,
+    "Solution": 3680,
+    "Challenge": 648
+  },
+  "HeptRows.representatives": {
+    "unit": "heptagon",
+    "source": "heptagon/HeptRows.lean",
+    "line": 26,
+    "Solution": 3684,
+    "Challenge": 649
+  },
+  "HeptRows.normalized": {
+    "unit": "heptagon",
+    "source": "heptagon/HeptRows.lean",
+    "line": 40,
+    "Solution": 3697,
+    "Challenge": 650
+  },
+  "HeptRows.counts": {
+    "unit": "heptagon",
+    "source": "heptagon/HeptRows.lean",
+    "line": 46,
+    "Solution": 3702,
+    "Challenge": 651
+  }
+}
