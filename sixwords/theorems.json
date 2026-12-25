@@ -1,0 +1,506 @@
+{
+  "Farey.stepDet": {
+    "unit": "sixwords",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "sixwords",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Assignments.step": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 19,
+    "Solution": 4593,
+    "Challenge": 773
+  },
+  "Assignments.reorder": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 24,
+    "Solution": 4597,
+    "Challenge": 774
+  },
+  "Assignments.times": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 55,
+    "Solution": 4624,
+    "Challenge": 782
+  },
+  "Assignments.cons": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 58,
+    "Solution": 4626,
+    "Challenge": 783
+  },
+  "Assignments.rev": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 62,
+    "Solution": 4629,
+    "Challenge": 784
+  },
+  "Assignments.normal": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 72,
+    "Solution": 4637,
+    "Challenge": 786
+  },
+  "Assignments.congruent": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 87,
+    "Solution": 4650,
+    "Challenge": 791
+  },
+  "Assignments.change": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 93,
+    "Solution": 4655,
+    "Challenge": 792
+  },
+  "Assignments.plus": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 99,
+    "Solution": 4660,
+    "Challenge": 793
+  },
+  "Assignments.minus": {
+    "unit": "sixwords",
+    "source": "sixwords/Assignments.lean",
+    "line": 105,
+    "Solution": 4665,
+    "Challenge": 794
+  },
+  "IndexSum.graph_iff": {
+    "unit": "sixwords",
+    "source": "sixwords/IndexSum.lean",
+    "line": 10,
+    "Solution": 4680,
+    "Challenge": 805
+  },
+  "IndexSum.lives": {
+    "unit": "sixwords",
+    "source": "sixwords/IndexSum.lean",
+    "line": 15,
+    "Solution": 4684,
+    "Challenge": 806
+  },
+  "IndexSum.equivalent": {
+    "unit": "sixwords",
+    "source": "sixwords/IndexSum.lean",
+    "line": 22,
+    "Solution": 4690,
+    "Challenge": 807
+  },
+  "IndexSum.one": {
+    "unit": "sixwords",
+    "source": "sixwords/IndexSum.lean",
+    "line": 30,
+    "Solution": 4696,
+    "Challenge": 810
+  },
+  "IndexSum.from_index": {
+    "unit": "sixwords",
+    "source": "sixwords/IndexSum.lean",
+    "line": 61,
+    "Solution": 4726,
+    "Challenge": 811
+  },
+  "Fusion.substitute": {
+    "unit": "sixwords",
+    "source": "sixwords/Fusion.lean",
+    "line": 10,
+    "Solution": 4767,
+    "Challenge": 822
+  },
+  "Fusion.left": {
+    "unit": "sixwords",
+    "source": "sixwords/Fusion.lean",
+    "line": 17,
+    "Solution": 4773,
+    "Challenge": 823
+  },
+  "Fusion.edit": {
+    "unit": "sixwords",
+    "source": "sixwords/Fusion.lean",
+    "line": 26,
+    "Solution": 4781,
+    "Challenge": 824
+  },
+  "Fusion.same_total": {
+    "unit": "sixwords",
+    "source": "sixwords/Fusion.lean",
+    "line": 38,
+    "Solution": 4792,
+    "Challenge": 825
+  },
+  "Fusion.merge": {
+    "unit": "sixwords",
+    "source": "sixwords/Fusion.lean",
+    "line": 46,
+    "Solution": 4799,
+    "Challenge": 826
+  },
+  "Fusion.unchanged": {
+    "unit": "sixwords",
+    "source": "sixwords/Fusion.lean",
+    "line": 67,
+    "Solution": 4818,
+    "Challenge": 829
+  },
+  "Integrate.vertex": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 11,
+    "Solution": 4838,
+    "Challenge": 841
+  },
+  "Integrate.edge_weight": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 16,
+    "Solution": 4842,
+    "Challenge": 842
+  },
+  "Integrate.line_weight": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 19,
+    "Solution": 4844,
+    "Challenge": 843
+  },
+  "Integrate.same_weight": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 22,
+    "Solution": 4846,
+    "Challenge": 844
+  },
+  "Integrate.leaf": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 27,
+    "Solution": 4850,
+    "Challenge": 845
+  },
+  "Integrate.two": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 38,
+    "Solution": 4860,
+    "Challenge": 846
+  },
+  "Integrate.pair": {
+    "unit": "sixwords",
+    "source": "sixwords/Integrate.lean",
+    "line": 52,
+    "Solution": 4873,
+    "Challenge": 847
+  },
+  "Collisions.impossible": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 7,
+    "Solution": 4905,
+    "Challenge": 856
+  },
+  "Collisions.line_of_same": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 11,
+    "Solution": 4908,
+    "Challenge": 857
+  },
+  "Collisions.joint": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 16,
+    "Solution": 4912,
+    "Challenge": 858
+  },
+  "Collisions.pluecker": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 28,
+    "Solution": 4923,
+    "Challenge": 859
+  },
+  "Collisions.four": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 33,
+    "Solution": 4927,
+    "Challenge": 860
+  },
+  "Collisions.color": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 40,
+    "Solution": 4933,
+    "Challenge": 861
+  },
+  "Collisions.five": {
+    "unit": "sixwords",
+    "source": "sixwords/Collisions.lean",
+    "line": 58,
+    "Solution": 4950,
+    "Challenge": 862
+  },
+  "Rules.subset": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 9,
+    "Solution": 4970,
+    "Challenge": 872
+  },
+  "Rules.extinct": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 16,
+    "Solution": 4976,
+    "Challenge": 873
+  },
+  "Rules.clash": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 20,
+    "Solution": 4979,
+    "Challenge": 874
+  },
+  "Rules.loop": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 28,
+    "Solution": 4986,
+    "Challenge": 875
+  },
+  "Rules.clique": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 35,
+    "Solution": 4992,
+    "Challenge": 876
+  },
+  "Rules.force": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 44,
+    "Solution": 5000,
+    "Challenge": 877
+  },
+  "Rules.chain": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 56,
+    "Solution": 5011,
+    "Challenge": 878
+  },
+  "Rules.shared": {
+    "unit": "sixwords",
+    "source": "sixwords/Rules.lean",
+    "line": 59,
+    "Solution": 5013,
+    "Challenge": 879
+  },
+  "Computation.align": {
+    "unit": "sixwords",
+    "source": "sixwords/Computation.lean",
+    "line": 8,
+    "Solution": 5046,
+    "Challenge": 888
+  },
+  "Computation.aliasing": {
+    "unit": "sixwords",
+    "source": "sixwords/Computation.lean",
+    "line": 12,
+    "Solution": 5049,
+    "Challenge": 889
+  },
+  "Computation.adjacent": {
+    "unit": "sixwords",
+    "source": "sixwords/Computation.lean",
+    "line": 20,
+    "Solution": 5056,
+    "Challenge": 890
+  },
+  "Computation.fork": {
+    "unit": "sixwords",
+    "source": "sixwords/Computation.lean",
+    "line": 34,
+    "Solution": 5069,
+    "Challenge": 891
+  },
+  "Computation.openPair": {
+    "unit": "sixwords",
+    "source": "sixwords/Computation.lean",
+    "line": 40,
+    "Solution": 5074,
+    "Challenge": 892
+  },
+  "Computation.cluster": {
+    "unit": "sixwords",
+    "source": "sixwords/Computation.lean",
+    "line": 47,
+    "Solution": 5080,
+    "Challenge": 893
+  },
+  "SumRows.join": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 12,
+    "Solution": 5940,
+    "Challenge": 914
+  },
+  "SumRows.part0": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 19,
+    "Solution": 5945,
+    "Challenge": 915
+  },
+  "SumRows.part1": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 64,
+    "Solution": 5989,
+    "Challenge": 916
+  },
+  "SumRows.part2": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 110,
+    "Solution": 6034,
+    "Challenge": 917
+  },
+  "SumRows.part3": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 156,
+    "Solution": 6079,
+    "Challenge": 918
+  },
+  "SumRows.part4": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 202,
+    "Solution": 6124,
+    "Challenge": 919
+  },
+  "SumRows.part5": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 248,
+    "Solution": 6169,
+    "Challenge": 920
+  },
+  "SumRows.collected": {
+    "unit": "sixwords",
+    "source": "sixwords/SumRows.lean",
+    "line": 284,
+    "Solution": 6204,
+    "Challenge": 921
+  },
+  "JoinSix.endpoints": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 7,
+    "Solution": 6224,
+    "Challenge": 929
+  },
+  "JoinSix.bound": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 10,
+    "Solution": 6226,
+    "Challenge": 930
+  },
+  "JoinSix.included": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 14,
+    "Solution": 6229,
+    "Challenge": 931
+  },
+  "JoinSix.prism_row": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 19,
+    "Solution": 6233,
+    "Challenge": 932
+  },
+  "JoinSix.prism_mass": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 24,
+    "Solution": 6236,
+    "Challenge": 934
+  },
+  "JoinSix.member": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 35,
+    "Solution": 6246,
+    "Challenge": 935
+  },
+  "JoinSix.graph_sums": {
+    "unit": "sixwords",
+    "source": "sixwords/JoinSix.lean",
+    "line": 40,
+    "Solution": 6250,
+    "Challenge": 936
+  },
+  "SixWords.at_three": {
+    "unit": "sixwords",
+    "source": "sixwords/SixWords.lean",
+    "line": 15,
+    "Solution": 6300,
+    "Challenge": 947
+  },
+  "SixWords.cancel_edges": {
+    "unit": "sixwords",
+    "source": "sixwords/SixWords.lean",
+    "line": 24,
+    "Solution": 6307,
+    "Challenge": 950
+  },
+  "SixWords.counts": {
+    "unit": "sixwords",
+    "source": "sixwords/SixWords.lean",
+    "line": 36,
+    "Solution": 6318,
+    "Challenge": 951
+  },
+  "SixWords.at_five": {
+    "unit": "sixwords",
+    "source": "sixwords/SixWords.lean",
+    "line": 43,
+    "Solution": 6324,
+    "Challenge": 952
+  },
+  "SixWords.closed": {
+    "unit": "sixwords",
+    "source": "sixwords/SixWords.lean",
+    "line": 61,
+    "Solution": 6341,
+    "Challenge": 953
+  },
+  "SixWords.original": {
+    "unit": "sixwords",
+    "source": "sixwords/SixWords.lean",
+    "line": 67,
+    "Solution": 6346,
+    "Challenge": 954
+  }
+}

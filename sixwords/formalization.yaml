@@ -1,0 +1,44 @@
+version: "v0.4"
+project:
+  name: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime (sixwords)"
+  description: >-
+    Both length-six counts of labelled matrix words at all odd primes, with the character of minus seven and explicit small prime values. This is a partial formalization of results in the accompanying paper.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: [05A16, 05A15, 11T06]
+sources:
+  - title: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime"
+    type: article
+    id: 10.5281/zenodo.25636225
+    location: https://doi.org/10.5281/zenodo.25636225
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Additional proofs for preprint v3, developed after its publication.
+status:
+  scope: >-
+    72 explicit theorem targets. Both length-six counts of labelled matrix words at all odd primes, with the character of minus seven and explicit small prime values. See the declaration index for the exact scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Literature search, proof development, numerical checks, writing, Lean 4.37.1 with Std,
+        and extraction of paired statements and solutions from preprint sources and later proofs.
+  notes: Jin Xu is the responsible maintainer.
+review:
+  status: self-assessed
+fidelity:
+  divergences: >-
+    This project evaluates all 47 rows of the two length-six sums.
+    It uses direct contractions for repeated vertices and a separate count
+    at three. It does not identify every intermediate certificate branch,
+    evaluate the length-seven sums or establish the asymptotic statements.

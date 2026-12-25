@@ -70,3 +70,12 @@ words. They check both weights for each of 47 graph representatives and
 account for every nonempty subset of the nine diagonals exactly once. The
 five-spoke wheel is evaluated with and without injectivity at all odd primes.
 The other 46 terms remain in the sum. The prism is studied separately above.
+
+## The two hexagon formulas
+
+The [length-six proofs](sixwords/RESULTS.md) derive the reducible count
+and the obstruction count from the labelled words for every odd prime.
+SixWords.original includes the two exceptional primes. The proof uses
+the prism and the wheel evaluations, sums the other 45 rows by [vertex
+deletion and identification](sixsteps/RESULTS.md), and proves the normalization by ordered edges.
+The length-seven and asymptotic questions are outside this comparison.
