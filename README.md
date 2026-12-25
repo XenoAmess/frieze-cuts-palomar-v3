@@ -88,3 +88,11 @@ graphs using the 21 binary solutions and the labelled diagonal sets. Rotations
 and reflections transport witnesses, and a permutation proof accounts for
 all 16,383 nonempty sets exactly once. The two sums in HeptRows.counts still
 contain graph counts. Their evaluation remains open.
+
+## Four-clique elimination
+
+The [next reduction](fourfree/RESULTS.md) checks all increasing quadruples
+of vertices. For primes at least five, the determinant relation forces 195
+of the 382 heptagon terms to vanish in both sums. SevenRest.from_words
+retains 187 terms. At the exceptional prime three the counts are 182 and 0.
+The remaining terms need further evaluation.

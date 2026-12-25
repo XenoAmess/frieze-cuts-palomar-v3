@@ -1,0 +1,100 @@
+{
+  "Farey.stepDet": {
+    "unit": "fourfree",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "fourfree",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Assignments.seedDet": {
+    "unit": "fourfree",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 4251,
+    "Challenge": 731
+  },
+  "FourCheck.ordered": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 14,
+    "Solution": 4715,
+    "Challenge": 814
+  },
+  "FourCheck.selected": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 26,
+    "Solution": 4724,
+    "Challenge": 820
+  },
+  "FourCheck.vanished": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 32,
+    "Solution": 4728,
+    "Challenge": 823
+  },
+  "FourCheck.drop_zero": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 41,
+    "Solution": 4735,
+    "Challenge": 826
+  },
+  "FourCheck.size": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 56,
+    "Solution": 4748,
+    "Challenge": 827
+  },
+  "FourCheck.endpoints": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 58,
+    "Solution": 4749,
+    "Challenge": 828
+  },
+  "FourCheck.bound": {
+    "unit": "fourfree",
+    "source": "fourfree/FourCheck.lean",
+    "line": 61,
+    "Solution": 4751,
+    "Challenge": 829
+  },
+  "SevenRest.discarded": {
+    "unit": "fourfree",
+    "source": "fourfree/SevenRest.lean",
+    "line": 10,
+    "Solution": 4763,
+    "Challenge": 837
+  },
+  "SevenRest.exception": {
+    "unit": "fourfree",
+    "source": "fourfree/SevenRest.lean",
+    "line": 13,
+    "Solution": 4765,
+    "Challenge": 838
+  },
+  "SevenRest.reduce": {
+    "unit": "fourfree",
+    "source": "fourfree/SevenRest.lean",
+    "line": 23,
+    "Solution": 4773,
+    "Challenge": 840
+  },
+  "SevenRest.from_words": {
+    "unit": "fourfree",
+    "source": "fourfree/SevenRest.lean",
+    "line": 55,
+    "Solution": 4804,
+    "Challenge": 841
+  }
+}

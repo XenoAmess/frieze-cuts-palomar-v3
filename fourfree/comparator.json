@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Farey.stepDet",
+    "Residues.inverse_exists",
+    "Assignments.seedDet",
+    "FourCheck.ordered",
+    "FourCheck.selected",
+    "FourCheck.vanished",
+    "FourCheck.drop_zero",
+    "FourCheck.size",
+    "FourCheck.endpoints",
+    "FourCheck.bound",
+    "SevenRest.discarded",
+    "SevenRest.exception",
+    "SevenRest.reduce",
+    "SevenRest.from_words"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
