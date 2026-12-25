@@ -1,0 +1,2004 @@
+{
+  "Farey.stepDet": {
+    "unit": "ressteps",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "ressteps",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Assignments.seedDet": {
+    "unit": "ressteps",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3344,
+    "Challenge": 486
+  },
+  "Transfer.inject": {
+    "unit": "ressteps",
+    "source": "reswords/Transfer.lean",
+    "line": 11,
+    "Solution": 3862,
+    "Challenge": 575
+  },
+  "Transfer.move": {
+    "unit": "ressteps",
+    "source": "reswords/Transfer.lean",
+    "line": 18,
+    "Solution": 3868,
+    "Challenge": 576
+  },
+  "Transfer.redraw": {
+    "unit": "ressteps",
+    "source": "reswords/Transfer.lean",
+    "line": 35,
+    "Solution": 3883,
+    "Challenge": 579
+  },
+  "Transfer.parallelFork": {
+    "unit": "ressteps",
+    "source": "reswords/Transfer.lean",
+    "line": 44,
+    "Solution": 3891,
+    "Challenge": 580
+  },
+  "Strip.step0": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 8,
+    "Solution": 3922,
+    "Challenge": 605
+  },
+  "Strip.step1": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 11,
+    "Solution": 3924,
+    "Challenge": 606
+  },
+  "Strip.step2": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 16,
+    "Solution": 3928,
+    "Challenge": 607
+  },
+  "Strip.step3": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 21,
+    "Solution": 3932,
+    "Challenge": 608
+  },
+  "Strip.step4": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 26,
+    "Solution": 3936,
+    "Challenge": 609
+  },
+  "Strip.step5": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 31,
+    "Solution": 3940,
+    "Challenge": 610
+  },
+  "Strip.step6": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 36,
+    "Solution": 3944,
+    "Challenge": 611
+  },
+  "Strip.step7": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 49,
+    "Solution": 3956,
+    "Challenge": 612
+  },
+  "Strip.step8": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 62,
+    "Solution": 3968,
+    "Challenge": 613
+  },
+  "Strip.step9": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 75,
+    "Solution": 3980,
+    "Challenge": 614
+  },
+  "Strip.step10": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 78,
+    "Solution": 3982,
+    "Challenge": 615
+  },
+  "Strip.step11": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 81,
+    "Solution": 3984,
+    "Challenge": 616
+  },
+  "Strip.step12": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 94,
+    "Solution": 3996,
+    "Challenge": 617
+  },
+  "Strip.step13": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 97,
+    "Solution": 3998,
+    "Challenge": 618
+  },
+  "Strip.step14": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 102,
+    "Solution": 4002,
+    "Challenge": 619
+  },
+  "Strip.step15": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 115,
+    "Solution": 4014,
+    "Challenge": 620
+  },
+  "Strip.step16": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 118,
+    "Solution": 4016,
+    "Challenge": 621
+  },
+  "Strip.step17": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 131,
+    "Solution": 4028,
+    "Challenge": 622
+  },
+  "Strip.step18": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 136,
+    "Solution": 4032,
+    "Challenge": 623
+  },
+  "Strip.step19": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 149,
+    "Solution": 4044,
+    "Challenge": 624
+  },
+  "Strip.step20": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 162,
+    "Solution": 4056,
+    "Challenge": 625
+  },
+  "Strip.step21": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 165,
+    "Solution": 4058,
+    "Challenge": 626
+  },
+  "Strip.step22": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 168,
+    "Solution": 4060,
+    "Challenge": 627
+  },
+  "Strip.step23": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 173,
+    "Solution": 4064,
+    "Challenge": 628
+  },
+  "Strip.step24": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 178,
+    "Solution": 4068,
+    "Challenge": 629
+  },
+  "Strip.step25": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 191,
+    "Solution": 4080,
+    "Challenge": 630
+  },
+  "Strip.step26": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 194,
+    "Solution": 4082,
+    "Challenge": 631
+  },
+  "Strip.step27": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 197,
+    "Solution": 4084,
+    "Challenge": 632
+  },
+  "Strip.step28": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 210,
+    "Solution": 4096,
+    "Challenge": 633
+  },
+  "Strip.step29": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 215,
+    "Solution": 4100,
+    "Challenge": 634
+  },
+  "Strip.step30": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 220,
+    "Solution": 4104,
+    "Challenge": 635
+  },
+  "Strip.step31": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 233,
+    "Solution": 4116,
+    "Challenge": 636
+  },
+  "Strip.step32": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 236,
+    "Solution": 4118,
+    "Challenge": 637
+  },
+  "Strip.step33": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 239,
+    "Solution": 4120,
+    "Challenge": 638
+  },
+  "Strip.step34": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 244,
+    "Solution": 4124,
+    "Challenge": 639
+  },
+  "Strip.step35": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 249,
+    "Solution": 4128,
+    "Challenge": 640
+  },
+  "Strip.step36": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 254,
+    "Solution": 4132,
+    "Challenge": 641
+  },
+  "Strip.step37": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 259,
+    "Solution": 4136,
+    "Challenge": 642
+  },
+  "Strip.step38": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 264,
+    "Solution": 4140,
+    "Challenge": 643
+  },
+  "Strip.step39": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 269,
+    "Solution": 4144,
+    "Challenge": 644
+  },
+  "Strip.step40": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 282,
+    "Solution": 4156,
+    "Challenge": 645
+  },
+  "Strip.step41": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 287,
+    "Solution": 4160,
+    "Challenge": 646
+  },
+  "Strip.step42": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 290,
+    "Solution": 4162,
+    "Challenge": 647
+  },
+  "Strip.step43": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 295,
+    "Solution": 4166,
+    "Challenge": 648
+  },
+  "Strip.step44": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 298,
+    "Solution": 4168,
+    "Challenge": 649
+  },
+  "Strip.step45": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 311,
+    "Solution": 4180,
+    "Challenge": 650
+  },
+  "Strip.step46": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 316,
+    "Solution": 4184,
+    "Challenge": 651
+  },
+  "Strip.step47": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 321,
+    "Solution": 4188,
+    "Challenge": 652
+  },
+  "Strip.step48": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 334,
+    "Solution": 4200,
+    "Challenge": 653
+  },
+  "Strip.step49": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 337,
+    "Solution": 4202,
+    "Challenge": 654
+  },
+  "Strip.step50": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 342,
+    "Solution": 4206,
+    "Challenge": 655
+  },
+  "Strip.step51": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 355,
+    "Solution": 4218,
+    "Challenge": 656
+  },
+  "Strip.step52": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 360,
+    "Solution": 4222,
+    "Challenge": 657
+  },
+  "Strip.step53": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 373,
+    "Solution": 4234,
+    "Challenge": 658
+  },
+  "Strip.step54": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 386,
+    "Solution": 4246,
+    "Challenge": 659
+  },
+  "Strip.step55": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 391,
+    "Solution": 4250,
+    "Challenge": 660
+  },
+  "Strip.step56": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 404,
+    "Solution": 4262,
+    "Challenge": 661
+  },
+  "Strip.step57": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 407,
+    "Solution": 4264,
+    "Challenge": 662
+  },
+  "Strip.step58": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 420,
+    "Solution": 4276,
+    "Challenge": 663
+  },
+  "Strip.step59": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 433,
+    "Solution": 4288,
+    "Challenge": 664
+  },
+  "Strip.step60": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 438,
+    "Solution": 4292,
+    "Challenge": 665
+  },
+  "Strip.step61": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 441,
+    "Solution": 4294,
+    "Challenge": 666
+  },
+  "Strip.step62": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 454,
+    "Solution": 4306,
+    "Challenge": 667
+  },
+  "Strip.step63": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 457,
+    "Solution": 4308,
+    "Challenge": 668
+  },
+  "Strip.step64": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 470,
+    "Solution": 4320,
+    "Challenge": 669
+  },
+  "Strip.step65": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 473,
+    "Solution": 4322,
+    "Challenge": 670
+  },
+  "Strip.step66": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 476,
+    "Solution": 4324,
+    "Challenge": 671
+  },
+  "Strip.step67": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 479,
+    "Solution": 4326,
+    "Challenge": 672
+  },
+  "Strip.step68": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 492,
+    "Solution": 4338,
+    "Challenge": 673
+  },
+  "Strip.step69": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 495,
+    "Solution": 4340,
+    "Challenge": 674
+  },
+  "Strip.step70": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 498,
+    "Solution": 4342,
+    "Challenge": 675
+  },
+  "Strip.step71": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 503,
+    "Solution": 4346,
+    "Challenge": 676
+  },
+  "Strip.step72": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 516,
+    "Solution": 4358,
+    "Challenge": 677
+  },
+  "Strip.step73": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 521,
+    "Solution": 4362,
+    "Challenge": 678
+  },
+  "Strip.step74": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 526,
+    "Solution": 4366,
+    "Challenge": 679
+  },
+  "Strip.step75": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 530,
+    "Solution": 4369,
+    "Challenge": 680
+  },
+  "Strip.step76": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 535,
+    "Solution": 4373,
+    "Challenge": 681
+  },
+  "Strip.step77": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 540,
+    "Solution": 4377,
+    "Challenge": 682
+  },
+  "Strip.step78": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 545,
+    "Solution": 4381,
+    "Challenge": 683
+  },
+  "Strip.step79": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 550,
+    "Solution": 4385,
+    "Challenge": 684
+  },
+  "Strip.step80": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 553,
+    "Solution": 4387,
+    "Challenge": 685
+  },
+  "Strip.step81": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 557,
+    "Solution": 4390,
+    "Challenge": 686
+  },
+  "Strip.step82": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 562,
+    "Solution": 4394,
+    "Challenge": 687
+  },
+  "Strip.step83": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 575,
+    "Solution": 4406,
+    "Challenge": 688
+  },
+  "Strip.step84": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 579,
+    "Solution": 4409,
+    "Challenge": 689
+  },
+  "Strip.step85": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 584,
+    "Solution": 4413,
+    "Challenge": 690
+  },
+  "Strip.step86": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 589,
+    "Solution": 4417,
+    "Challenge": 691
+  },
+  "Strip.step87": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 594,
+    "Solution": 4421,
+    "Challenge": 692
+  },
+  "Strip.step88": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 607,
+    "Solution": 4433,
+    "Challenge": 693
+  },
+  "Strip.step89": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 611,
+    "Solution": 4436,
+    "Challenge": 694
+  },
+  "Strip.step90": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 616,
+    "Solution": 4440,
+    "Challenge": 695
+  },
+  "Strip.step91": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 619,
+    "Solution": 4442,
+    "Challenge": 696
+  },
+  "Strip.step92": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 623,
+    "Solution": 4445,
+    "Challenge": 697
+  },
+  "Strip.step93": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 628,
+    "Solution": 4449,
+    "Challenge": 698
+  },
+  "Strip.step94": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 633,
+    "Solution": 4453,
+    "Challenge": 699
+  },
+  "Strip.step95": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 638,
+    "Solution": 4457,
+    "Challenge": 700
+  },
+  "Strip.step96": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 643,
+    "Solution": 4461,
+    "Challenge": 701
+  },
+  "Strip.step97": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 647,
+    "Solution": 4464,
+    "Challenge": 702
+  },
+  "Strip.step98": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 652,
+    "Solution": 4468,
+    "Challenge": 703
+  },
+  "Strip.step99": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 656,
+    "Solution": 4471,
+    "Challenge": 704
+  },
+  "Strip.step100": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 660,
+    "Solution": 4474,
+    "Challenge": 705
+  },
+  "Strip.step101": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 665,
+    "Solution": 4478,
+    "Challenge": 706
+  },
+  "Strip.step102": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 670,
+    "Solution": 4482,
+    "Challenge": 707
+  },
+  "Strip.step103": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 674,
+    "Solution": 4485,
+    "Challenge": 708
+  },
+  "Strip.step104": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 678,
+    "Solution": 4488,
+    "Challenge": 709
+  },
+  "Strip.step105": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 683,
+    "Solution": 4492,
+    "Challenge": 710
+  },
+  "Strip.step106": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 687,
+    "Solution": 4495,
+    "Challenge": 711
+  },
+  "Strip.step107": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 692,
+    "Solution": 4499,
+    "Challenge": 712
+  },
+  "Strip.step108": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 697,
+    "Solution": 4503,
+    "Challenge": 713
+  },
+  "Strip.step109": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 702,
+    "Solution": 4507,
+    "Challenge": 714
+  },
+  "Strip.step110": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 707,
+    "Solution": 4511,
+    "Challenge": 715
+  },
+  "Strip.step111": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 712,
+    "Solution": 4515,
+    "Challenge": 716
+  },
+  "Strip.step112": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 717,
+    "Solution": 4519,
+    "Challenge": 717
+  },
+  "Strip.step113": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 722,
+    "Solution": 4523,
+    "Challenge": 718
+  },
+  "Strip.step114": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 726,
+    "Solution": 4526,
+    "Challenge": 719
+  },
+  "Strip.step115": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 731,
+    "Solution": 4530,
+    "Challenge": 720
+  },
+  "Strip.step116": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 736,
+    "Solution": 4534,
+    "Challenge": 721
+  },
+  "Strip.step117": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 749,
+    "Solution": 4546,
+    "Challenge": 722
+  },
+  "Strip.step118": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 762,
+    "Solution": 4558,
+    "Challenge": 723
+  },
+  "Strip.step119": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 775,
+    "Solution": 4570,
+    "Challenge": 724
+  },
+  "Strip.step120": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 788,
+    "Solution": 4582,
+    "Challenge": 725
+  },
+  "Strip.step121": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 793,
+    "Solution": 4586,
+    "Challenge": 726
+  },
+  "Strip.step122": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 798,
+    "Solution": 4590,
+    "Challenge": 727
+  },
+  "Strip.step123": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 803,
+    "Solution": 4594,
+    "Challenge": 728
+  },
+  "Strip.step124": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 808,
+    "Solution": 4598,
+    "Challenge": 729
+  },
+  "Strip.step125": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 813,
+    "Solution": 4602,
+    "Challenge": 730
+  },
+  "Strip.step126": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 818,
+    "Solution": 4606,
+    "Challenge": 731
+  },
+  "Strip.step127": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 823,
+    "Solution": 4610,
+    "Challenge": 732
+  },
+  "Strip.step128": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 828,
+    "Solution": 4614,
+    "Challenge": 733
+  },
+  "Strip.step129": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 833,
+    "Solution": 4618,
+    "Challenge": 734
+  },
+  "Strip.step130": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 838,
+    "Solution": 4622,
+    "Challenge": 735
+  },
+  "Strip.step131": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 843,
+    "Solution": 4626,
+    "Challenge": 736
+  },
+  "Strip.step132": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 848,
+    "Solution": 4630,
+    "Challenge": 737
+  },
+  "Strip.step133": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 853,
+    "Solution": 4634,
+    "Challenge": 738
+  },
+  "Strip.step134": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 856,
+    "Solution": 4636,
+    "Challenge": 739
+  },
+  "Strip.step135": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 869,
+    "Solution": 4648,
+    "Challenge": 740
+  },
+  "Strip.step136": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 882,
+    "Solution": 4660,
+    "Challenge": 741
+  },
+  "Strip.step137": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 885,
+    "Solution": 4662,
+    "Challenge": 742
+  },
+  "Strip.step138": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 898,
+    "Solution": 4674,
+    "Challenge": 743
+  },
+  "Strip.step139": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 911,
+    "Solution": 4686,
+    "Challenge": 744
+  },
+  "Strip.step140": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 924,
+    "Solution": 4698,
+    "Challenge": 745
+  },
+  "Strip.step141": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 937,
+    "Solution": 4710,
+    "Challenge": 746
+  },
+  "Strip.step142": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 950,
+    "Solution": 4722,
+    "Challenge": 747
+  },
+  "Strip.step143": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 955,
+    "Solution": 4726,
+    "Challenge": 748
+  },
+  "Strip.step144": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 960,
+    "Solution": 4730,
+    "Challenge": 749
+  },
+  "Strip.step145": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 965,
+    "Solution": 4734,
+    "Challenge": 750
+  },
+  "Strip.step146": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 970,
+    "Solution": 4738,
+    "Challenge": 751
+  },
+  "Strip.step147": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 975,
+    "Solution": 4742,
+    "Challenge": 752
+  },
+  "Strip.step148": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 979,
+    "Solution": 4745,
+    "Challenge": 753
+  },
+  "Strip.step149": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 984,
+    "Solution": 4749,
+    "Challenge": 754
+  },
+  "Strip.step150": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 989,
+    "Solution": 4753,
+    "Challenge": 755
+  },
+  "Strip.step151": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 994,
+    "Solution": 4757,
+    "Challenge": 756
+  },
+  "Strip.step152": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 999,
+    "Solution": 4761,
+    "Challenge": 757
+  },
+  "Strip.step153": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1004,
+    "Solution": 4765,
+    "Challenge": 758
+  },
+  "Strip.step154": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1017,
+    "Solution": 4777,
+    "Challenge": 759
+  },
+  "Strip.step155": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1022,
+    "Solution": 4781,
+    "Challenge": 760
+  },
+  "Strip.step156": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1027,
+    "Solution": 4785,
+    "Challenge": 761
+  },
+  "Strip.step157": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1032,
+    "Solution": 4789,
+    "Challenge": 762
+  },
+  "Strip.step158": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1037,
+    "Solution": 4793,
+    "Challenge": 763
+  },
+  "Strip.step159": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1042,
+    "Solution": 4797,
+    "Challenge": 764
+  },
+  "Strip.step160": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1047,
+    "Solution": 4801,
+    "Challenge": 765
+  },
+  "Strip.step161": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1052,
+    "Solution": 4805,
+    "Challenge": 766
+  },
+  "Strip.step162": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1057,
+    "Solution": 4809,
+    "Challenge": 767
+  },
+  "Strip.step163": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1062,
+    "Solution": 4813,
+    "Challenge": 768
+  },
+  "Strip.step164": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1067,
+    "Solution": 4817,
+    "Challenge": 769
+  },
+  "Strip.step165": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1072,
+    "Solution": 4821,
+    "Challenge": 770
+  },
+  "Strip.step166": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1077,
+    "Solution": 4825,
+    "Challenge": 771
+  },
+  "Strip.step167": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1082,
+    "Solution": 4829,
+    "Challenge": 772
+  },
+  "Strip.step168": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1087,
+    "Solution": 4833,
+    "Challenge": 773
+  },
+  "Strip.step169": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1092,
+    "Solution": 4837,
+    "Challenge": 774
+  },
+  "Strip.step170": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1097,
+    "Solution": 4841,
+    "Challenge": 775
+  },
+  "Strip.step171": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1102,
+    "Solution": 4845,
+    "Challenge": 776
+  },
+  "Strip.step172": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1107,
+    "Solution": 4849,
+    "Challenge": 777
+  },
+  "Strip.step173": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1112,
+    "Solution": 4853,
+    "Challenge": 778
+  },
+  "Strip.step174": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1117,
+    "Solution": 4857,
+    "Challenge": 779
+  },
+  "Strip.step175": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1122,
+    "Solution": 4861,
+    "Challenge": 780
+  },
+  "Strip.step176": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1135,
+    "Solution": 4873,
+    "Challenge": 781
+  },
+  "Strip.step177": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1140,
+    "Solution": 4877,
+    "Challenge": 782
+  },
+  "Strip.step178": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1153,
+    "Solution": 4889,
+    "Challenge": 783
+  },
+  "Strip.step179": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1156,
+    "Solution": 4891,
+    "Challenge": 784
+  },
+  "Strip.step180": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1169,
+    "Solution": 4903,
+    "Challenge": 785
+  },
+  "Strip.step181": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1182,
+    "Solution": 4915,
+    "Challenge": 786
+  },
+  "Strip.step182": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1195,
+    "Solution": 4927,
+    "Challenge": 787
+  },
+  "Strip.step183": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1208,
+    "Solution": 4939,
+    "Challenge": 788
+  },
+  "Strip.step184": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1221,
+    "Solution": 4951,
+    "Challenge": 789
+  },
+  "Strip.step185": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1226,
+    "Solution": 4955,
+    "Challenge": 790
+  },
+  "Strip.step186": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1231,
+    "Solution": 4959,
+    "Challenge": 791
+  },
+  "Strip.step187": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1236,
+    "Solution": 4963,
+    "Challenge": 792
+  },
+  "Strip.step188": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1241,
+    "Solution": 4967,
+    "Challenge": 793
+  },
+  "Strip.step189": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1246,
+    "Solution": 4971,
+    "Challenge": 794
+  },
+  "Strip.step190": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1251,
+    "Solution": 4975,
+    "Challenge": 795
+  },
+  "Strip.step191": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1256,
+    "Solution": 4979,
+    "Challenge": 796
+  },
+  "Strip.step192": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1261,
+    "Solution": 4983,
+    "Challenge": 797
+  },
+  "Strip.step193": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1266,
+    "Solution": 4987,
+    "Challenge": 798
+  },
+  "Strip.step194": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1271,
+    "Solution": 4991,
+    "Challenge": 799
+  },
+  "Strip.step195": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1276,
+    "Solution": 4995,
+    "Challenge": 800
+  },
+  "Strip.step196": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1281,
+    "Solution": 4999,
+    "Challenge": 801
+  },
+  "Strip.step197": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1286,
+    "Solution": 5003,
+    "Challenge": 802
+  },
+  "Strip.step198": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1291,
+    "Solution": 5007,
+    "Challenge": 803
+  },
+  "Strip.step199": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1296,
+    "Solution": 5011,
+    "Challenge": 804
+  },
+  "Strip.step200": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1301,
+    "Solution": 5015,
+    "Challenge": 805
+  },
+  "Strip.step201": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1306,
+    "Solution": 5019,
+    "Challenge": 806
+  },
+  "Strip.step202": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1311,
+    "Solution": 5023,
+    "Challenge": 807
+  },
+  "Strip.step203": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1316,
+    "Solution": 5027,
+    "Challenge": 808
+  },
+  "Strip.step204": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1321,
+    "Solution": 5031,
+    "Challenge": 809
+  },
+  "Strip.step205": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1326,
+    "Solution": 5035,
+    "Challenge": 810
+  },
+  "Strip.step206": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1331,
+    "Solution": 5039,
+    "Challenge": 811
+  },
+  "Strip.step207": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1336,
+    "Solution": 5043,
+    "Challenge": 812
+  },
+  "Strip.step208": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1341,
+    "Solution": 5047,
+    "Challenge": 813
+  },
+  "Strip.step209": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1354,
+    "Solution": 5059,
+    "Challenge": 814
+  },
+  "Strip.step210": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1367,
+    "Solution": 5071,
+    "Challenge": 815
+  },
+  "Strip.step211": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1372,
+    "Solution": 5075,
+    "Challenge": 816
+  },
+  "Strip.step212": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1377,
+    "Solution": 5079,
+    "Challenge": 817
+  },
+  "Strip.step213": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1382,
+    "Solution": 5083,
+    "Challenge": 818
+  },
+  "Strip.step214": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1387,
+    "Solution": 5087,
+    "Challenge": 819
+  },
+  "Strip.step215": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1392,
+    "Solution": 5091,
+    "Challenge": 820
+  },
+  "Strip.step216": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1397,
+    "Solution": 5095,
+    "Challenge": 821
+  },
+  "Strip.step217": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1402,
+    "Solution": 5099,
+    "Challenge": 822
+  },
+  "Strip.step218": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1407,
+    "Solution": 5103,
+    "Challenge": 823
+  },
+  "Strip.step219": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1412,
+    "Solution": 5107,
+    "Challenge": 824
+  },
+  "Strip.step220": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1417,
+    "Solution": 5111,
+    "Challenge": 825
+  },
+  "Strip.step221": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1422,
+    "Solution": 5115,
+    "Challenge": 826
+  },
+  "Strip.step222": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1427,
+    "Solution": 5119,
+    "Challenge": 827
+  },
+  "Strip.step223": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1440,
+    "Solution": 5131,
+    "Challenge": 828
+  },
+  "Strip.step224": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1453,
+    "Solution": 5143,
+    "Challenge": 829
+  },
+  "Strip.step225": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1466,
+    "Solution": 5155,
+    "Challenge": 830
+  },
+  "Strip.step226": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1479,
+    "Solution": 5167,
+    "Challenge": 831
+  },
+  "Strip.step227": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1492,
+    "Solution": 5179,
+    "Challenge": 832
+  },
+  "Strip.step228": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1505,
+    "Solution": 5191,
+    "Challenge": 833
+  },
+  "Strip.step229": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1510,
+    "Solution": 5195,
+    "Challenge": 834
+  },
+  "Strip.step230": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1515,
+    "Solution": 5199,
+    "Challenge": 835
+  },
+  "Strip.step231": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1520,
+    "Solution": 5203,
+    "Challenge": 836
+  },
+  "Strip.step232": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1525,
+    "Solution": 5207,
+    "Challenge": 837
+  },
+  "Strip.step233": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1530,
+    "Solution": 5211,
+    "Challenge": 838
+  },
+  "Strip.step234": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1535,
+    "Solution": 5215,
+    "Challenge": 839
+  },
+  "Strip.step235": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1540,
+    "Solution": 5219,
+    "Challenge": 840
+  },
+  "Strip.step236": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1545,
+    "Solution": 5223,
+    "Challenge": 841
+  },
+  "Strip.step237": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1550,
+    "Solution": 5227,
+    "Challenge": 842
+  },
+  "Strip.step238": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1555,
+    "Solution": 5231,
+    "Challenge": 843
+  },
+  "Strip.step239": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1560,
+    "Solution": 5235,
+    "Challenge": 844
+  },
+  "Strip.step240": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1565,
+    "Solution": 5239,
+    "Challenge": 845
+  },
+  "Strip.step241": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1570,
+    "Solution": 5243,
+    "Challenge": 846
+  },
+  "Strip.step242": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1575,
+    "Solution": 5247,
+    "Challenge": 847
+  },
+  "Strip.step243": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1580,
+    "Solution": 5251,
+    "Challenge": 848
+  },
+  "Strip.step244": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1585,
+    "Solution": 5255,
+    "Challenge": 849
+  },
+  "Strip.step245": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1590,
+    "Solution": 5259,
+    "Challenge": 850
+  },
+  "Strip.step246": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1595,
+    "Solution": 5263,
+    "Challenge": 851
+  },
+  "Strip.step247": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1600,
+    "Solution": 5267,
+    "Challenge": 852
+  },
+  "Strip.step248": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1605,
+    "Solution": 5271,
+    "Challenge": 853
+  },
+  "Strip.step249": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1610,
+    "Solution": 5275,
+    "Challenge": 854
+  },
+  "Strip.step250": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1615,
+    "Solution": 5279,
+    "Challenge": 855
+  },
+  "Strip.step251": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1620,
+    "Solution": 5283,
+    "Challenge": 856
+  },
+  "Strip.step252": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1625,
+    "Solution": 5287,
+    "Challenge": 857
+  },
+  "Strip.step253": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1630,
+    "Solution": 5291,
+    "Challenge": 858
+  },
+  "Strip.step254": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1643,
+    "Solution": 5303,
+    "Challenge": 859
+  },
+  "Strip.step255": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1647,
+    "Solution": 5306,
+    "Challenge": 860
+  },
+  "Strip.step256": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1652,
+    "Solution": 5310,
+    "Challenge": 861
+  },
+  "Strip.step257": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1657,
+    "Solution": 5314,
+    "Challenge": 862
+  },
+  "Strip.step258": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1662,
+    "Solution": 5318,
+    "Challenge": 863
+  },
+  "Strip.step259": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1667,
+    "Solution": 5322,
+    "Challenge": 864
+  },
+  "Strip.step260": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1672,
+    "Solution": 5326,
+    "Challenge": 865
+  },
+  "Strip.step261": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1677,
+    "Solution": 5330,
+    "Challenge": 866
+  },
+  "Strip.step262": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1682,
+    "Solution": 5334,
+    "Challenge": 867
+  },
+  "Strip.step263": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1687,
+    "Solution": 5338,
+    "Challenge": 868
+  },
+  "Strip.step264": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1692,
+    "Solution": 5342,
+    "Challenge": 869
+  },
+  "Strip.step265": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1697,
+    "Solution": 5346,
+    "Challenge": 870
+  },
+  "Strip.step266": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1702,
+    "Solution": 5350,
+    "Challenge": 871
+  },
+  "Strip.step267": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1707,
+    "Solution": 5354,
+    "Challenge": 872
+  },
+  "Strip.step268": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1711,
+    "Solution": 5357,
+    "Challenge": 873
+  },
+  "Strip.step269": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1716,
+    "Solution": 5361,
+    "Challenge": 874
+  },
+  "Strip.step270": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1720,
+    "Solution": 5364,
+    "Challenge": 875
+  },
+  "Strip.step271": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1725,
+    "Solution": 5368,
+    "Challenge": 876
+  },
+  "Strip.step272": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1738,
+    "Solution": 5380,
+    "Challenge": 877
+  },
+  "Strip.step273": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1743,
+    "Solution": 5384,
+    "Challenge": 878
+  },
+  "Strip.step274": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1748,
+    "Solution": 5388,
+    "Challenge": 879
+  },
+  "Strip.step275": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1753,
+    "Solution": 5392,
+    "Challenge": 880
+  },
+  "Strip.step276": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1757,
+    "Solution": 5395,
+    "Challenge": 881
+  },
+  "Strip.step277": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1762,
+    "Solution": 5399,
+    "Challenge": 882
+  },
+  "Strip.step278": {
+    "unit": "ressteps",
+    "source": "reswords/Strip.lean",
+    "line": 1767,
+    "Solution": 5403,
+    "Challenge": 883
+  }
+}

@@ -96,3 +96,12 @@ of vertices. For primes at least five, the determinant relation forces 195
 of the 382 heptagon terms to vanish in both sums. SevenRest.from_words
 retains 187 terms. At the exceptional prime three the counts are 182 and 0.
 The remaining terms need further evaluation.
+
+## Collecting the heptagon sums
+
+For every prime at least five, [both counts of labelled words](reswords/RESULTS.md)
+reduce to explicit polynomial terms and ten graph counts. The proof combines
+all 187 retained rows. The [individual reduction steps](ressteps/RESULTS.md)
+use vertex permutations, degree-two deletion and forced coincidences.
+The ten counts still allow coincident vertices. Their conversion to the
+injective counts in the paper and the final evaluation remain open.

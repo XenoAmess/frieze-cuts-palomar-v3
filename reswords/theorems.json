@@ -1,0 +1,254 @@
+{
+  "Farey.stepDet": {
+    "unit": "reswords",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "reswords",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Assignments.seedDet": {
+    "unit": "reswords",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3745,
+    "Challenge": 584
+  },
+  "FullMaps.constant": {
+    "unit": "reswords",
+    "source": "reswords/FullMaps.lean",
+    "line": 17,
+    "Solution": 6434,
+    "Challenge": 889
+  },
+  "FullMaps.agree": {
+    "unit": "reswords",
+    "source": "reswords/FullMaps.lean",
+    "line": 33,
+    "Solution": 6449,
+    "Challenge": 890
+  },
+  "FullMaps.complete": {
+    "unit": "reswords",
+    "source": "reswords/FullMaps.lean",
+    "line": 64,
+    "Solution": 6476,
+    "Challenge": 896
+  },
+  "FullMaps.evaluate": {
+    "unit": "reswords",
+    "source": "reswords/FullMaps.lean",
+    "line": 82,
+    "Solution": 6493,
+    "Challenge": 897
+  },
+  "FullMaps.from_transversal": {
+    "unit": "reswords",
+    "source": "reswords/FullMaps.lean",
+    "line": 87,
+    "Solution": 6497,
+    "Challenge": 898
+  },
+  "Bundles.project": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 10,
+    "Solution": 6510,
+    "Challenge": 908
+  },
+  "Bundles.join": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 15,
+    "Solution": 6514,
+    "Challenge": 909
+  },
+  "Bundles.link_table": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 65,
+    "Solution": 6541,
+    "Challenge": 931
+  },
+  "Bundles.sum0": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 67,
+    "Solution": 6542,
+    "Challenge": 932
+  },
+  "Bundles.sum1": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 83,
+    "Solution": 6557,
+    "Challenge": 933
+  },
+  "Bundles.sum2": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 99,
+    "Solution": 6572,
+    "Challenge": 934
+  },
+  "Bundles.sum3": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 115,
+    "Solution": 6587,
+    "Challenge": 935
+  },
+  "Bundles.sum4": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 131,
+    "Solution": 6602,
+    "Challenge": 936
+  },
+  "Bundles.sum5": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 147,
+    "Solution": 6617,
+    "Challenge": 937
+  },
+  "Bundles.sum6": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 163,
+    "Solution": 6632,
+    "Challenge": 938
+  },
+  "Bundles.sum7": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 179,
+    "Solution": 6647,
+    "Challenge": 939
+  },
+  "Bundles.sum8": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 195,
+    "Solution": 6662,
+    "Challenge": 940
+  },
+  "Bundles.sum9": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 211,
+    "Solution": 6677,
+    "Challenge": 941
+  },
+  "Bundles.sum10": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 227,
+    "Solution": 6692,
+    "Challenge": 942
+  },
+  "Bundles.sum11": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 243,
+    "Solution": 6707,
+    "Challenge": 943
+  },
+  "Bundles.sum12": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 259,
+    "Solution": 6722,
+    "Challenge": 944
+  },
+  "Bundles.sum13": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 275,
+    "Solution": 6737,
+    "Challenge": 945
+  },
+  "Bundles.sum14": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 291,
+    "Solution": 6752,
+    "Challenge": 946
+  },
+  "Bundles.sum15": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 307,
+    "Solution": 6767,
+    "Challenge": 947
+  },
+  "Bundles.sum16": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 323,
+    "Solution": 6782,
+    "Challenge": 948
+  },
+  "Bundles.sum17": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 339,
+    "Solution": 6797,
+    "Challenge": 949
+  },
+  "Bundles.sum18": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 355,
+    "Solution": 6812,
+    "Challenge": 950
+  },
+  "Bundles.sum19": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 371,
+    "Solution": 6827,
+    "Challenge": 951
+  },
+  "Bundles.sum20": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 387,
+    "Solution": 6842,
+    "Challenge": 952
+  },
+  "Bundles.collected": {
+    "unit": "reswords",
+    "source": "reswords/Bundles.lean",
+    "line": 401,
+    "Solution": 6855,
+    "Challenge": 953
+  },
+  "SevenLinear.combine": {
+    "unit": "reswords",
+    "source": "reswords/SevenLinear.lean",
+    "line": 26,
+    "Solution": 6884,
+    "Challenge": 975
+  },
+  "SevenLinear.evaluated": {
+    "unit": "reswords",
+    "source": "reswords/SevenLinear.lean",
+    "line": 53,
+    "Solution": 6910,
+    "Challenge": 976
+  },
+  "SevenLinear.from_words": {
+    "unit": "reswords",
+    "source": "reswords/SevenLinear.lean",
+    "line": 89,
+    "Solution": 6945,
+    "Challenge": 977
+  }
+}
