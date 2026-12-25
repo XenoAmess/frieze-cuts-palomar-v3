@@ -1,0 +1,149 @@
+{
+  "Farey.stepDet": {
+    "unit": "fixededge",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 648,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "fixededge",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2221,
+    "Challenge": 328
+  },
+  "Assignments.seedDet": {
+    "unit": "fixededge",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3443,
+    "Challenge": 577
+  },
+  "Pin.equivalent": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 27,
+    "Solution": 9506,
+    "Challenge": 882
+  },
+  "Pin.independent": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 41,
+    "Solution": 9517,
+    "Challenge": 883
+  },
+  "Pin.from_index": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 64,
+    "Solution": 9538,
+    "Challenge": 884
+  },
+  "Pin.move": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 73,
+    "Solution": 9543,
+    "Challenge": 886
+  },
+  "Pin.rotate": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 82,
+    "Solution": 9550,
+    "Challenge": 887
+  },
+  "Pin.uniform": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 116,
+    "Solution": 9581,
+    "Challenge": 888
+  },
+  "Pin.placements": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 131,
+    "Solution": 9592,
+    "Challenge": 893
+  },
+  "Pin.all_maps": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 161,
+    "Solution": 9619,
+    "Challenge": 895
+  },
+  "Pin.count_catalogue": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 174,
+    "Solution": 9630,
+    "Challenge": 896
+  },
+  "Pin.normalized": {
+    "unit": "fixededge",
+    "source": "fixededge/Pin.lean",
+    "line": 180,
+    "Solution": 9634,
+    "Challenge": 897
+  },
+  "SixTable.cancel": {
+    "unit": "fixededge",
+    "source": "fixededge/SixTable.lean",
+    "line": 10,
+    "Solution": 9675,
+    "Challenge": 907
+  },
+  "SixTable.regular": {
+    "unit": "fixededge",
+    "source": "fixededge/SixTable.lean",
+    "line": 30,
+    "Solution": 9691,
+    "Challenge": 911
+  },
+  "SixTable.exception": {
+    "unit": "fixededge",
+    "source": "fixededge/SixTable.lean",
+    "line": 77,
+    "Solution": 9736,
+    "Challenge": 912
+  },
+  "SixTable.from_words": {
+    "unit": "fixededge",
+    "source": "fixededge/SixTable.lean",
+    "line": 86,
+    "Solution": 9744,
+    "Challenge": 913
+  },
+  "BothTables.rebase": {
+    "unit": "fixededge",
+    "source": "fixededge/BothTables.lean",
+    "line": 35,
+    "Solution": 9790,
+    "Challenge": 945
+  },
+  "BothTables.from_words": {
+    "unit": "fixededge",
+    "source": "fixededge/BothTables.lean",
+    "line": 75,
+    "Solution": 9828,
+    "Challenge": 946
+  },
+  "BothTables.vanished": {
+    "unit": "fixededge",
+    "source": "fixededge/BothTables.lean",
+    "line": 88,
+    "Solution": 9835,
+    "Challenge": 947
+  },
+  "BothTables.residual_eight": {
+    "unit": "fixededge",
+    "source": "fixededge/BothTables.lean",
+    "line": 131,
+    "Solution": 9876,
+    "Challenge": 957
+  }
+}

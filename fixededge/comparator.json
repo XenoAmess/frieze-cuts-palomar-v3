@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Farey.stepDet",
+    "Residues.inverse_exists",
+    "Assignments.seedDet",
+    "Pin.equivalent",
+    "Pin.independent",
+    "Pin.from_index",
+    "Pin.move",
+    "Pin.rotate",
+    "Pin.uniform",
+    "Pin.placements",
+    "Pin.all_maps",
+    "Pin.count_catalogue",
+    "Pin.normalized",
+    "SixTable.cancel",
+    "SixTable.regular",
+    "SixTable.exception",
+    "SixTable.from_words",
+    "BothTables.rebase",
+    "BothTables.from_words",
+    "BothTables.vanished",
+    "BothTables.residual_eight"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

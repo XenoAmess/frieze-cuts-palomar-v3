@@ -115,3 +115,13 @@ the other two graphs by a four-clique argument for primes at least five.
 At three it evaluates the tetrahedron and proves that larger graphs
 have no injective maps. The evaluation of the remaining branch equations
 and the unspecialized formal coefficient calculation are still open.
+
+## Fixing the first edge
+
+The [normalization proof and the four count formulas](fixededge/RESULTS.md)
+apply to every odd prime. The graph terms count injective maps modulo sign
+with the first directed edge fixed in the published placement order.
+At primes at least five, the two heptagon counts reduce to eight graph
+terms after using the tetrahedron, prism, wheel and the second graph
+containing a four-clique. The full evaluation of those eight terms and
+the unspecialized coefficient computation remain open.
