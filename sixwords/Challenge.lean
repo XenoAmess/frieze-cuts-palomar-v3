@@ -764,7 +764,8 @@ abbrev Clause := Nat × Nat × Nat
 abbrev Tests := List Clause
 abbrev Config (R : Type) [Field R] := Nat → Frame R
 variable {R : Type} [Field R]
-def seed : Frame R := ⟨(1,0),(0,1),by simp only [cross];grind⟩
+theorem seedDet : cross ((1:R),0) (0,1) = 1 := by sorry
+def seed : Frame R := ⟨(1,0),(0,1),seedDet⟩
 def put (x : Config R) (i : Nat) (z : Frame R) : Config R :=
   fun j => if j=i then z else x j
 def runs (X : List (Frame R)) : List Nat → List (Config R)

@@ -4,6 +4,7 @@
   "theorem_names": [
     "Farey.stepDet",
     "Residues.inverse_exists",
+    "Assignments.seedDet",
     "Assignments.step",
     "Assignments.reorder",
     "Assignments.times",

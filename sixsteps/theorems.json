@@ -13,1551 +13,1558 @@
     "Solution": 2427,
     "Challenge": 328
   },
+  "Assignments.seedDet": {
+    "unit": "sixsteps",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3344,
+    "Challenge": 486
+  },
   "Eliminate.step0": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 8,
-    "Solution": 3860,
-    "Challenge": 571
+    "Solution": 3861,
+    "Challenge": 572
   },
   "Eliminate.step1": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 11,
-    "Solution": 3862,
-    "Challenge": 572
+    "Solution": 3863,
+    "Challenge": 573
   },
   "Eliminate.step2": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 16,
-    "Solution": 3866,
-    "Challenge": 573
+    "Solution": 3867,
+    "Challenge": 574
   },
   "Eliminate.step3": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 21,
-    "Solution": 3870,
-    "Challenge": 574
+    "Solution": 3871,
+    "Challenge": 575
   },
   "Eliminate.step4": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 26,
-    "Solution": 3874,
-    "Challenge": 575
+    "Solution": 3875,
+    "Challenge": 576
   },
   "Eliminate.step5": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 29,
-    "Solution": 3876,
-    "Challenge": 576
+    "Solution": 3877,
+    "Challenge": 577
   },
   "Eliminate.step6": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 32,
-    "Solution": 3878,
-    "Challenge": 577
+    "Solution": 3879,
+    "Challenge": 578
   },
   "Eliminate.step7": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 35,
-    "Solution": 3880,
-    "Challenge": 578
+    "Solution": 3881,
+    "Challenge": 579
   },
   "Eliminate.step8": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 40,
-    "Solution": 3884,
-    "Challenge": 579
+    "Solution": 3885,
+    "Challenge": 580
   },
   "Eliminate.step9": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 45,
-    "Solution": 3888,
-    "Challenge": 580
+    "Solution": 3889,
+    "Challenge": 581
   },
   "Eliminate.step10": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 50,
-    "Solution": 3892,
-    "Challenge": 581
+    "Solution": 3893,
+    "Challenge": 582
   },
   "Eliminate.step11": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 53,
-    "Solution": 3894,
-    "Challenge": 582
+    "Solution": 3895,
+    "Challenge": 583
   },
   "Eliminate.step12": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 56,
-    "Solution": 3896,
-    "Challenge": 583
+    "Solution": 3897,
+    "Challenge": 584
   },
   "Eliminate.step13": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 59,
-    "Solution": 3898,
-    "Challenge": 584
+    "Solution": 3899,
+    "Challenge": 585
   },
   "Eliminate.step14": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 62,
-    "Solution": 3900,
-    "Challenge": 585
+    "Solution": 3901,
+    "Challenge": 586
   },
   "Eliminate.step15": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 67,
-    "Solution": 3904,
-    "Challenge": 586
+    "Solution": 3905,
+    "Challenge": 587
   },
   "Eliminate.step16": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 72,
-    "Solution": 3908,
-    "Challenge": 587
+    "Solution": 3909,
+    "Challenge": 588
   },
   "Eliminate.step17": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 75,
-    "Solution": 3910,
-    "Challenge": 588
+    "Solution": 3911,
+    "Challenge": 589
   },
   "Eliminate.step18": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 88,
-    "Solution": 3922,
-    "Challenge": 589
+    "Solution": 3923,
+    "Challenge": 590
   },
   "Eliminate.step19": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 91,
-    "Solution": 3924,
-    "Challenge": 590
+    "Solution": 3925,
+    "Challenge": 591
   },
   "Eliminate.step20": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 94,
-    "Solution": 3926,
-    "Challenge": 591
+    "Solution": 3927,
+    "Challenge": 592
   },
   "Eliminate.step21": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 97,
-    "Solution": 3928,
-    "Challenge": 592
+    "Solution": 3929,
+    "Challenge": 593
   },
   "Eliminate.step22": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 100,
-    "Solution": 3930,
-    "Challenge": 593
+    "Solution": 3931,
+    "Challenge": 594
   },
   "Eliminate.step23": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 105,
-    "Solution": 3934,
-    "Challenge": 594
+    "Solution": 3935,
+    "Challenge": 595
   },
   "Eliminate.step24": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 110,
-    "Solution": 3938,
-    "Challenge": 595
+    "Solution": 3939,
+    "Challenge": 596
   },
   "Eliminate.step25": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 115,
-    "Solution": 3942,
-    "Challenge": 596
+    "Solution": 3943,
+    "Challenge": 597
   },
   "Eliminate.step26": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 118,
-    "Solution": 3944,
-    "Challenge": 597
+    "Solution": 3945,
+    "Challenge": 598
   },
   "Eliminate.step27": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 121,
-    "Solution": 3946,
-    "Challenge": 598
+    "Solution": 3947,
+    "Challenge": 599
   },
   "Eliminate.step28": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 124,
-    "Solution": 3948,
-    "Challenge": 599
+    "Solution": 3949,
+    "Challenge": 600
   },
   "Eliminate.step29": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 127,
-    "Solution": 3950,
-    "Challenge": 600
+    "Solution": 3951,
+    "Challenge": 601
   },
   "Eliminate.step30": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 130,
-    "Solution": 3952,
-    "Challenge": 601
+    "Solution": 3953,
+    "Challenge": 602
   },
   "Eliminate.step31": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 143,
-    "Solution": 3964,
-    "Challenge": 602
+    "Solution": 3965,
+    "Challenge": 603
   },
   "Eliminate.step32": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 146,
-    "Solution": 3966,
-    "Challenge": 603
+    "Solution": 3967,
+    "Challenge": 604
   },
   "Eliminate.step33": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 149,
-    "Solution": 3968,
-    "Challenge": 604
+    "Solution": 3969,
+    "Challenge": 605
   },
   "Eliminate.step34": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 162,
-    "Solution": 3980,
-    "Challenge": 605
+    "Solution": 3981,
+    "Challenge": 606
   },
   "Eliminate.step35": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 165,
-    "Solution": 3982,
-    "Challenge": 606
+    "Solution": 3983,
+    "Challenge": 607
   },
   "Eliminate.step36": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 168,
-    "Solution": 3984,
-    "Challenge": 607
+    "Solution": 3985,
+    "Challenge": 608
   },
   "Eliminate.step37": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 173,
-    "Solution": 3988,
-    "Challenge": 608
+    "Solution": 3989,
+    "Challenge": 609
   },
   "Eliminate.step38": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 178,
-    "Solution": 3992,
-    "Challenge": 609
+    "Solution": 3993,
+    "Challenge": 610
   },
   "Eliminate.step39": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 183,
-    "Solution": 3996,
-    "Challenge": 610
+    "Solution": 3997,
+    "Challenge": 611
   },
   "Eliminate.step40": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 188,
-    "Solution": 4000,
-    "Challenge": 611
+    "Solution": 4001,
+    "Challenge": 612
   },
   "Eliminate.step41": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 193,
-    "Solution": 4004,
-    "Challenge": 612
+    "Solution": 4005,
+    "Challenge": 613
   },
   "Eliminate.step42": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 198,
-    "Solution": 4008,
-    "Challenge": 613
+    "Solution": 4009,
+    "Challenge": 614
   },
   "Eliminate.step43": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 203,
-    "Solution": 4012,
-    "Challenge": 614
+    "Solution": 4013,
+    "Challenge": 615
   },
   "Eliminate.step44": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 208,
-    "Solution": 4016,
-    "Challenge": 615
+    "Solution": 4017,
+    "Challenge": 616
   },
   "Eliminate.step45": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 213,
-    "Solution": 4020,
-    "Challenge": 616
+    "Solution": 4021,
+    "Challenge": 617
   },
   "Eliminate.step46": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 218,
-    "Solution": 4024,
-    "Challenge": 617
+    "Solution": 4025,
+    "Challenge": 618
   },
   "Eliminate.step47": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 223,
-    "Solution": 4028,
-    "Challenge": 618
+    "Solution": 4029,
+    "Challenge": 619
   },
   "Eliminate.step48": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 228,
-    "Solution": 4032,
-    "Challenge": 619
+    "Solution": 4033,
+    "Challenge": 620
   },
   "Eliminate.step49": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 233,
-    "Solution": 4036,
-    "Challenge": 620
+    "Solution": 4037,
+    "Challenge": 621
   },
   "Eliminate.step50": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 238,
-    "Solution": 4040,
-    "Challenge": 621
+    "Solution": 4041,
+    "Challenge": 622
   },
   "Eliminate.step51": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 243,
-    "Solution": 4044,
-    "Challenge": 622
+    "Solution": 4045,
+    "Challenge": 623
   },
   "Eliminate.step52": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 248,
-    "Solution": 4048,
-    "Challenge": 623
+    "Solution": 4049,
+    "Challenge": 624
   },
   "Eliminate.step53": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 253,
-    "Solution": 4052,
-    "Challenge": 624
+    "Solution": 4053,
+    "Challenge": 625
   },
   "Eliminate.step54": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 258,
-    "Solution": 4056,
-    "Challenge": 625
+    "Solution": 4057,
+    "Challenge": 626
   },
   "Eliminate.step55": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 271,
-    "Solution": 4068,
-    "Challenge": 626
+    "Solution": 4069,
+    "Challenge": 627
   },
   "Eliminate.step56": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 276,
-    "Solution": 4072,
-    "Challenge": 627
+    "Solution": 4073,
+    "Challenge": 628
   },
   "Eliminate.step57": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 281,
-    "Solution": 4076,
-    "Challenge": 628
+    "Solution": 4077,
+    "Challenge": 629
   },
   "Eliminate.step58": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 286,
-    "Solution": 4080,
-    "Challenge": 629
+    "Solution": 4081,
+    "Challenge": 630
   },
   "Eliminate.step59": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 291,
-    "Solution": 4084,
-    "Challenge": 630
+    "Solution": 4085,
+    "Challenge": 631
   },
   "Eliminate.step60": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 296,
-    "Solution": 4088,
-    "Challenge": 631
+    "Solution": 4089,
+    "Challenge": 632
   },
   "Eliminate.step61": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 301,
-    "Solution": 4092,
-    "Challenge": 632
+    "Solution": 4093,
+    "Challenge": 633
   },
   "Eliminate.step62": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 306,
-    "Solution": 4096,
-    "Challenge": 633
+    "Solution": 4097,
+    "Challenge": 634
   },
   "Eliminate.step63": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 311,
-    "Solution": 4100,
-    "Challenge": 634
+    "Solution": 4101,
+    "Challenge": 635
   },
   "Eliminate.step64": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 316,
-    "Solution": 4104,
-    "Challenge": 635
+    "Solution": 4105,
+    "Challenge": 636
   },
   "Eliminate.step65": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 321,
-    "Solution": 4108,
-    "Challenge": 636
+    "Solution": 4109,
+    "Challenge": 637
   },
   "Eliminate.step66": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 326,
-    "Solution": 4112,
-    "Challenge": 637
+    "Solution": 4113,
+    "Challenge": 638
   },
   "Eliminate.step67": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 331,
-    "Solution": 4116,
-    "Challenge": 638
+    "Solution": 4117,
+    "Challenge": 639
   },
   "Eliminate.step68": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 336,
-    "Solution": 4120,
-    "Challenge": 639
+    "Solution": 4121,
+    "Challenge": 640
   },
   "Eliminate.step69": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 341,
-    "Solution": 4124,
-    "Challenge": 640
+    "Solution": 4125,
+    "Challenge": 641
   },
   "Eliminate.step70": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 346,
-    "Solution": 4128,
-    "Challenge": 641
+    "Solution": 4129,
+    "Challenge": 642
   },
   "Eliminate.step71": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 351,
-    "Solution": 4132,
-    "Challenge": 642
+    "Solution": 4133,
+    "Challenge": 643
   },
   "Eliminate.step72": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 356,
-    "Solution": 4136,
-    "Challenge": 643
+    "Solution": 4137,
+    "Challenge": 644
   },
   "Eliminate.step73": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 361,
-    "Solution": 4140,
-    "Challenge": 644
+    "Solution": 4141,
+    "Challenge": 645
   },
   "Eliminate.step74": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 366,
-    "Solution": 4144,
-    "Challenge": 645
+    "Solution": 4145,
+    "Challenge": 646
   },
   "Eliminate.step75": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 379,
-    "Solution": 4156,
-    "Challenge": 646
+    "Solution": 4157,
+    "Challenge": 647
   },
   "Eliminate.step76": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 382,
-    "Solution": 4158,
-    "Challenge": 647
+    "Solution": 4159,
+    "Challenge": 648
   },
   "Eliminate.step77": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 387,
-    "Solution": 4162,
-    "Challenge": 648
+    "Solution": 4163,
+    "Challenge": 649
   },
   "Eliminate.step78": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 392,
-    "Solution": 4166,
-    "Challenge": 649
+    "Solution": 4167,
+    "Challenge": 650
   },
   "Eliminate.step79": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 397,
-    "Solution": 4170,
-    "Challenge": 650
+    "Solution": 4171,
+    "Challenge": 651
   },
   "Eliminate.step80": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 400,
-    "Solution": 4172,
-    "Challenge": 651
+    "Solution": 4173,
+    "Challenge": 652
   },
   "Eliminate.step81": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 405,
-    "Solution": 4176,
-    "Challenge": 652
+    "Solution": 4177,
+    "Challenge": 653
   },
   "Eliminate.step82": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 410,
-    "Solution": 4180,
-    "Challenge": 653
+    "Solution": 4181,
+    "Challenge": 654
   },
   "Eliminate.step83": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 415,
-    "Solution": 4184,
-    "Challenge": 654
+    "Solution": 4185,
+    "Challenge": 655
   },
   "Eliminate.step84": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 418,
-    "Solution": 4186,
-    "Challenge": 655
+    "Solution": 4187,
+    "Challenge": 656
   },
   "Eliminate.step85": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 421,
-    "Solution": 4188,
-    "Challenge": 656
+    "Solution": 4189,
+    "Challenge": 657
   },
   "Eliminate.step86": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 424,
-    "Solution": 4190,
-    "Challenge": 657
+    "Solution": 4191,
+    "Challenge": 658
   },
   "Eliminate.step87": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 427,
-    "Solution": 4192,
-    "Challenge": 658
+    "Solution": 4193,
+    "Challenge": 659
   },
   "Eliminate.step88": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 430,
-    "Solution": 4194,
-    "Challenge": 659
+    "Solution": 4195,
+    "Challenge": 660
   },
   "Eliminate.step89": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 443,
-    "Solution": 4206,
-    "Challenge": 660
+    "Solution": 4207,
+    "Challenge": 661
   },
   "Eliminate.step90": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 446,
-    "Solution": 4208,
-    "Challenge": 661
+    "Solution": 4209,
+    "Challenge": 662
   },
   "Eliminate.step91": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 449,
-    "Solution": 4210,
-    "Challenge": 662
+    "Solution": 4211,
+    "Challenge": 663
   },
   "Eliminate.step92": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 454,
-    "Solution": 4214,
-    "Challenge": 663
+    "Solution": 4215,
+    "Challenge": 664
   },
   "Eliminate.step93": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 459,
-    "Solution": 4218,
-    "Challenge": 664
+    "Solution": 4219,
+    "Challenge": 665
   },
   "Eliminate.step94": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 462,
-    "Solution": 4220,
-    "Challenge": 665
+    "Solution": 4221,
+    "Challenge": 666
   },
   "Eliminate.step95": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 467,
-    "Solution": 4224,
-    "Challenge": 666
+    "Solution": 4225,
+    "Challenge": 667
   },
   "Eliminate.step96": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 472,
-    "Solution": 4228,
-    "Challenge": 667
+    "Solution": 4229,
+    "Challenge": 668
   },
   "Eliminate.step97": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 477,
-    "Solution": 4232,
-    "Challenge": 668
+    "Solution": 4233,
+    "Challenge": 669
   },
   "Eliminate.step98": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 481,
-    "Solution": 4235,
-    "Challenge": 669
+    "Solution": 4236,
+    "Challenge": 670
   },
   "Eliminate.step99": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 486,
-    "Solution": 4239,
-    "Challenge": 670
+    "Solution": 4240,
+    "Challenge": 671
   },
   "Eliminate.step100": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 491,
-    "Solution": 4243,
-    "Challenge": 671
+    "Solution": 4244,
+    "Challenge": 672
   },
   "Eliminate.step101": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 496,
-    "Solution": 4247,
-    "Challenge": 672
+    "Solution": 4248,
+    "Challenge": 673
   },
   "Eliminate.step102": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 500,
-    "Solution": 4250,
-    "Challenge": 673
+    "Solution": 4251,
+    "Challenge": 674
   },
   "Eliminate.step103": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 505,
-    "Solution": 4254,
-    "Challenge": 674
+    "Solution": 4255,
+    "Challenge": 675
   },
   "Eliminate.step104": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 508,
-    "Solution": 4256,
-    "Challenge": 675
+    "Solution": 4257,
+    "Challenge": 676
   },
   "Eliminate.step105": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 511,
-    "Solution": 4258,
-    "Challenge": 676
+    "Solution": 4259,
+    "Challenge": 677
   },
   "Eliminate.step106": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 516,
-    "Solution": 4262,
-    "Challenge": 677
+    "Solution": 4263,
+    "Challenge": 678
   },
   "Eliminate.step107": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 521,
-    "Solution": 4266,
-    "Challenge": 678
+    "Solution": 4267,
+    "Challenge": 679
   },
   "Eliminate.step108": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 524,
-    "Solution": 4268,
-    "Challenge": 679
+    "Solution": 4269,
+    "Challenge": 680
   },
   "Eliminate.step109": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 529,
-    "Solution": 4272,
-    "Challenge": 680
+    "Solution": 4273,
+    "Challenge": 681
   },
   "Eliminate.step110": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 534,
-    "Solution": 4276,
-    "Challenge": 681
+    "Solution": 4277,
+    "Challenge": 682
   },
   "Eliminate.step111": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 539,
-    "Solution": 4280,
-    "Challenge": 682
+    "Solution": 4281,
+    "Challenge": 683
   },
   "Eliminate.step112": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 542,
-    "Solution": 4282,
-    "Challenge": 683
+    "Solution": 4283,
+    "Challenge": 684
   },
   "Eliminate.step113": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 547,
-    "Solution": 4286,
-    "Challenge": 684
+    "Solution": 4287,
+    "Challenge": 685
   },
   "Eliminate.step114": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 550,
-    "Solution": 4288,
-    "Challenge": 685
+    "Solution": 4289,
+    "Challenge": 686
   },
   "Eliminate.step115": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 553,
-    "Solution": 4290,
-    "Challenge": 686
+    "Solution": 4291,
+    "Challenge": 687
   },
   "Eliminate.step116": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 558,
-    "Solution": 4294,
-    "Challenge": 687
+    "Solution": 4295,
+    "Challenge": 688
   },
   "Eliminate.step117": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 561,
-    "Solution": 4296,
-    "Challenge": 688
+    "Solution": 4297,
+    "Challenge": 689
   },
   "Eliminate.step118": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 564,
-    "Solution": 4298,
-    "Challenge": 689
+    "Solution": 4299,
+    "Challenge": 690
   },
   "Eliminate.step119": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 567,
-    "Solution": 4300,
-    "Challenge": 690
+    "Solution": 4301,
+    "Challenge": 691
   },
   "Eliminate.step120": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 572,
-    "Solution": 4304,
-    "Challenge": 691
+    "Solution": 4305,
+    "Challenge": 692
   },
   "Eliminate.step121": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 577,
-    "Solution": 4308,
-    "Challenge": 692
+    "Solution": 4309,
+    "Challenge": 693
   },
   "Eliminate.step122": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 590,
-    "Solution": 4320,
-    "Challenge": 693
+    "Solution": 4321,
+    "Challenge": 694
   },
   "Eliminate.step123": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 593,
-    "Solution": 4322,
-    "Challenge": 694
+    "Solution": 4323,
+    "Challenge": 695
   },
   "Eliminate.step124": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 596,
-    "Solution": 4324,
-    "Challenge": 695
+    "Solution": 4325,
+    "Challenge": 696
   },
   "Eliminate.step125": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 601,
-    "Solution": 4328,
-    "Challenge": 696
+    "Solution": 4329,
+    "Challenge": 697
   },
   "Eliminate.step126": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 606,
-    "Solution": 4332,
-    "Challenge": 697
+    "Solution": 4333,
+    "Challenge": 698
   },
   "Eliminate.step127": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 609,
-    "Solution": 4334,
-    "Challenge": 698
+    "Solution": 4335,
+    "Challenge": 699
   },
   "Eliminate.step128": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 612,
-    "Solution": 4336,
-    "Challenge": 699
+    "Solution": 4337,
+    "Challenge": 700
   },
   "Eliminate.step129": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 625,
-    "Solution": 4348,
-    "Challenge": 700
+    "Solution": 4349,
+    "Challenge": 701
   },
   "Eliminate.step130": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 628,
-    "Solution": 4350,
-    "Challenge": 701
+    "Solution": 4351,
+    "Challenge": 702
   },
   "Eliminate.step131": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 631,
-    "Solution": 4352,
-    "Challenge": 702
+    "Solution": 4353,
+    "Challenge": 703
   },
   "Eliminate.step132": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 634,
-    "Solution": 4354,
-    "Challenge": 703
+    "Solution": 4355,
+    "Challenge": 704
   },
   "Eliminate.step133": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 647,
-    "Solution": 4366,
-    "Challenge": 704
+    "Solution": 4367,
+    "Challenge": 705
   },
   "Eliminate.step134": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 650,
-    "Solution": 4368,
-    "Challenge": 705
+    "Solution": 4369,
+    "Challenge": 706
   },
   "Eliminate.step135": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 655,
-    "Solution": 4372,
-    "Challenge": 706
+    "Solution": 4373,
+    "Challenge": 707
   },
   "Eliminate.step136": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 660,
-    "Solution": 4376,
-    "Challenge": 707
+    "Solution": 4377,
+    "Challenge": 708
   },
   "Eliminate.step137": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 665,
-    "Solution": 4380,
-    "Challenge": 708
+    "Solution": 4381,
+    "Challenge": 709
   },
   "Eliminate.step138": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 670,
-    "Solution": 4384,
-    "Challenge": 709
+    "Solution": 4385,
+    "Challenge": 710
   },
   "Eliminate.step139": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 675,
-    "Solution": 4388,
-    "Challenge": 710
+    "Solution": 4389,
+    "Challenge": 711
   },
   "Eliminate.step140": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 680,
-    "Solution": 4392,
-    "Challenge": 711
+    "Solution": 4393,
+    "Challenge": 712
   },
   "Eliminate.step141": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 685,
-    "Solution": 4396,
-    "Challenge": 712
+    "Solution": 4397,
+    "Challenge": 713
   },
   "Eliminate.step142": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 690,
-    "Solution": 4400,
-    "Challenge": 713
+    "Solution": 4401,
+    "Challenge": 714
   },
   "Eliminate.step143": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 695,
-    "Solution": 4404,
-    "Challenge": 714
+    "Solution": 4405,
+    "Challenge": 715
   },
   "Eliminate.step144": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 700,
-    "Solution": 4408,
-    "Challenge": 715
+    "Solution": 4409,
+    "Challenge": 716
   },
   "Eliminate.step145": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 705,
-    "Solution": 4412,
-    "Challenge": 716
+    "Solution": 4413,
+    "Challenge": 717
   },
   "Eliminate.step146": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 710,
-    "Solution": 4416,
-    "Challenge": 717
+    "Solution": 4417,
+    "Challenge": 718
   },
   "Eliminate.step147": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 715,
-    "Solution": 4420,
-    "Challenge": 718
+    "Solution": 4421,
+    "Challenge": 719
   },
   "Eliminate.step148": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 718,
-    "Solution": 4422,
-    "Challenge": 719
+    "Solution": 4423,
+    "Challenge": 720
   },
   "Eliminate.step149": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 721,
-    "Solution": 4424,
-    "Challenge": 720
+    "Solution": 4425,
+    "Challenge": 721
   },
   "Eliminate.step150": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 726,
-    "Solution": 4428,
-    "Challenge": 721
+    "Solution": 4429,
+    "Challenge": 722
   },
   "Eliminate.step151": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 731,
-    "Solution": 4432,
-    "Challenge": 722
+    "Solution": 4433,
+    "Challenge": 723
   },
   "Eliminate.step152": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 734,
-    "Solution": 4434,
-    "Challenge": 723
+    "Solution": 4435,
+    "Challenge": 724
   },
   "Eliminate.step153": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 737,
-    "Solution": 4436,
-    "Challenge": 724
+    "Solution": 4437,
+    "Challenge": 725
   },
   "Eliminate.step154": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 740,
-    "Solution": 4438,
-    "Challenge": 725
+    "Solution": 4439,
+    "Challenge": 726
   },
   "Eliminate.step155": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 743,
-    "Solution": 4440,
-    "Challenge": 726
+    "Solution": 4441,
+    "Challenge": 727
   },
   "Eliminate.step156": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 746,
-    "Solution": 4442,
-    "Challenge": 727
+    "Solution": 4443,
+    "Challenge": 728
   },
   "Eliminate.step157": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 759,
-    "Solution": 4454,
-    "Challenge": 728
+    "Solution": 4455,
+    "Challenge": 729
   },
   "Eliminate.step158": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 764,
-    "Solution": 4458,
-    "Challenge": 729
+    "Solution": 4459,
+    "Challenge": 730
   },
   "Eliminate.step159": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 769,
-    "Solution": 4462,
-    "Challenge": 730
+    "Solution": 4463,
+    "Challenge": 731
   },
   "Eliminate.step160": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 774,
-    "Solution": 4466,
-    "Challenge": 731
+    "Solution": 4467,
+    "Challenge": 732
   },
   "Eliminate.step161": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 779,
-    "Solution": 4470,
-    "Challenge": 732
+    "Solution": 4471,
+    "Challenge": 733
   },
   "Eliminate.step162": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 782,
-    "Solution": 4472,
-    "Challenge": 733
+    "Solution": 4473,
+    "Challenge": 734
   },
   "Eliminate.step163": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 787,
-    "Solution": 4476,
-    "Challenge": 734
+    "Solution": 4477,
+    "Challenge": 735
   },
   "Eliminate.step164": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 792,
-    "Solution": 4480,
-    "Challenge": 735
+    "Solution": 4481,
+    "Challenge": 736
   },
   "Eliminate.step165": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 797,
-    "Solution": 4484,
-    "Challenge": 736
+    "Solution": 4485,
+    "Challenge": 737
   },
   "Eliminate.step166": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 802,
-    "Solution": 4488,
-    "Challenge": 737
+    "Solution": 4489,
+    "Challenge": 738
   },
   "Eliminate.step167": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 807,
-    "Solution": 4492,
-    "Challenge": 738
+    "Solution": 4493,
+    "Challenge": 739
   },
   "Eliminate.step168": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 812,
-    "Solution": 4496,
-    "Challenge": 739
+    "Solution": 4497,
+    "Challenge": 740
   },
   "Eliminate.step169": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 817,
-    "Solution": 4500,
-    "Challenge": 740
+    "Solution": 4501,
+    "Challenge": 741
   },
   "Eliminate.step170": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 822,
-    "Solution": 4504,
-    "Challenge": 741
+    "Solution": 4505,
+    "Challenge": 742
   },
   "Eliminate.step171": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 825,
-    "Solution": 4506,
-    "Challenge": 742
+    "Solution": 4507,
+    "Challenge": 743
   },
   "Eliminate.step172": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 830,
-    "Solution": 4510,
-    "Challenge": 743
+    "Solution": 4511,
+    "Challenge": 744
   },
   "Eliminate.step173": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 835,
-    "Solution": 4514,
-    "Challenge": 744
+    "Solution": 4515,
+    "Challenge": 745
   },
   "Eliminate.step174": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 840,
-    "Solution": 4518,
-    "Challenge": 745
+    "Solution": 4519,
+    "Challenge": 746
   },
   "Eliminate.step175": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 845,
-    "Solution": 4522,
-    "Challenge": 746
+    "Solution": 4523,
+    "Challenge": 747
   },
   "Eliminate.step176": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 850,
-    "Solution": 4526,
-    "Challenge": 747
+    "Solution": 4527,
+    "Challenge": 748
   },
   "Eliminate.step177": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 853,
-    "Solution": 4528,
-    "Challenge": 748
+    "Solution": 4529,
+    "Challenge": 749
   },
   "Eliminate.step178": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 858,
-    "Solution": 4532,
-    "Challenge": 749
+    "Solution": 4533,
+    "Challenge": 750
   },
   "Eliminate.step179": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 861,
-    "Solution": 4534,
-    "Challenge": 750
+    "Solution": 4535,
+    "Challenge": 751
   },
   "Eliminate.step180": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 864,
-    "Solution": 4536,
-    "Challenge": 751
+    "Solution": 4537,
+    "Challenge": 752
   },
   "Eliminate.step181": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 869,
-    "Solution": 4540,
-    "Challenge": 752
+    "Solution": 4541,
+    "Challenge": 753
   },
   "Eliminate.step182": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 874,
-    "Solution": 4544,
-    "Challenge": 753
+    "Solution": 4545,
+    "Challenge": 754
   },
   "Eliminate.step183": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 879,
-    "Solution": 4548,
-    "Challenge": 754
+    "Solution": 4549,
+    "Challenge": 755
   },
   "Eliminate.step184": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 882,
-    "Solution": 4550,
-    "Challenge": 755
+    "Solution": 4551,
+    "Challenge": 756
   },
   "Eliminate.step185": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 885,
-    "Solution": 4552,
-    "Challenge": 756
+    "Solution": 4553,
+    "Challenge": 757
   },
   "Eliminate.step186": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 888,
-    "Solution": 4554,
-    "Challenge": 757
+    "Solution": 4555,
+    "Challenge": 758
   },
   "Eliminate.step187": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 891,
-    "Solution": 4556,
-    "Challenge": 758
+    "Solution": 4557,
+    "Challenge": 759
   },
   "Eliminate.step188": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 894,
-    "Solution": 4558,
-    "Challenge": 759
+    "Solution": 4559,
+    "Challenge": 760
   },
   "Eliminate.step189": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 897,
-    "Solution": 4560,
-    "Challenge": 760
+    "Solution": 4561,
+    "Challenge": 761
   },
   "Eliminate.step190": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 910,
-    "Solution": 4572,
-    "Challenge": 761
+    "Solution": 4573,
+    "Challenge": 762
   },
   "Eliminate.step191": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 915,
-    "Solution": 4576,
-    "Challenge": 762
+    "Solution": 4577,
+    "Challenge": 763
   },
   "Eliminate.step192": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 920,
-    "Solution": 4580,
-    "Challenge": 763
+    "Solution": 4581,
+    "Challenge": 764
   },
   "Eliminate.step193": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 923,
-    "Solution": 4582,
-    "Challenge": 764
+    "Solution": 4583,
+    "Challenge": 765
   },
   "Eliminate.step194": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 926,
-    "Solution": 4584,
-    "Challenge": 765
+    "Solution": 4585,
+    "Challenge": 766
   },
   "Eliminate.step195": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 929,
-    "Solution": 4586,
-    "Challenge": 766
+    "Solution": 4587,
+    "Challenge": 767
   },
   "Eliminate.step196": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 942,
-    "Solution": 4598,
-    "Challenge": 767
+    "Solution": 4599,
+    "Challenge": 768
   },
   "Eliminate.step197": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 945,
-    "Solution": 4600,
-    "Challenge": 768
+    "Solution": 4601,
+    "Challenge": 769
   },
   "Eliminate.step198": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 948,
-    "Solution": 4602,
-    "Challenge": 769
+    "Solution": 4603,
+    "Challenge": 770
   },
   "Eliminate.step199": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 951,
-    "Solution": 4604,
-    "Challenge": 770
+    "Solution": 4605,
+    "Challenge": 771
   },
   "Eliminate.step200": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 954,
-    "Solution": 4606,
-    "Challenge": 771
+    "Solution": 4607,
+    "Challenge": 772
   },
   "Eliminate.step201": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 957,
-    "Solution": 4608,
-    "Challenge": 772
+    "Solution": 4609,
+    "Challenge": 773
   },
   "Eliminate.step202": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 960,
-    "Solution": 4610,
-    "Challenge": 773
+    "Solution": 4611,
+    "Challenge": 774
   },
   "Eliminate.step203": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 973,
-    "Solution": 4622,
-    "Challenge": 774
+    "Solution": 4623,
+    "Challenge": 775
   },
   "Eliminate.step204": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 978,
-    "Solution": 4626,
-    "Challenge": 775
+    "Solution": 4627,
+    "Challenge": 776
   },
   "Eliminate.step205": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 983,
-    "Solution": 4630,
-    "Challenge": 776
+    "Solution": 4631,
+    "Challenge": 777
   },
   "Eliminate.step206": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 986,
-    "Solution": 4632,
-    "Challenge": 777
+    "Solution": 4633,
+    "Challenge": 778
   },
   "Eliminate.step207": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 989,
-    "Solution": 4634,
-    "Challenge": 778
+    "Solution": 4635,
+    "Challenge": 779
   },
   "Eliminate.step208": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 992,
-    "Solution": 4636,
-    "Challenge": 779
+    "Solution": 4637,
+    "Challenge": 780
   },
   "Eliminate.step209": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 995,
-    "Solution": 4638,
-    "Challenge": 780
+    "Solution": 4639,
+    "Challenge": 781
   },
   "Eliminate.step210": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 998,
-    "Solution": 4640,
-    "Challenge": 781
+    "Solution": 4641,
+    "Challenge": 782
   },
   "Eliminate.step211": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1001,
-    "Solution": 4642,
-    "Challenge": 782
+    "Solution": 4643,
+    "Challenge": 783
   },
   "Eliminate.step212": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1014,
-    "Solution": 4654,
-    "Challenge": 783
+    "Solution": 4655,
+    "Challenge": 784
   },
   "Eliminate.step213": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1019,
-    "Solution": 4658,
-    "Challenge": 784
+    "Solution": 4659,
+    "Challenge": 785
   },
   "Eliminate.step214": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1024,
-    "Solution": 4662,
-    "Challenge": 785
+    "Solution": 4663,
+    "Challenge": 786
   },
   "Eliminate.step215": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1029,
-    "Solution": 4666,
-    "Challenge": 786
+    "Solution": 4667,
+    "Challenge": 787
   },
   "Eliminate.step216": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1034,
-    "Solution": 4670,
-    "Challenge": 787
+    "Solution": 4671,
+    "Challenge": 788
   },
   "Eliminate.step217": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1039,
-    "Solution": 4674,
-    "Challenge": 788
+    "Solution": 4675,
+    "Challenge": 789
   },
   "Eliminate.step218": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1042,
-    "Solution": 4676,
-    "Challenge": 789
+    "Solution": 4677,
+    "Challenge": 790
   },
   "Eliminate.step219": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1045,
-    "Solution": 4678,
-    "Challenge": 790
+    "Solution": 4679,
+    "Challenge": 791
   },
   "Eliminate.step220": {
     "unit": "sixsteps",
     "source": "sixwords/Eliminate.lean",
     "line": 1050,
-    "Solution": 4682,
-    "Challenge": 791
+    "Solution": 4683,
+    "Challenge": 792
   }
 }

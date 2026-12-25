@@ -22,7 +22,7 @@ jobs:
       repository: ${{ github.repository }}
       commit: ${{ inputs.commit }}
       pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
-      request_id: frv3sixs0001
+      request_id: frv3sixs0002
       mode: full
       execution_profile: palomar-standard-v1
       options: >-

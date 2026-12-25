@@ -21,7 +21,7 @@ sources:
     note: Additional proofs for preprint v3, developed after its publication.
 status:
   scope: >-
-    72 explicit theorem targets. Both length-six counts of labelled matrix words at all odd primes, with the character of minus seven and explicit small prime values. See the declaration index for the exact scope.
+    73 explicit theorem targets. Both length-six counts of labelled matrix words at all odd primes, with the character of minus seven and explicit small prime values. See the declaration index for the exact scope.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]

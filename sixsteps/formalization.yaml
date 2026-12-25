@@ -21,7 +21,7 @@ sources:
     note: Additional proofs for preprint v3, developed after its publication.
 status:
   scope: >-
-    223 explicit theorem targets. Reduction of the 45 remaining ordinary graph counts at length six over finite fields of characteristic other than two and three. See the declaration index for the exact scope.
+    224 explicit theorem targets. Reduction of the 45 remaining ordinary graph counts at length six over finite fields of characteristic other than two and three. See the declaration index for the exact scope.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]
