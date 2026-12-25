@@ -48,3 +48,10 @@ The [numerical proofs](numbers/RESULTS.md) enumerate middle segments, prove uniq
 completion and count compatible profiles with multiplicities. They check the six
 small-prime rows at 3 and 5 directly from the definitions and prove the two
 examples modulo ten. They make no use of the residual graph table.
+
+## Pentagon counts
+
+The [length-five proofs](pentagon/RESULTS.md) derive both counts for every odd
+prime from the original words. They classify all 31 nonempty diagonal subsets,
+count each class using a signed parametrization and evaluate the four-clique
+correction also at the exceptional prime 3. These proofs were added after v3.

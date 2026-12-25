@@ -1,0 +1,345 @@
+{
+  "Farey.stepDet": {
+    "unit": "pentagon",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "pentagon",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Five.shape": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 27,
+    "Solution": 2621,
+    "Challenge": 379
+  },
+  "Five.pair": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 33,
+    "Solution": 2626,
+    "Challenge": 380
+  },
+  "Five.flags": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 40,
+    "Solution": 2632,
+    "Challenge": 381
+  },
+  "Five.convert": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 66,
+    "Solution": 2657,
+    "Challenge": 382
+  },
+  "Five.cyclic": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 77,
+    "Solution": 2666,
+    "Challenge": 384
+  },
+  "Five.orbits": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 116,
+    "Solution": 2703,
+    "Challenge": 397
+  },
+  "Five.computable_count": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 124,
+    "Solution": 2709,
+    "Challenge": 402
+  },
+  "Five.binary": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 140,
+    "Solution": 2724,
+    "Challenge": 403
+  },
+  "Five.small": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 151,
+    "Solution": 2734,
+    "Challenge": 404
+  },
+  "Five.group": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 157,
+    "Solution": 2739,
+    "Challenge": 405
+  },
+  "Five.rows": {
+    "unit": "pentagon",
+    "source": "pentagon/Five.lean",
+    "line": 170,
+    "Solution": 2751,
+    "Challenge": 406
+  },
+  "Pent.triple": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 8,
+    "Solution": 2793,
+    "Challenge": 415
+  },
+  "Pent.middle": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 16,
+    "Solution": 2800,
+    "Challenge": 416
+  },
+  "Pent.forward": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 45,
+    "Solution": 2826,
+    "Challenge": 427
+  },
+  "Pent.backward": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 61,
+    "Solution": 2841,
+    "Challenge": 428
+  },
+  "Pent.signed_mul": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 84,
+    "Solution": 2863,
+    "Challenge": 433
+  },
+  "Pent.compatible": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 88,
+    "Solution": 2866,
+    "Challenge": 434
+  },
+  "Pent.inject": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 100,
+    "Solution": 2877,
+    "Challenge": 435
+  },
+  "Pent.pts_spec": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 119,
+    "Solution": 2894,
+    "Challenge": 438
+  },
+  "Pent.pts_nd": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 122,
+    "Solution": 2896,
+    "Challenge": 439
+  },
+  "Pent.biject": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 125,
+    "Solution": 2898,
+    "Challenge": 440
+  },
+  "Pent.twice": {
+    "unit": "pentagon",
+    "source": "pentagon/Pent.lean",
+    "line": 150,
+    "Solution": 2922,
+    "Challenge": 441
+  },
+  "Factors.two": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 7,
+    "Solution": 2934,
+    "Challenge": 450
+  },
+  "Factors.three": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 14,
+    "Solution": 2940,
+    "Challenge": 451
+  },
+  "Factors.distinct": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 21,
+    "Solution": 2946,
+    "Challenge": 452
+  },
+  "Factors.divide": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 26,
+    "Solution": 2950,
+    "Challenge": 453
+  },
+  "Factors.split_zero": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 31,
+    "Solution": 2954,
+    "Challenge": 454
+  },
+  "Factors.nz_mem": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 42,
+    "Solution": 2963,
+    "Challenge": 459
+  },
+  "Factors.perms": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 45,
+    "Solution": 2965,
+    "Challenge": 460
+  },
+  "Factors.pairs_nd": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 51,
+    "Solution": 2970,
+    "Challenge": 461
+  },
+  "Factors.single": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 76,
+    "Solution": 2994,
+    "Challenge": 462
+  },
+  "Factors.adjacent": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 100,
+    "Solution": 3016,
+    "Challenge": 465
+  },
+  "Factors.apart": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 121,
+    "Solution": 3036,
+    "Challenge": 466
+  },
+  "Factors.consecutive": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 133,
+    "Solution": 3047,
+    "Challenge": 467
+  },
+  "Factors.impossible": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 152,
+    "Solution": 3065,
+    "Challenge": 468
+  },
+  "Factors.seven": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 166,
+    "Solution": 3077,
+    "Challenge": 470
+  },
+  "Factors.pentagon": {
+    "unit": "pentagon",
+    "source": "pentagon/Factors.lean",
+    "line": 177,
+    "Solution": 3087,
+    "Challenge": 471
+  },
+  "PentTable.complete": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 12,
+    "Solution": 3105,
+    "Challenge": 484
+  },
+  "PentTable.at_three": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 34,
+    "Solution": 3126,
+    "Challenge": 485
+  },
+  "PentTable.clique": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 36,
+    "Solution": 3127,
+    "Challenge": 486
+  },
+  "PentTable.simple": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 58,
+    "Solution": 3148,
+    "Challenge": 487
+  },
+  "PentTable.normalized": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 64,
+    "Solution": 3153,
+    "Challenge": 488
+  },
+  "PentTable.coordinates": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 91,
+    "Solution": 3175,
+    "Challenge": 497
+  },
+  "PentTable.sequences": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 97,
+    "Solution": 3179,
+    "Challenge": 499
+  },
+  "PentTable.repeats": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 104,
+    "Solution": 3185,
+    "Challenge": 500
+  },
+  "PentTable.columns": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 109,
+    "Solution": 3189,
+    "Challenge": 501
+  },
+  "PentTable.original": {
+    "unit": "pentagon",
+    "source": "pentagon/PentTable.lean",
+    "line": 124,
+    "Solution": 3203,
+    "Challenge": 502
+  }
+}
