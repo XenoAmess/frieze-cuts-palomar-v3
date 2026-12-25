@@ -55,3 +55,10 @@ The [length-five proofs](pentagon/RESULTS.md) derive both counts for every odd
 prime from the original words. They classify all 31 nonempty diagonal subsets,
 count each class using a signed parametrization and evaluate the four-clique
 correction also at the exceptional prime 3. These proofs were added after v3.
+
+## Triangular prism
+
+The [prism proofs](prism/RESULTS.md) derive the contribution of the triangular
+prism to each length-six sieve. They prove the placement count for every
+oriented base edge, the exceptional cases, and the coefficients 3 and 27
+starting with the labelled words. The rest of each sum is kept explicit.

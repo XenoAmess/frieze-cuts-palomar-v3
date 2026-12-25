@@ -1,0 +1,506 @@
+{
+  "Farey.stepDet": {
+    "unit": "prism",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "prism",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Rim.forced": {
+    "unit": "prism",
+    "source": "prism/Rim.lean",
+    "line": 19,
+    "Solution": 2637,
+    "Challenge": 366
+  },
+  "Rim.determinant": {
+    "unit": "prism",
+    "source": "prism/Rim.lean",
+    "line": 26,
+    "Solution": 2643,
+    "Challenge": 367
+  },
+  "Rim.recover": {
+    "unit": "prism",
+    "source": "prism/Rim.lean",
+    "line": 32,
+    "Solution": 2648,
+    "Challenge": 368
+  },
+  "Rim.extend": {
+    "unit": "prism",
+    "source": "prism/Rim.lean",
+    "line": 44,
+    "Solution": 2659,
+    "Challenge": 369
+  },
+  "Rim.bad": {
+    "unit": "prism",
+    "source": "prism/Rim.lean",
+    "line": 72,
+    "Solution": 2685,
+    "Challenge": 377
+  },
+  "Rim.distinct": {
+    "unit": "prism",
+    "source": "prism/Rim.lean",
+    "line": 100,
+    "Solution": 2712,
+    "Challenge": 378
+  },
+  "Placements.nodup": {
+    "unit": "prism",
+    "source": "prism/Placements.lean",
+    "line": 9,
+    "Solution": 2728,
+    "Challenge": 388
+  },
+  "Placements.spec": {
+    "unit": "prism",
+    "source": "prism/Placements.lean",
+    "line": 12,
+    "Solution": 2730,
+    "Challenge": 389
+  },
+  "Placements.double_mem": {
+    "unit": "prism",
+    "source": "prism/Placements.lean",
+    "line": 31,
+    "Solution": 2747,
+    "Challenge": 393
+  },
+  "Placements.double_nd": {
+    "unit": "prism",
+    "source": "prism/Placements.lean",
+    "line": 36,
+    "Solution": 2751,
+    "Challenge": 395
+  },
+  "Placements.enumeration": {
+    "unit": "prism",
+    "source": "prism/Placements.lean",
+    "line": 48,
+    "Solution": 2762,
+    "Challenge": 396
+  },
+  "Placements.all_maps": {
+    "unit": "prism",
+    "source": "prism/Placements.lean",
+    "line": 58,
+    "Solution": 2771,
+    "Challenge": 400
+  },
+  "Prism.base_ok": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 9,
+    "Solution": 2798,
+    "Challenge": 415
+  },
+  "Prism.sym": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 29,
+    "Solution": 2813,
+    "Challenge": 430
+  },
+  "Prism.trans": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 34,
+    "Solution": 2817,
+    "Challenge": 431
+  },
+  "Prism.joint": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 39,
+    "Solution": 2821,
+    "Challenge": 432
+  },
+  "Prism.rev": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 44,
+    "Solution": 2825,
+    "Challenge": 433
+  },
+  "Prism.edges": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 47,
+    "Solution": 2827,
+    "Challenge": 434
+  },
+  "Prism.transfer": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 51,
+    "Solution": 2830,
+    "Challenge": 435
+  },
+  "Prism.separate": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 61,
+    "Solution": 2839,
+    "Challenge": 436
+  },
+  "Prism.test": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 70,
+    "Solution": 2847,
+    "Challenge": 437
+  },
+  "Prism.no_repeat": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 75,
+    "Solution": 2851,
+    "Challenge": 438
+  },
+  "Prism.unique": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 80,
+    "Solution": 2855,
+    "Challenge": 439
+  },
+  "Prism.unit_side": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 87,
+    "Solution": 2861,
+    "Challenge": 440
+  },
+  "Prism.end_side": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 92,
+    "Solution": 2865,
+    "Challenge": 441
+  },
+  "Prism.parametrise": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 103,
+    "Solution": 2875,
+    "Challenge": 442
+  },
+  "Prism.rel_sym": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 123,
+    "Solution": 2894,
+    "Challenge": 443
+  },
+  "Prism.rel_trans": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 126,
+    "Solution": 2896,
+    "Challenge": 444
+  },
+  "Prism.adjacent": {
+    "unit": "prism",
+    "source": "prism/Prism.lean",
+    "line": 130,
+    "Solution": 2899,
+    "Challenge": 445
+  },
+  "Bases.inverse": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 14,
+    "Solution": 2916,
+    "Challenge": 458
+  },
+  "Bases.det": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 20,
+    "Solution": 2921,
+    "Challenge": 459
+  },
+  "Bases.classes": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 26,
+    "Solution": 2926,
+    "Challenge": 460
+  },
+  "Bases.equivalent": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 35,
+    "Solution": 2934,
+    "Challenge": 461
+  },
+  "Bases.change_basis": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 39,
+    "Solution": 2937,
+    "Challenge": 462
+  },
+  "Bases.prism_drawing": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 48,
+    "Solution": 2945,
+    "Challenge": 463
+  },
+  "Bases.injective_count": {
+    "unit": "prism",
+    "source": "prism/Bases.lean",
+    "line": 72,
+    "Solution": 2966,
+    "Challenge": 469
+  },
+  "PrismWalk.close": {
+    "unit": "prism",
+    "source": "prism/PrismWalk.lean",
+    "line": 14,
+    "Solution": 2994,
+    "Challenge": 483
+  },
+  "PrismWalk.chords": {
+    "unit": "prism",
+    "source": "prism/PrismWalk.lean",
+    "line": 21,
+    "Solution": 3000,
+    "Challenge": 484
+  },
+  "PrismWalk.representation": {
+    "unit": "prism",
+    "source": "prism/PrismWalk.lean",
+    "line": 31,
+    "Solution": 3009,
+    "Challenge": 485
+  },
+  "PrismWalk.lift": {
+    "unit": "prism",
+    "source": "prism/PrismWalk.lean",
+    "line": 55,
+    "Solution": 3032,
+    "Challenge": 486
+  },
+  "PrismWalk.single": {
+    "unit": "prism",
+    "source": "prism/PrismWalk.lean",
+    "line": 67,
+    "Solution": 3043,
+    "Challenge": 487
+  },
+  "PrismCount.match_count": {
+    "unit": "prism",
+    "source": "prism/PrismCount.lean",
+    "line": 7,
+    "Solution": 3055,
+    "Challenge": 496
+  },
+  "PrismCount.exact_num": {
+    "unit": "prism",
+    "source": "prism/PrismCount.lean",
+    "line": 58,
+    "Solution": 3101,
+    "Challenge": 507
+  },
+  "PrismCount.boundary": {
+    "unit": "prism",
+    "source": "prism/PrismCount.lean",
+    "line": 84,
+    "Solution": 3126,
+    "Challenge": 508
+  },
+  "PrismCount.prime_count": {
+    "unit": "prism",
+    "source": "prism/PrismCount.lean",
+    "line": 86,
+    "Solution": 3127,
+    "Challenge": 509
+  },
+  "PrismLabels.next_iff": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 33,
+    "Solution": 3192,
+    "Challenge": 536
+  },
+  "PrismLabels.codeD": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 39,
+    "Solution": 3197,
+    "Challenge": 537
+  },
+  "PrismLabels.search": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 46,
+    "Solution": 3202,
+    "Challenge": 538
+  },
+  "PrismLabels.identify": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 49,
+    "Solution": 3204,
+    "Challenge": 539
+  },
+  "PrismLabels.three": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 73,
+    "Solution": 3227,
+    "Challenge": 540
+  },
+  "PrismLabels.binary": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 75,
+    "Solution": 3228,
+    "Challenge": 541
+  },
+  "PrismLabels.colours": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 89,
+    "Solution": 3241,
+    "Challenge": 547
+  },
+  "PrismLabels.weights": {
+    "unit": "prism",
+    "source": "prism/PrismLabels.lean",
+    "line": 92,
+    "Solution": 3243,
+    "Challenge": 548
+  },
+  "HexPrism.shift_eq": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 7,
+    "Solution": 3262,
+    "Challenge": 557
+  },
+  "HexPrism.rotated": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 30,
+    "Solution": 3284,
+    "Challenge": 558
+  },
+  "HexPrism.congruent": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 54,
+    "Solution": 3307,
+    "Challenge": 559
+  },
+  "HexPrism.input": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 62,
+    "Solution": 3313,
+    "Challenge": 561
+  },
+  "HexPrism.normalized": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 73,
+    "Solution": 3323,
+    "Challenge": 562
+  },
+  "HexPrism.outside": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 87,
+    "Solution": 3335,
+    "Challenge": 564
+  },
+  "HexPrism.split_sum": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 94,
+    "Solution": 3341,
+    "Challenge": 565
+  },
+  "HexPrism.triangular": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 103,
+    "Solution": 3349,
+    "Challenge": 566
+  },
+  "HexPrism.original": {
+    "unit": "prism",
+    "source": "prism/HexPrism.lean",
+    "line": 121,
+    "Solution": 3365,
+    "Challenge": 571
+  },
+  "DrawingD.literal": {
+    "unit": "prism",
+    "source": "prism/DrawingD.lean",
+    "line": 25,
+    "Solution": 3403,
+    "Challenge": 592
+  },
+  "DrawingD.enumerate": {
+    "unit": "prism",
+    "source": "prism/DrawingD.lean",
+    "line": 50,
+    "Solution": 3427,
+    "Challenge": 593
+  },
+  "DrawingD.D": {
+    "unit": "prism",
+    "source": "prism/DrawingD.lean",
+    "line": 71,
+    "Solution": 3447,
+    "Challenge": 594
+  },
+  "DTerm.blocks": {
+    "unit": "prism",
+    "source": "prism/DTerm.lean",
+    "line": 5,
+    "Solution": 3474,
+    "Challenge": 601
+  },
+  "DTerm.smaller": {
+    "unit": "prism",
+    "source": "prism/DTerm.lean",
+    "line": 21,
+    "Solution": 3488,
+    "Challenge": 604
+  },
+  "DTerm.no_return": {
+    "unit": "prism",
+    "source": "prism/DTerm.lean",
+    "line": 35,
+    "Solution": 3500,
+    "Challenge": 608
+  },
+  "DTerm.coefficients": {
+    "unit": "prism",
+    "source": "prism/DTerm.lean",
+    "line": 44,
+    "Solution": 3508,
+    "Challenge": 609
+  },
+  "DTerm.prism": {
+    "unit": "prism",
+    "source": "prism/DTerm.lean",
+    "line": 64,
+    "Solution": 3527,
+    "Challenge": 610
+  }
+}
