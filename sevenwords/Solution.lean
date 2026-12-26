@@ -2325,7 +2325,7 @@ theorem row (p : Nat) [NeZero p] :
     seven,SevenTable.mainTerm,graphs,Bool.false_eq_true,ite_false,ite_true,Prod.mk.injEq]
   constructor <;> grind
 noncomputable def words (p : Nat) [NeZero p] : Int × Int :=
-  (((solutions p 7).filter rr).length,((solutions (2*p) 7).filter (oc p)).length)
+  (((solutions p 7).filter rr).length,((@solutions (2*p) 7 (Strata.oc._proof_1 p)).filter (oc p)).length)
 theorem all (hp : prime p) (odd : p%2=1) :
     words p=last p (Ledger.values (List.finRange p)) := by
   obtain ⟨_,_,r,o⟩ := BothTables.from_words hp odd

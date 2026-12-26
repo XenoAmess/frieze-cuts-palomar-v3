@@ -60,6 +60,15 @@ def hit (b : Bool) : Int := if b then 1 else 0
 end Sieve
 end
 section
+open Sieve
+namespace Mixing
+variable {X : Type}
+def walks (N : X → List X) (e : X → X → Bool) (y : X) : Nat → X → Int
+  | 0 => fun x => hit (e x y)
+  | k+1 => fun x => total (N x) (walks N e y k)
+end Mixing
+end
+section
 open Cuts
 namespace Strata
 open scoped Fin.IntCast
@@ -212,6 +221,15 @@ def nextRule (g : Tests) (l : List Nat) (i : Nat) : Rule :=
   | [a] => (2,a,((l.filter fun u => link g 1 a u).headD 0))
   | a::b::_ => (if link g 1 a i then 1 else 0,a,b)
   | [] => (2,0,0)
+def admissible (g : Tests) (l : List Nat) (i : Nat) (r : Rule) :=
+  letI := natEq
+  decide (r.2.1 ∈ l ∧ r.2.2 ∈ l ∧ r.2.1 ≠ r.2.2) &&
+  (if r.1=2 then link g 1 r.2.1 i && link g 1 r.2.1 r.2.2
+   else decide (r.1≤1) && link g r.1 r.2.1 i && link g 1 r.2.2 i)
+def checked (n : Nat) (g : Tests) (l : List Nat) : List Nat → Bool
+  | [] => letI := natEq; (List.range n).all fun u => decide (u ∈ l)
+  | i::tail => letI := natEq; decide (i<n ∧ i ∉ l) && admissible g l i (nextRule g l i) &&
+      checked n g (l++[i]) tail
 end Recipe
 end
 section
@@ -252,6 +270,11 @@ section
 namespace Polys
 variable {R : Type} [CommRing R]
 abbrev P := List Int
+def attach (a : Int) (u : P) : P :=
+  if a=0 ∧ u=[] then [] else a::u
+def times (a : Int) : P → P
+  | [] => []
+  | b::v => attach (a*b) (times a v)
 def atX (x : R) : P → R
   | [] => 0
   | a::u => @Int.cast R Ring.intCast a + x * atX x u
