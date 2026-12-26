@@ -134,3 +134,13 @@ give each feasible class exactly once. For the twelve ordered graphs a
 signed determinant test reduces 200 candidate strings to the 30 listed in
 the certificate. Each term still tests the full vector configuration.
 Its polynomial description and evaluation require further verification.
+
+## From placements to polynomials
+
+The [polynomial certificate](bridge/RESULTS.md) gives the full equations
+and exclusion lists for each retained string, in graph order A to L.
+A list of integers is a polynomial in ascending degree. The empty list
+is zero. Each equation must vanish. In each forbidden group at least one
+entry must be nonzero. A free parameter ranges over the field, and a
+string without a free step uses the singleton input 0. The count identity
+and the pointwise equivalence hold at every odd prime.

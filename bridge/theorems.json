@@ -1,0 +1,422 @@
+{
+  "Farey.stepDet": {
+    "unit": "bridge",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 104
+  },
+  "Residues.inverse_exists": {
+    "unit": "bridge",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 139
+  },
+  "Assignments.seedDet": {
+    "unit": "bridge",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3794,
+    "Challenge": 211
+  },
+  "Recipe.natEq": {
+    "unit": "bridge",
+    "source": "placing/Recipe.lean",
+    "line": 7,
+    "Solution": 4889,
+    "Challenge": 346
+  },
+  "Recipe.clauseEq": {
+    "unit": "bridge",
+    "source": "placing/Recipe.lean",
+    "line": 11,
+    "Solution": 4892,
+    "Challenge": 347
+  },
+  "Polys.head": {
+    "unit": "bridge",
+    "source": "bridge/Polys.lean",
+    "line": 31,
+    "Solution": 5527,
+    "Challenge": 542
+  },
+  "Polys.add": {
+    "unit": "bridge",
+    "source": "bridge/Polys.lean",
+    "line": 40,
+    "Solution": 5535,
+    "Challenge": 543
+  },
+  "Polys.scale": {
+    "unit": "bridge",
+    "source": "bridge/Polys.lean",
+    "line": 51,
+    "Solution": 5545,
+    "Challenge": 544
+  },
+  "Polys.mul": {
+    "unit": "bridge",
+    "source": "bridge/Polys.lean",
+    "line": 59,
+    "Solution": 5552,
+    "Challenge": 545
+  },
+  "Polys.sub": {
+    "unit": "bridge",
+    "source": "bridge/Polys.lean",
+    "line": 67,
+    "Solution": 5559,
+    "Challenge": 546
+  },
+  "Polys.constants": {
+    "unit": "bridge",
+    "source": "bridge/Polys.lean",
+    "line": 72,
+    "Solution": 5563,
+    "Challenge": 547
+  },
+  "Triples.origin": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 37,
+    "Solution": 5594,
+    "Challenge": 575
+  },
+  "Triples.overwrite": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 46,
+    "Solution": 5602,
+    "Challenge": 576
+  },
+  "Triples.nozero": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 52,
+    "Solution": 5607,
+    "Challenge": 577
+  },
+  "Triples.area": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 64,
+    "Solution": 5617,
+    "Challenge": 579
+  },
+  "Triples.nonzero": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 69,
+    "Solution": 5621,
+    "Challenge": 580
+  },
+  "Triples.freeStep": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 74,
+    "Solution": 5625,
+    "Challenge": 581
+  },
+  "Triples.twoStep": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 80,
+    "Solution": 5630,
+    "Challenge": 582
+  },
+  "Triples.choice": {
+    "unit": "bridge",
+    "source": "bridge/Triples.lean",
+    "line": 89,
+    "Solution": 5638,
+    "Challenge": 583
+  },
+  "Bans.pairs": {
+    "unit": "bridge",
+    "source": "bridge/Bans.lean",
+    "line": 31,
+    "Solution": 5670,
+    "Challenge": 608
+  },
+  "Bans.prefixRows": {
+    "unit": "bridge",
+    "source": "bridge/Bans.lean",
+    "line": 39,
+    "Solution": 5677,
+    "Challenge": 609
+  },
+  "Bans.apart": {
+    "unit": "bridge",
+    "source": "bridge/Bans.lean",
+    "line": 52,
+    "Solution": 5689,
+    "Challenge": 610
+  },
+  "Bans.appendStep": {
+    "unit": "bridge",
+    "source": "bridge/Bans.lean",
+    "line": 76,
+    "Solution": 5712,
+    "Challenge": 611
+  },
+  "Residual.incident": {
+    "unit": "bridge",
+    "source": "bridge/Residual.lean",
+    "line": 20,
+    "Solution": 5739,
+    "Challenge": 629
+  },
+  "Residual.squares": {
+    "unit": "bridge",
+    "source": "bridge/Residual.lean",
+    "line": 24,
+    "Solution": 5741,
+    "Challenge": 631
+  },
+  "Residual.vanishes": {
+    "unit": "bridge",
+    "source": "bridge/Residual.lean",
+    "line": 31,
+    "Solution": 5747,
+    "Challenge": 632
+  },
+  "Residual.allEdges": {
+    "unit": "bridge",
+    "source": "bridge/Residual.lean",
+    "line": 49,
+    "Solution": 5764,
+    "Challenge": 633
+  },
+  "Residual.alive": {
+    "unit": "bridge",
+    "source": "bridge/Residual.lean",
+    "line": 73,
+    "Solution": 5786,
+    "Challenge": 634
+  },
+  "Residual.terminal": {
+    "unit": "bridge",
+    "source": "bridge/Residual.lean",
+    "line": 84,
+    "Solution": 5796,
+    "Challenge": 635
+  },
+  "Clear.stalled": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 23,
+    "Solution": 5828,
+    "Challenge": 655
+  },
+  "Clear.lost": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 27,
+    "Solution": 5831,
+    "Challenge": 656
+  },
+  "Clear.more": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 32,
+    "Solution": 5835,
+    "Challenge": 657
+  },
+  "Clear.translate": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 43,
+    "Solution": 5844,
+    "Challenge": 658
+  },
+  "Clear.distinctBase": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 93,
+    "Solution": 5893,
+    "Challenge": 659
+  },
+  "Clear.pointwise": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 101,
+    "Solution": 5900,
+    "Challenge": 660
+  },
+  "Clear.weight_eq": {
+    "unit": "bridge",
+    "source": "bridge/Clear.lean",
+    "line": 121,
+    "Solution": 5918,
+    "Challenge": 663
+  },
+  "Atlas.exactA": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 20,
+    "Solution": 5937,
+    "Challenge": 678
+  },
+  "Atlas.exactB": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 26,
+    "Solution": 5941,
+    "Challenge": 682
+  },
+  "Atlas.exactC": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 32,
+    "Solution": 5945,
+    "Challenge": 686
+  },
+  "Atlas.exactD": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 38,
+    "Solution": 5949,
+    "Challenge": 690
+  },
+  "Atlas.exactE": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 44,
+    "Solution": 5953,
+    "Challenge": 694
+  },
+  "Atlas.exactF": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 52,
+    "Solution": 5959,
+    "Challenge": 700
+  },
+  "Atlas.exactG": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 60,
+    "Solution": 5965,
+    "Challenge": 706
+  },
+  "Atlas.exactH": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 66,
+    "Solution": 5969,
+    "Challenge": 710
+  },
+  "Atlas.exactI": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 72,
+    "Solution": 5973,
+    "Challenge": 714
+  },
+  "Atlas.exactJ": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 80,
+    "Solution": 5979,
+    "Challenge": 720
+  },
+  "Atlas.exactK": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 86,
+    "Solution": 5983,
+    "Challenge": 724
+  },
+  "Atlas.exactL": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 92,
+    "Solution": 5987,
+    "Challenge": 728
+  },
+  "Atlas.collected": {
+    "unit": "bridge",
+    "source": "bridge/Atlas.lean",
+    "line": 96,
+    "Solution": 5989,
+    "Challenge": 730
+  },
+  "Screens.zero": {
+    "unit": "bridge",
+    "source": "bridge/Screens.lean",
+    "line": 13,
+    "Solution": 6003,
+    "Challenge": 742
+  },
+  "Screens.necessary": {
+    "unit": "bridge",
+    "source": "bridge/Screens.lean",
+    "line": 22,
+    "Solution": 6011,
+    "Challenge": 743
+  },
+  "Screens.rejected": {
+    "unit": "bridge",
+    "source": "bridge/Screens.lean",
+    "line": 29,
+    "Solution": 6017,
+    "Challenge": 744
+  },
+  "Screens.identityTest": {
+    "unit": "bridge",
+    "source": "bridge/Screens.lean",
+    "line": 40,
+    "Solution": 6026,
+    "Challenge": 745
+  },
+  "Screens.totals": {
+    "unit": "bridge",
+    "source": "bridge/Screens.lean",
+    "line": 42,
+    "Solution": 6027,
+    "Challenge": 746
+  },
+  "Bridge.align": {
+    "unit": "bridge",
+    "source": "bridge/Bridge.lean",
+    "line": 9,
+    "Solution": 6041,
+    "Challenge": 754
+  },
+  "Bridge.identify": {
+    "unit": "bridge",
+    "source": "bridge/Bridge.lean",
+    "line": 17,
+    "Solution": 6048,
+    "Challenge": 755
+  },
+  "Bridge.order": {
+    "unit": "bridge",
+    "source": "bridge/Bridge.lean",
+    "line": 25,
+    "Solution": 6055,
+    "Challenge": 756
+  },
+  "Bridge.atParameter": {
+    "unit": "bridge",
+    "source": "bridge/Bridge.lean",
+    "line": 42,
+    "Solution": 6070,
+    "Challenge": 758
+  },
+  "Bridge.count": {
+    "unit": "bridge",
+    "source": "bridge/Bridge.lean",
+    "line": 50,
+    "Solution": 6077,
+    "Challenge": 759
+  },
+  "Bridge.certificate": {
+    "unit": "bridge",
+    "source": "bridge/Bridge.lean",
+    "line": 60,
+    "Solution": 6086,
+    "Challenge": 760
+  }
+}
