@@ -1,0 +1,93 @@
+{
+  "ExpBound.tangent": {
+    "unit": "exponential",
+    "source": "exponential/ExpBound.lean",
+    "line": 10,
+    "Solution": 14,
+    "Challenge": 128
+  },
+  "ExpBound.one_sided": {
+    "unit": "exponential",
+    "source": "exponential/ExpBound.lean",
+    "line": 26,
+    "Solution": 29,
+    "Challenge": 130
+  },
+  "ExpBound.lipschitz": {
+    "unit": "exponential",
+    "source": "exponential/ExpBound.lean",
+    "line": 33,
+    "Solution": 35,
+    "Challenge": 132
+  },
+  "ExpBound.separate": {
+    "unit": "exponential",
+    "source": "exponential/ExpBound.lean",
+    "line": 45,
+    "Solution": 45,
+    "Challenge": 135
+  },
+  "ExpBound.uniform": {
+    "unit": "exponential",
+    "source": "exponential/ExpBound.lean",
+    "line": 75,
+    "Solution": 74,
+    "Challenge": 138
+  },
+  "RateBridge.add": {
+    "unit": "exponential",
+    "source": "exponential/RateBridge.lean",
+    "line": 6,
+    "Solution": 96,
+    "Challenge": 149
+  },
+  "RateBridge.mul": {
+    "unit": "exponential",
+    "source": "exponential/RateBridge.lean",
+    "line": 14,
+    "Solution": 103,
+    "Challenge": 151
+  },
+  "RateBridge.individual": {
+    "unit": "exponential",
+    "source": "exponential/RateBridge.lean",
+    "line": 25,
+    "Solution": 113,
+    "Challenge": 154
+  },
+  "RateBridge.from_sum": {
+    "unit": "exponential",
+    "source": "exponential/RateBridge.lean",
+    "line": 36,
+    "Solution": 123,
+    "Challenge": 157
+  },
+  "RateBridge.from_product": {
+    "unit": "exponential",
+    "source": "exponential/RateBridge.lean",
+    "line": 46,
+    "Solution": 132,
+    "Challenge": 160
+  },
+  "Probability.combine": {
+    "unit": "exponential",
+    "source": "exponential/Probability.lean",
+    "line": 5,
+    "Solution": 148,
+    "Challenge": 169
+  },
+  "AvoidLaw.recast": {
+    "unit": "exponential",
+    "source": "exponential/AvoidLaw.lean",
+    "line": 7,
+    "Solution": 182,
+    "Challenge": 183
+  },
+  "AvoidLaw.original": {
+    "unit": "exponential",
+    "source": "exponential/AvoidLaw.lean",
+    "line": 9,
+    "Solution": 183,
+    "Challenge": 184
+  }
+}

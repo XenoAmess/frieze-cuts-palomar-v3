@@ -266,3 +266,11 @@ the two-bridge weights and the finite product bound without any
 independence assumption. For any set S of diagonals at n at least
 seven, with m distinct endpoints, the error is at most
 722955 m |S|/p^2. The passage to the exponential is separate.
+
+## Uniform exponential avoidance
+
+[AvoidLaw.original](exponential/RESULTS.md) bounds the absolute
+difference between the avoidance probability and exp(-L(S)/p)
+by 725019 m |S|/p^2 for every n at least seven and every family
+S of diagonals. Here m counts distinct endpoints. The proof uses
+the word counts above and Mathlib for real arithmetic.

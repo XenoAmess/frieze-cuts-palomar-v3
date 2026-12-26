@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ExpBound.tangent",
+    "ExpBound.one_sided",
+    "ExpBound.lipschitz",
+    "ExpBound.separate",
+    "ExpBound.uniform",
+    "RateBridge.add",
+    "RateBridge.mul",
+    "RateBridge.individual",
+    "RateBridge.from_sum",
+    "RateBridge.from_product",
+    "Probability.combine",
+    "AvoidLaw.recast",
+    "AvoidLaw.original"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
