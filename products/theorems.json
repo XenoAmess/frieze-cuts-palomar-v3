@@ -1,0 +1,499 @@
+{
+  "Farey.stepDet": {
+    "unit": "products",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "products",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 257
+  },
+  "ProductCuts.matrix": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 44,
+    "Solution": 4153,
+    "Challenge": 661
+  },
+  "ProductCuts.pairScalar": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 52,
+    "Solution": 4160,
+    "Challenge": 662
+  },
+  "ProductCuts.signs": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 61,
+    "Solution": 4168,
+    "Challenge": 663
+  },
+  "ProductCuts.both": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 73,
+    "Solution": 4179,
+    "Challenge": 664
+  },
+  "ProductCuts.turns": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 82,
+    "Solution": 4187,
+    "Challenge": 665
+  },
+  "ProductCuts.sync": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 86,
+    "Solution": 4190,
+    "Challenge": 666
+  },
+  "ProductCuts.reducible_iff": {
+    "unit": "products",
+    "source": "products/ProductCuts.lean",
+    "line": 93,
+    "Solution": 4196,
+    "Challenge": 667
+  },
+  "FieldWords.words_nd": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 13,
+    "Solution": 4210,
+    "Challenge": 679
+  },
+  "FieldWords.words_mem": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 22,
+    "Solution": 4218,
+    "Challenge": 680
+  },
+  "FieldWords.alphabet_nd": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 40,
+    "Solution": 4234,
+    "Challenge": 682
+  },
+  "FieldWords.alphabet_full": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 43,
+    "Solution": 4236,
+    "Challenge": 683
+  },
+  "FieldWords.members": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 51,
+    "Solution": 4241,
+    "Challenge": 687
+  },
+  "FieldWords.nodup": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 55,
+    "Solution": 4244,
+    "Challenge": 688
+  },
+  "FieldWords.projected": {
+    "unit": "products",
+    "source": "products/FieldWords.lean",
+    "line": 58,
+    "Solution": 4246,
+    "Challenge": 689
+  },
+  "ProductSieve.common": {
+    "unit": "products",
+    "source": "products/ProductSieve.lean",
+    "line": 9,
+    "Solution": 4277,
+    "Challenge": 701
+  },
+  "ProductSieve.actual": {
+    "unit": "products",
+    "source": "products/ProductSieve.lean",
+    "line": 15,
+    "Solution": 4282,
+    "Challenge": 702
+  },
+  "ProductSieve.ordinary": {
+    "unit": "products",
+    "source": "products/ProductSieve.lean",
+    "line": 35,
+    "Solution": 4300,
+    "Challenge": 705
+  },
+  "ProductSieve.product": {
+    "unit": "products",
+    "source": "products/ProductSieve.lean",
+    "line": 72,
+    "Solution": 4336,
+    "Challenge": 706
+  },
+  "ProductSieve.obstruction": {
+    "unit": "products",
+    "source": "products/ProductSieve.lean",
+    "line": 88,
+    "Solution": 4351,
+    "Challenge": 707
+  },
+  "FieldSieve.edges": {
+    "unit": "products",
+    "source": "products/FieldSieve.lean",
+    "line": 17,
+    "Solution": 4390,
+    "Challenge": 722
+  },
+  "FieldSieve.fixed_count": {
+    "unit": "products",
+    "source": "products/FieldSieve.lean",
+    "line": 30,
+    "Solution": 4401,
+    "Challenge": 726
+  },
+  "FieldSieve.all_edges": {
+    "unit": "products",
+    "source": "products/FieldSieve.lean",
+    "line": 48,
+    "Solution": 4417,
+    "Challenge": 729
+  },
+  "FieldSieve.sieve": {
+    "unit": "products",
+    "source": "products/FieldSieve.lean",
+    "line": 63,
+    "Solution": 4430,
+    "Challenge": 737
+  },
+  "FieldSieve.normalized": {
+    "unit": "products",
+    "source": "products/FieldSieve.lean",
+    "line": 79,
+    "Solution": 4445,
+    "Challenge": 738
+  },
+  "FieldMass.restrict": {
+    "unit": "products",
+    "source": "products/FieldMass.lean",
+    "line": 16,
+    "Solution": 4466,
+    "Challenge": 753
+  },
+  "FieldMass.mass_one": {
+    "unit": "products",
+    "source": "products/FieldMass.lean",
+    "line": 27,
+    "Solution": 4476,
+    "Challenge": 754
+  },
+  "FieldMass.realize": {
+    "unit": "products",
+    "source": "products/FieldMass.lean",
+    "line": 65,
+    "Solution": 4513,
+    "Challenge": 755
+  },
+  "FieldMass.index_odd": {
+    "unit": "products",
+    "source": "products/FieldMass.lean",
+    "line": 85,
+    "Solution": 4532,
+    "Challenge": 756
+  },
+  "FieldWeights.tested": {
+    "unit": "products",
+    "source": "products/FieldWeights.lean",
+    "line": 8,
+    "Solution": 4548,
+    "Challenge": 765
+  },
+  "FieldWeights.block": {
+    "unit": "products",
+    "source": "products/FieldWeights.lean",
+    "line": 27,
+    "Solution": 4564,
+    "Challenge": 776
+  },
+  "FieldWeights.empty": {
+    "unit": "products",
+    "source": "products/FieldWeights.lean",
+    "line": 62,
+    "Solution": 4598,
+    "Challenge": 777
+  },
+  "FieldWeights.collect": {
+    "unit": "products",
+    "source": "products/FieldWeights.lean",
+    "line": 71,
+    "Solution": 4605,
+    "Challenge": 780
+  },
+  "FieldWeights.original": {
+    "unit": "products",
+    "source": "products/FieldWeights.lean",
+    "line": 91,
+    "Solution": 4624,
+    "Challenge": 781
+  },
+  "FieldFive.shape": {
+    "unit": "products",
+    "source": "products/FieldFive.lean",
+    "line": 21,
+    "Solution": 4660,
+    "Challenge": 803
+  },
+  "FieldFive.pair": {
+    "unit": "products",
+    "source": "products/FieldFive.lean",
+    "line": 26,
+    "Solution": 4665,
+    "Challenge": 804
+  },
+  "FieldFive.flags": {
+    "unit": "products",
+    "source": "products/FieldFive.lean",
+    "line": 32,
+    "Solution": 4671,
+    "Challenge": 805
+  },
+  "FieldFive.convert": {
+    "unit": "products",
+    "source": "products/FieldFive.lean",
+    "line": 57,
+    "Solution": 4696,
+    "Challenge": 806
+  },
+  "FieldFive.cyclic": {
+    "unit": "products",
+    "source": "products/FieldFive.lean",
+    "line": 65,
+    "Solution": 4704,
+    "Challenge": 807
+  },
+  "FieldFive.rows": {
+    "unit": "products",
+    "source": "products/FieldFive.lean",
+    "line": 88,
+    "Solution": 4727,
+    "Challenge": 808
+  },
+  "FieldPent.triple": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 8,
+    "Solution": 4770,
+    "Challenge": 818
+  },
+  "FieldPent.middle": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 15,
+    "Solution": 4777,
+    "Challenge": 819
+  },
+  "FieldPent.forward": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 41,
+    "Solution": 4803,
+    "Challenge": 830
+  },
+  "FieldPent.backward": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 56,
+    "Solution": 4818,
+    "Challenge": 831
+  },
+  "FieldPent.signed_mul": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 78,
+    "Solution": 4840,
+    "Challenge": 836
+  },
+  "FieldPent.compatible": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 81,
+    "Solution": 4843,
+    "Challenge": 837
+  },
+  "FieldPent.inject": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 92,
+    "Solution": 4854,
+    "Challenge": 838
+  },
+  "FieldPent.pts_spec": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 109,
+    "Solution": 4871,
+    "Challenge": 841
+  },
+  "FieldPent.pts_nd": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 111,
+    "Solution": 4873,
+    "Challenge": 842
+  },
+  "FieldPent.biject": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 113,
+    "Solution": 4875,
+    "Challenge": 843
+  },
+  "FieldPent.twice": {
+    "unit": "products",
+    "source": "products/FieldPent.lean",
+    "line": 137,
+    "Solution": 4899,
+    "Challenge": 844
+  },
+  "FieldFactors.distinct": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 9,
+    "Solution": 4913,
+    "Challenge": 854
+  },
+  "FieldFactors.divide": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 13,
+    "Solution": 4917,
+    "Challenge": 855
+  },
+  "FieldFactors.split_zero": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 17,
+    "Solution": 4921,
+    "Challenge": 856
+  },
+  "FieldFactors.nz_mem": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 26,
+    "Solution": 4930,
+    "Challenge": 861
+  },
+  "FieldFactors.perms": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 28,
+    "Solution": 4932,
+    "Challenge": 862
+  },
+  "FieldFactors.pairs_nd": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 33,
+    "Solution": 4937,
+    "Challenge": 863
+  },
+  "FieldFactors.single": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 57,
+    "Solution": 4961,
+    "Challenge": 864
+  },
+  "FieldFactors.adjacent": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 80,
+    "Solution": 4984,
+    "Challenge": 867
+  },
+  "FieldFactors.apart": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 100,
+    "Solution": 5004,
+    "Challenge": 868
+  },
+  "FieldFactors.consecutive": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 111,
+    "Solution": 5015,
+    "Challenge": 869
+  },
+  "FieldFactors.impossible": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 129,
+    "Solution": 5033,
+    "Challenge": 870
+  },
+  "FieldFactors.seven": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 140,
+    "Solution": 5044,
+    "Challenge": 871
+  },
+  "FieldFactors.pentagon": {
+    "unit": "products",
+    "source": "products/FieldFactors.lean",
+    "line": 147,
+    "Solution": 5050,
+    "Challenge": 872
+  },
+  "Extension.representatives": {
+    "unit": "products",
+    "source": "products/Extension.lean",
+    "line": 10,
+    "Solution": 5063,
+    "Challenge": 880
+  },
+  "Extension.evaluateRows": {
+    "unit": "products",
+    "source": "products/Extension.lean",
+    "line": 33,
+    "Solution": 5084,
+    "Challenge": 887
+  },
+  "Extension.six": {
+    "unit": "products",
+    "source": "products/Extension.lean",
+    "line": 43,
+    "Solution": 5093,
+    "Challenge": 888
+  },
+  "Extension.seven": {
+    "unit": "products",
+    "source": "products/Extension.lean",
+    "line": 48,
+    "Solution": 5097,
+    "Challenge": 889
+  },
+  "Extension.characteristics": {
+    "unit": "products",
+    "source": "products/Extension.lean",
+    "line": 53,
+    "Solution": 5101,
+    "Challenge": 890
+  },
+  "Extension.transfer": {
+    "unit": "products",
+    "source": "products/Extension.lean",
+    "line": 66,
+    "Solution": 5113,
+    "Challenge": 891
+  }
+}

@@ -172,3 +172,12 @@ Each of the two sieves at each length gives a literal equality of sparse
 integer polynomials. The twelve surviving graph counts can be assigned
 independently. A witness for the normalization exists and every admissible
 choice produces the same six rows for every recursion depth at least eight.
+
+## Finite field products
+
+[Extension.transfer](products/RESULTS.md) uses the actual product ring
+with the binary field. It gives the common cut criterion, the normalized
+sieves for lengths at least five, and the two length-five counts for
+fields of characteristic at least seven. For lengths six and seven it
+gives both counts in terms of the same graph inventories. The evaluations
+of those sums over general finite fields require further work.

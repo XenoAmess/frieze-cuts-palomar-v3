@@ -1,0 +1,77 @@
+# Proof targets
+
+For the product of the binary field with a finite field, common cuts, both normalized sieves, the two pentagon formulas in characteristic at least seven and the weighted sums on all 47 and 382 graphs.
+
+| Name | Statement | Proof |
+|---|---|---|
+| Farey.stepDet | [line 130](Challenge.lean#L130) | [line 711](Solution.lean#L711) |
+| Residues.inverse_exists | [line 257](Challenge.lean#L257) | [line 2427](Solution.lean#L2427) |
+| ProductCuts.matrix | [line 661](Challenge.lean#L661) | [line 4153](Solution.lean#L4153) |
+| ProductCuts.pairScalar | [line 662](Challenge.lean#L662) | [line 4160](Solution.lean#L4160) |
+| ProductCuts.signs | [line 663](Challenge.lean#L663) | [line 4168](Solution.lean#L4168) |
+| ProductCuts.both | [line 664](Challenge.lean#L664) | [line 4179](Solution.lean#L4179) |
+| ProductCuts.turns | [line 665](Challenge.lean#L665) | [line 4187](Solution.lean#L4187) |
+| ProductCuts.sync | [line 666](Challenge.lean#L666) | [line 4190](Solution.lean#L4190) |
+| ProductCuts.reducible_iff | [line 667](Challenge.lean#L667) | [line 4196](Solution.lean#L4196) |
+| FieldWords.words_nd | [line 679](Challenge.lean#L679) | [line 4210](Solution.lean#L4210) |
+| FieldWords.words_mem | [line 680](Challenge.lean#L680) | [line 4218](Solution.lean#L4218) |
+| FieldWords.alphabet_nd | [line 682](Challenge.lean#L682) | [line 4234](Solution.lean#L4234) |
+| FieldWords.alphabet_full | [line 683](Challenge.lean#L683) | [line 4236](Solution.lean#L4236) |
+| FieldWords.members | [line 687](Challenge.lean#L687) | [line 4241](Solution.lean#L4241) |
+| FieldWords.nodup | [line 688](Challenge.lean#L688) | [line 4244](Solution.lean#L4244) |
+| FieldWords.projected | [line 689](Challenge.lean#L689) | [line 4246](Solution.lean#L4246) |
+| ProductSieve.common | [line 701](Challenge.lean#L701) | [line 4277](Solution.lean#L4277) |
+| ProductSieve.actual | [line 702](Challenge.lean#L702) | [line 4282](Solution.lean#L4282) |
+| ProductSieve.ordinary | [line 705](Challenge.lean#L705) | [line 4300](Solution.lean#L4300) |
+| ProductSieve.product | [line 706](Challenge.lean#L706) | [line 4336](Solution.lean#L4336) |
+| ProductSieve.obstruction | [line 707](Challenge.lean#L707) | [line 4351](Solution.lean#L4351) |
+| FieldSieve.edges | [line 722](Challenge.lean#L722) | [line 4390](Solution.lean#L4390) |
+| FieldSieve.fixed_count | [line 726](Challenge.lean#L726) | [line 4401](Solution.lean#L4401) |
+| FieldSieve.all_edges | [line 729](Challenge.lean#L729) | [line 4417](Solution.lean#L4417) |
+| FieldSieve.sieve | [line 737](Challenge.lean#L737) | [line 4430](Solution.lean#L4430) |
+| FieldSieve.normalized | [line 738](Challenge.lean#L738) | [line 4445](Solution.lean#L4445) |
+| FieldMass.restrict | [line 753](Challenge.lean#L753) | [line 4466](Solution.lean#L4466) |
+| FieldMass.mass_one | [line 754](Challenge.lean#L754) | [line 4476](Solution.lean#L4476) |
+| FieldMass.realize | [line 755](Challenge.lean#L755) | [line 4513](Solution.lean#L4513) |
+| FieldMass.index_odd | [line 756](Challenge.lean#L756) | [line 4532](Solution.lean#L4532) |
+| FieldWeights.tested | [line 765](Challenge.lean#L765) | [line 4548](Solution.lean#L4548) |
+| FieldWeights.block | [line 776](Challenge.lean#L776) | [line 4564](Solution.lean#L4564) |
+| FieldWeights.empty | [line 777](Challenge.lean#L777) | [line 4598](Solution.lean#L4598) |
+| FieldWeights.collect | [line 780](Challenge.lean#L780) | [line 4605](Solution.lean#L4605) |
+| FieldWeights.original | [line 781](Challenge.lean#L781) | [line 4624](Solution.lean#L4624) |
+| FieldFive.shape | [line 803](Challenge.lean#L803) | [line 4660](Solution.lean#L4660) |
+| FieldFive.pair | [line 804](Challenge.lean#L804) | [line 4665](Solution.lean#L4665) |
+| FieldFive.flags | [line 805](Challenge.lean#L805) | [line 4671](Solution.lean#L4671) |
+| FieldFive.convert | [line 806](Challenge.lean#L806) | [line 4696](Solution.lean#L4696) |
+| FieldFive.cyclic | [line 807](Challenge.lean#L807) | [line 4704](Solution.lean#L4704) |
+| FieldFive.rows | [line 808](Challenge.lean#L808) | [line 4727](Solution.lean#L4727) |
+| FieldPent.triple | [line 818](Challenge.lean#L818) | [line 4770](Solution.lean#L4770) |
+| FieldPent.middle | [line 819](Challenge.lean#L819) | [line 4777](Solution.lean#L4777) |
+| FieldPent.forward | [line 830](Challenge.lean#L830) | [line 4803](Solution.lean#L4803) |
+| FieldPent.backward | [line 831](Challenge.lean#L831) | [line 4818](Solution.lean#L4818) |
+| FieldPent.signed_mul | [line 836](Challenge.lean#L836) | [line 4840](Solution.lean#L4840) |
+| FieldPent.compatible | [line 837](Challenge.lean#L837) | [line 4843](Solution.lean#L4843) |
+| FieldPent.inject | [line 838](Challenge.lean#L838) | [line 4854](Solution.lean#L4854) |
+| FieldPent.pts_spec | [line 841](Challenge.lean#L841) | [line 4871](Solution.lean#L4871) |
+| FieldPent.pts_nd | [line 842](Challenge.lean#L842) | [line 4873](Solution.lean#L4873) |
+| FieldPent.biject | [line 843](Challenge.lean#L843) | [line 4875](Solution.lean#L4875) |
+| FieldPent.twice | [line 844](Challenge.lean#L844) | [line 4899](Solution.lean#L4899) |
+| FieldFactors.distinct | [line 854](Challenge.lean#L854) | [line 4913](Solution.lean#L4913) |
+| FieldFactors.divide | [line 855](Challenge.lean#L855) | [line 4917](Solution.lean#L4917) |
+| FieldFactors.split_zero | [line 856](Challenge.lean#L856) | [line 4921](Solution.lean#L4921) |
+| FieldFactors.nz_mem | [line 861](Challenge.lean#L861) | [line 4930](Solution.lean#L4930) |
+| FieldFactors.perms | [line 862](Challenge.lean#L862) | [line 4932](Solution.lean#L4932) |
+| FieldFactors.pairs_nd | [line 863](Challenge.lean#L863) | [line 4937](Solution.lean#L4937) |
+| FieldFactors.single | [line 864](Challenge.lean#L864) | [line 4961](Solution.lean#L4961) |
+| FieldFactors.adjacent | [line 867](Challenge.lean#L867) | [line 4984](Solution.lean#L4984) |
+| FieldFactors.apart | [line 868](Challenge.lean#L868) | [line 5004](Solution.lean#L5004) |
+| FieldFactors.consecutive | [line 869](Challenge.lean#L869) | [line 5015](Solution.lean#L5015) |
+| FieldFactors.impossible | [line 870](Challenge.lean#L870) | [line 5033](Solution.lean#L5033) |
+| FieldFactors.seven | [line 871](Challenge.lean#L871) | [line 5044](Solution.lean#L5044) |
+| FieldFactors.pentagon | [line 872](Challenge.lean#L872) | [line 5050](Solution.lean#L5050) |
+| Extension.representatives | [line 880](Challenge.lean#L880) | [line 5063](Solution.lean#L5063) |
+| Extension.evaluateRows | [line 887](Challenge.lean#L887) | [line 5084](Solution.lean#L5084) |
+| Extension.six | [line 888](Challenge.lean#L888) | [line 5093](Solution.lean#L5093) |
+| Extension.seven | [line 889](Challenge.lean#L889) | [line 5097](Solution.lean#L5097) |
+| Extension.characteristics | [line 890](Challenge.lean#L890) | [line 5101](Solution.lean#L5101) |
+| Extension.transfer | [line 891](Challenge.lean#L891) | [line 5113](Solution.lean#L5113) |
