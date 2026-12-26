@@ -1,0 +1,422 @@
+{
+  "Farey.stepDet": {
+    "unit": "lists",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 129
+  },
+  "Span.cycle": {
+    "unit": "lists",
+    "source": "lists/Span.lean",
+    "line": 26,
+    "Solution": 4944,
+    "Challenge": 482
+  },
+  "Span.forward": {
+    "unit": "lists",
+    "source": "lists/Span.lean",
+    "line": 31,
+    "Solution": 4948,
+    "Challenge": 484
+  },
+  "Span.backward": {
+    "unit": "lists",
+    "source": "lists/Span.lean",
+    "line": 36,
+    "Solution": 4952,
+    "Challenge": 486
+  },
+  "Span.unique": {
+    "unit": "lists",
+    "source": "lists/Span.lean",
+    "line": 42,
+    "Solution": 4957,
+    "Challenge": 488
+  },
+  "Span.triples": {
+    "unit": "lists",
+    "source": "lists/Span.lean",
+    "line": 49,
+    "Solution": 4963,
+    "Challenge": 490
+  },
+  "Bank.perm": {
+    "unit": "lists",
+    "source": "lists/Bank.lean",
+    "line": 7,
+    "Solution": 4984,
+    "Challenge": 500
+  },
+  "Bank.size": {
+    "unit": "lists",
+    "source": "lists/Bank.lean",
+    "line": 19,
+    "Solution": 4995,
+    "Challenge": 501
+  },
+  "Bank.proper_cut": {
+    "unit": "lists",
+    "source": "lists/Bank.lean",
+    "line": 47,
+    "Solution": 5022,
+    "Challenge": 504
+  },
+  "Bank.original": {
+    "unit": "lists",
+    "source": "lists/Bank.lean",
+    "line": 52,
+    "Solution": 5026,
+    "Challenge": 505
+  },
+  "Reading.direct": {
+    "unit": "lists",
+    "source": "lists/Reading.lean",
+    "line": 12,
+    "Solution": 5057,
+    "Challenge": 519
+  },
+  "Reading.other": {
+    "unit": "lists",
+    "source": "lists/Reading.lean",
+    "line": 18,
+    "Solution": 5062,
+    "Challenge": 521
+  },
+  "Reading.oriented": {
+    "unit": "lists",
+    "source": "lists/Reading.lean",
+    "line": 25,
+    "Solution": 5068,
+    "Challenge": 524
+  },
+  "Reading.following": {
+    "unit": "lists",
+    "source": "lists/Reading.lean",
+    "line": 42,
+    "Solution": 5084,
+    "Challenge": 528
+  },
+  "Reading.triple": {
+    "unit": "lists",
+    "source": "lists/Reading.lean",
+    "line": 49,
+    "Solution": 5090,
+    "Challenge": 530
+  },
+  "Replace.from_word": {
+    "unit": "lists",
+    "source": "lists/Replace.lean",
+    "line": 8,
+    "Solution": 5112,
+    "Challenge": 543
+  },
+  "Replace.residual": {
+    "unit": "lists",
+    "source": "lists/Replace.lean",
+    "line": 30,
+    "Solution": 5133,
+    "Challenge": 545
+  },
+  "Replace.put": {
+    "unit": "lists",
+    "source": "lists/Replace.lean",
+    "line": 33,
+    "Solution": 5135,
+    "Challenge": 547
+  },
+  "Replace.original": {
+    "unit": "lists",
+    "source": "lists/Replace.lean",
+    "line": 37,
+    "Solution": 5138,
+    "Challenge": 549
+  },
+  "SlotRate.congruent": {
+    "unit": "lists",
+    "source": "lists/SlotRate.lean",
+    "line": 12,
+    "Solution": 5179,
+    "Challenge": 564
+  },
+  "SlotRate.short": {
+    "unit": "lists",
+    "source": "lists/SlotRate.lean",
+    "line": 23,
+    "Solution": 5189,
+    "Challenge": 568
+  },
+  "SlotRate.original": {
+    "unit": "lists",
+    "source": "lists/SlotRate.lean",
+    "line": 38,
+    "Solution": 5203,
+    "Challenge": 572
+  },
+  "Intensity.cuts": {
+    "unit": "lists",
+    "source": "lists/Intensity.lean",
+    "line": 6,
+    "Solution": 5258,
+    "Challenge": 585
+  },
+  "Intensity.backs": {
+    "unit": "lists",
+    "source": "lists/Intensity.lean",
+    "line": 21,
+    "Solution": 5272,
+    "Challenge": 587
+  },
+  "Intensity.total_weight": {
+    "unit": "lists",
+    "source": "lists/Intensity.lean",
+    "line": 29,
+    "Solution": 5279,
+    "Challenge": 588
+  },
+  "Intensity.sum": {
+    "unit": "lists",
+    "source": "lists/Intensity.lean",
+    "line": 40,
+    "Solution": 5288,
+    "Challenge": 593
+  },
+  "Intensity.original": {
+    "unit": "lists",
+    "source": "lists/Intensity.lean",
+    "line": 58,
+    "Solution": 5305,
+    "Challenge": 599
+  },
+  "Layout.full": {
+    "unit": "lists",
+    "source": "lists/Layout.lean",
+    "line": 7,
+    "Solution": 5327,
+    "Challenge": 612
+  },
+  "Layout.two": {
+    "unit": "lists",
+    "source": "lists/Layout.lean",
+    "line": 28,
+    "Solution": 5347,
+    "Challenge": 615
+  },
+  "Windows.pair": {
+    "unit": "lists",
+    "source": "lists/Windows.lean",
+    "line": 16,
+    "Solution": 5399,
+    "Challenge": 635
+  },
+  "Windows.nonempty": {
+    "unit": "lists",
+    "source": "lists/Windows.lean",
+    "line": 24,
+    "Solution": 5406,
+    "Challenge": 637
+  },
+  "Windows.cart": {
+    "unit": "lists",
+    "source": "lists/Windows.lean",
+    "line": 28,
+    "Solution": 5409,
+    "Challenge": 638
+  },
+  "Windows.member": {
+    "unit": "lists",
+    "source": "lists/Windows.lean",
+    "line": 40,
+    "Solution": 5419,
+    "Challenge": 642
+  },
+  "Windows.endpoints": {
+    "unit": "lists",
+    "source": "lists/Windows.lean",
+    "line": 52,
+    "Solution": 5430,
+    "Challenge": 644
+  },
+  "Omitted.original": {
+    "unit": "lists",
+    "source": "lists/Omitted.lean",
+    "line": 9,
+    "Solution": 5450,
+    "Challenge": 657
+  },
+  "Omitted.origin": {
+    "unit": "lists",
+    "source": "lists/Omitted.lean",
+    "line": 45,
+    "Solution": 5484,
+    "Challenge": 663
+  },
+  "Omitted.short": {
+    "unit": "lists",
+    "source": "lists/Omitted.lean",
+    "line": 53,
+    "Solution": 5491,
+    "Challenge": 665
+  },
+  "Exclude.permute": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 13,
+    "Solution": 5533,
+    "Challenge": 681
+  },
+  "Exclude.step": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 21,
+    "Solution": 5540,
+    "Challenge": 684
+  },
+  "Exclude.sizes": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 31,
+    "Solution": 5549,
+    "Challenge": 686
+  },
+  "Exclude.empty": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 36,
+    "Solution": 5553,
+    "Challenge": 688
+  },
+  "Exclude.word": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 42,
+    "Solution": 5558,
+    "Challenge": 690
+  },
+  "Exclude.base": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 51,
+    "Solution": 5565,
+    "Challenge": 694
+  },
+  "Exclude.narrow": {
+    "unit": "lists",
+    "source": "lists/Exclude.lean",
+    "line": 56,
+    "Solution": 5569,
+    "Challenge": 696
+  },
+  "Change.algebra": {
+    "unit": "lists",
+    "source": "lists/Change.lean",
+    "line": 9,
+    "Solution": 5581,
+    "Challenge": 708
+  },
+  "Change.split": {
+    "unit": "lists",
+    "source": "lists/Change.lean",
+    "line": 20,
+    "Solution": 5591,
+    "Challenge": 711
+  },
+  "Change.one": {
+    "unit": "lists",
+    "source": "lists/Change.lean",
+    "line": 32,
+    "Solution": 5602,
+    "Challenge": 717
+  },
+  "Change.many": {
+    "unit": "lists",
+    "source": "lists/Change.lean",
+    "line": 57,
+    "Solution": 5626,
+    "Challenge": 720
+  },
+  "Expense.reindex": {
+    "unit": "lists",
+    "source": "lists/Expense.lean",
+    "line": 19,
+    "Solution": 5656,
+    "Challenge": 741
+  },
+  "Expense.short": {
+    "unit": "lists",
+    "source": "lists/Expense.lean",
+    "line": 28,
+    "Solution": 5663,
+    "Challenge": 746
+  },
+  "Expense.estimate": {
+    "unit": "lists",
+    "source": "lists/Expense.lean",
+    "line": 43,
+    "Solution": 5677,
+    "Challenge": 748
+  },
+  "Charges.permutation": {
+    "unit": "lists",
+    "source": "lists/Charges.lean",
+    "line": 11,
+    "Solution": 5724,
+    "Challenge": 763
+  },
+  "Charges.order": {
+    "unit": "lists",
+    "source": "lists/Charges.lean",
+    "line": 14,
+    "Solution": 5726,
+    "Challenge": 764
+  },
+  "Charges.formula": {
+    "unit": "lists",
+    "source": "lists/Charges.lean",
+    "line": 25,
+    "Solution": 5736,
+    "Challenge": 766
+  },
+  "Charges.cap": {
+    "unit": "lists",
+    "source": "lists/Charges.lean",
+    "line": 35,
+    "Solution": 5745,
+    "Challenge": 769
+  },
+  "Telescope.plus": {
+    "unit": "lists",
+    "source": "lists/Telescope.lean",
+    "line": 8,
+    "Solution": 5774,
+    "Challenge": 780
+  },
+  "Telescope.loosen": {
+    "unit": "lists",
+    "source": "lists/Telescope.lean",
+    "line": 19,
+    "Solution": 5784,
+    "Challenge": 783
+  },
+  "Telescope.identity": {
+    "unit": "lists",
+    "source": "lists/Telescope.lean",
+    "line": 30,
+    "Solution": 5792,
+    "Challenge": 789
+  },
+  "Telescope.induction_bound": {
+    "unit": "lists",
+    "source": "lists/Telescope.lean",
+    "line": 39,
+    "Solution": 5800,
+    "Challenge": 795
+  },
+  "Telescope.of_distant": {
+    "unit": "lists",
+    "source": "lists/Telescope.lean",
+    "line": 59,
+    "Solution": 5819,
+    "Challenge": 798
+  }
+}

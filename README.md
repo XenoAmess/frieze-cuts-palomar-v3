@@ -249,3 +249,12 @@ probability of any two distinct entries by 3032/p^2 for n at least seven.
 The proof counts the four endpoint images by the positions of the unit
 gaps, then treats each two-step return separately. The estimate applies
 to every subset of the list, including the complete list.
+
+## Replacement and total probability
+
+[Replace.original and Intensity.original](lists/RESULTS.md) apply to
+every set S of diagonals for n at least seven. Replacement preserves
+the union on each word. The sum of the individual probabilities differs
+from L(S)/p by at most 528 |S|/p^2. The comparison with a product in
+Telescope.of_distant assumes the distant-window estimate. The exponential
+approximation remains open in this project.
