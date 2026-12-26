@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Cosets.join",
+    "Cosets.zero",
+    "Cosets.period",
+    "Cosets.inject",
+    "Cosets.inside",
+    "Cosets.backward",
+    "Cosets.partition",
+    "Cosets.count",
+    "HubCycles.chart",
+    "HubCycles.rim",
+    "HubCycles.consecutive",
+    "HubCycles.balance",
+    "HubCycles.closes",
+    "HubCycles.signs_exact",
+    "HubCycles.six",
+    "FieldCycles.additive",
+    "FieldCycles.multiply",
+    "FieldCycles.faithful",
+    "FieldCycles.side",
+    "FieldCycles.uniqueSign",
+    "FieldCycles.original"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

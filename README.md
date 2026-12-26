@@ -188,3 +188,10 @@ of those sums over general finite fields require further work.
 counts above for any finite field of characteristic at least seven.
 The wheel contributes zero. The prism contributes a term determined
 by the quadratic character of minus seven in the given field.
+
+## Cycles in a hub neighbourhood
+
+[FieldCycles.original](cycles/RESULTS.md) partitions the neighbours
+into additive cosets. Each coset is a cycle of length equal to the
+characteristic. For each starting vertex exactly six sign lists of
+length four close the walk, each with two steps in each direction.

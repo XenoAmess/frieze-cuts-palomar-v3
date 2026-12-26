@@ -1,0 +1,149 @@
+{
+  "Cosets.join": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 11,
+    "Solution": 3212,
+    "Challenge": 123
+  },
+  "Cosets.zero": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 14,
+    "Solution": 3214,
+    "Challenge": 124
+  },
+  "Cosets.period": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 20,
+    "Solution": 3218,
+    "Challenge": 126
+  },
+  "Cosets.inject": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 25,
+    "Solution": 3222,
+    "Challenge": 127
+  },
+  "Cosets.inside": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 31,
+    "Solution": 3227,
+    "Challenge": 128
+  },
+  "Cosets.backward": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 34,
+    "Solution": 3229,
+    "Challenge": 129
+  },
+  "Cosets.partition": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 39,
+    "Solution": 3233,
+    "Challenge": 130
+  },
+  "Cosets.count": {
+    "unit": "cycles",
+    "source": "cycles/Cosets.lean",
+    "line": 74,
+    "Solution": 3267,
+    "Challenge": 131
+  },
+  "HubCycles.chart": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 8,
+    "Solution": 3284,
+    "Challenge": 139
+  },
+  "HubCycles.rim": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 26,
+    "Solution": 3300,
+    "Challenge": 141
+  },
+  "HubCycles.consecutive": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 42,
+    "Solution": 3315,
+    "Challenge": 142
+  },
+  "HubCycles.balance": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 52,
+    "Solution": 3323,
+    "Challenge": 147
+  },
+  "HubCycles.closes": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 62,
+    "Solution": 3332,
+    "Challenge": 148
+  },
+  "HubCycles.signs_exact": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 79,
+    "Solution": 3347,
+    "Challenge": 150
+  },
+  "HubCycles.six": {
+    "unit": "cycles",
+    "source": "cycles/HubCycles.lean",
+    "line": 85,
+    "Solution": 3351,
+    "Challenge": 153
+  },
+  "FieldCycles.additive": {
+    "unit": "cycles",
+    "source": "cycles/FieldCycles.lean",
+    "line": 9,
+    "Solution": 3367,
+    "Challenge": 163
+  },
+  "FieldCycles.multiply": {
+    "unit": "cycles",
+    "source": "cycles/FieldCycles.lean",
+    "line": 17,
+    "Solution": 3374,
+    "Challenge": 164
+  },
+  "FieldCycles.faithful": {
+    "unit": "cycles",
+    "source": "cycles/FieldCycles.lean",
+    "line": 25,
+    "Solution": 3381,
+    "Challenge": 165
+  },
+  "FieldCycles.side": {
+    "unit": "cycles",
+    "source": "cycles/FieldCycles.lean",
+    "line": 31,
+    "Solution": 3386,
+    "Challenge": 167
+  },
+  "FieldCycles.uniqueSign": {
+    "unit": "cycles",
+    "source": "cycles/FieldCycles.lean",
+    "line": 40,
+    "Solution": 3394,
+    "Challenge": 168
+  },
+  "FieldCycles.original": {
+    "unit": "cycles",
+    "source": "cycles/FieldCycles.lean",
+    "line": 51,
+    "Solution": 3404,
+    "Challenge": 169
+  }
+}
