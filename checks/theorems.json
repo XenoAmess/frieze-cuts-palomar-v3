@@ -1,0 +1,275 @@
+{
+  "DirectProfile.tested": {
+    "unit": "checks",
+    "source": "checks/DirectProfile.lean",
+    "line": 9,
+    "Solution": 3171,
+    "Challenge": 133
+  },
+  "DirectProfile.suffix_eq": {
+    "unit": "checks",
+    "source": "checks/DirectProfile.lean",
+    "line": 24,
+    "Solution": 3183,
+    "Challenge": 139
+  },
+  "DirectProfile.bit": {
+    "unit": "checks",
+    "source": "checks/DirectProfile.lean",
+    "line": 41,
+    "Solution": 3198,
+    "Challenge": 143
+  },
+  "DirectProfile.exact_mask": {
+    "unit": "checks",
+    "source": "checks/DirectProfile.lean",
+    "line": 47,
+    "Solution": 3203,
+    "Challenge": 145
+  },
+  "FullProfile.two_bits": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 6,
+    "Solution": 3222,
+    "Challenge": 154
+  },
+  "FullProfile.packed": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 24,
+    "Solution": 3239,
+    "Challenge": 158
+  },
+  "FullProfile.common": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 32,
+    "Solution": 3245,
+    "Challenge": 161
+  },
+  "FullProfile.completed": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 58,
+    "Solution": 3268,
+    "Challenge": 167
+  },
+  "FullProfile.cart_perm": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 65,
+    "Solution": 3273,
+    "Challenge": 171
+  },
+  "FullProfile.pair_cart": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 77,
+    "Solution": 3283,
+    "Challenge": 175
+  },
+  "FullProfile.pairing": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 81,
+    "Solution": 3286,
+    "Challenge": 177
+  },
+  "FullProfile.combined": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 89,
+    "Solution": 3293,
+    "Challenge": 180
+  },
+  "FullProfile.histogram": {
+    "unit": "checks",
+    "source": "checks/FullProfile.lean",
+    "line": 98,
+    "Solution": 3301,
+    "Challenge": 182
+  },
+  "DirectCounts.recognized": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 8,
+    "Solution": 3313,
+    "Challenge": 193
+  },
+  "DirectCounts.paired": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 14,
+    "Solution": 3318,
+    "Challenge": 195
+  },
+  "DirectCounts.red": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 23,
+    "Solution": 3326,
+    "Challenge": 197
+  },
+  "DirectCounts.blocked_count": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 28,
+    "Solution": 3330,
+    "Challenge": 199
+  },
+  "DirectCounts.irred_count": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 34,
+    "Solution": 3335,
+    "Challenge": 202
+  },
+  "DirectCounts.column": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 46,
+    "Solution": 3346,
+    "Challenge": 205
+  },
+  "DirectCounts.direct": {
+    "unit": "checks",
+    "source": "checks/DirectCounts.lean",
+    "line": 67,
+    "Solution": 3363,
+    "Challenge": 216
+  },
+  "PrefixCheck.last": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 7,
+    "Solution": 3376,
+    "Challenge": 225
+  },
+  "PrefixCheck.extend": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 14,
+    "Solution": 3382,
+    "Challenge": 226
+  },
+  "PrefixCheck.output": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 20,
+    "Solution": 3387,
+    "Challenge": 228
+  },
+  "PrefixCheck.identity": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 32,
+    "Solution": 3398,
+    "Challenge": 230
+  },
+  "PrefixCheck.prefixes": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 46,
+    "Solution": 3410,
+    "Challenge": 233
+  },
+  "PrefixCheck.choices": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 76,
+    "Solution": 3443,
+    "Challenge": 242
+  },
+  "PrefixCheck.runs": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 105,
+    "Solution": 3471,
+    "Challenge": 246
+  },
+  "PrefixCheck.complete": {
+    "unit": "checks",
+    "source": "checks/PrefixCheck.lean",
+    "line": 122,
+    "Solution": 3487,
+    "Challenge": 248
+  },
+  "DirectTotals.list_eq": {
+    "unit": "checks",
+    "source": "checks/DirectTotals.lean",
+    "line": 11,
+    "Solution": 3497,
+    "Challenge": 257
+  },
+  "DirectTotals.sizes": {
+    "unit": "checks",
+    "source": "checks/DirectTotals.lean",
+    "line": 19,
+    "Solution": 3504,
+    "Challenge": 259
+  },
+  "DirectTotals.binary": {
+    "unit": "checks",
+    "source": "checks/DirectTotals.lean",
+    "line": 39,
+    "Solution": 3523,
+    "Challenge": 263
+  },
+  "DirectTotals.join": {
+    "unit": "checks",
+    "source": "checks/DirectTotals.lean",
+    "line": 49,
+    "Solution": 3531,
+    "Challenge": 267
+  },
+  "EvalRows.chi": {
+    "unit": "checks",
+    "source": "checks/EvalRows.lean",
+    "line": 9,
+    "Solution": 3547,
+    "Challenge": 281
+  },
+  "EvalRows.character": {
+    "unit": "checks",
+    "source": "checks/EvalRows.lean",
+    "line": 13,
+    "Solution": 3550,
+    "Challenge": 282
+  },
+  "EvalRows.evaluated": {
+    "unit": "checks",
+    "source": "checks/EvalRows.lean",
+    "line": 38,
+    "Solution": 3571,
+    "Challenge": 302
+  },
+  "AllRows.prime_ok": {
+    "unit": "checks",
+    "source": "checks/AllRows.lean",
+    "line": 39,
+    "Solution": 3620,
+    "Challenge": 341
+  },
+  "AllRows.verified": {
+    "unit": "checks",
+    "source": "checks/AllRows.lean",
+    "line": 55,
+    "Solution": 3633,
+    "Challenge": 347
+  },
+  "AllRows.entry": {
+    "unit": "checks",
+    "source": "checks/AllRows.lean",
+    "line": 58,
+    "Solution": 3635,
+    "Challenge": 349
+  },
+  "DirectTable.original": {
+    "unit": "checks",
+    "source": "checks/DirectTable.lean",
+    "line": 5,
+    "Solution": 3655,
+    "Challenge": 358
+  }
+}

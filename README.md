@@ -211,3 +211,13 @@ strings of row K and the root count for a general quadratic.
 A translation of the full field list shows that two is nonzero.
 Normalization by the leading coefficient then gives the discriminant
 formula for the number of distinct roots, including a repeated root.
+
+## Direct enumeration
+
+[DirectTable.original](checks/RESULTS.md) covers lengths 5, 6 and 7 and all
+odd primes through 23. Each row gives the binary total, odd total, odd
+reducible count, obstruction count and joint irreducible count. Modes
+0, 1 and 2 denote component scans, the additional combined scan and the
+additional full word scan. The histogram equalities hold for every mask.
+Numerical evaluation in Lean uses the closed counts after proving equality
+with the scans. The separate executable enumeration uses the scans directly.
