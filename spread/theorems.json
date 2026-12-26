@@ -1,0 +1,352 @@
+{
+  "BitColour.base": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 14,
+    "Solution": 2996,
+    "Challenge": 259
+  },
+  "BitColour.adj": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 16,
+    "Solution": 2997,
+    "Challenge": 260
+  },
+  "BitColour.step": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 26,
+    "Solution": 3006,
+    "Challenge": 263
+  },
+  "BitColour.first": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 35,
+    "Solution": 3014,
+    "Challenge": 265
+  },
+  "BitColour.valid": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 43,
+    "Solution": 3021,
+    "Challenge": 267
+  },
+  "BitColour.next": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 47,
+    "Solution": 3024,
+    "Challenge": 268
+  },
+  "BitColour.read": {
+    "unit": "spread",
+    "source": "spread/BitColour.lean",
+    "line": 53,
+    "Solution": 3029,
+    "Challenge": 270
+  },
+  "SquarePairs.edge": {
+    "unit": "spread",
+    "source": "spread/SquarePairs.lean",
+    "line": 13,
+    "Solution": 3054,
+    "Challenge": 285
+  },
+  "SquarePairs.upper_mem": {
+    "unit": "spread",
+    "source": "spread/SquarePairs.lean",
+    "line": 22,
+    "Solution": 3062,
+    "Challenge": 287
+  },
+  "SquarePairs.upper_nd": {
+    "unit": "spread",
+    "source": "spread/SquarePairs.lean",
+    "line": 27,
+    "Solution": 3066,
+    "Challenge": 289
+  },
+  "SquarePairs.rev_mem": {
+    "unit": "spread",
+    "source": "spread/SquarePairs.lean",
+    "line": 40,
+    "Solution": 3078,
+    "Challenge": 290
+  },
+  "SquarePairs.self_mem": {
+    "unit": "spread",
+    "source": "spread/SquarePairs.lean",
+    "line": 49,
+    "Solution": 3086,
+    "Challenge": 292
+  },
+  "SquarePairs.permute": {
+    "unit": "spread",
+    "source": "spread/SquarePairs.lean",
+    "line": 53,
+    "Solution": 3089,
+    "Challenge": 293
+  },
+  "Frequencies.unit": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 16,
+    "Solution": 3130,
+    "Challenge": 311
+  },
+  "Frequencies.sum": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 22,
+    "Solution": 3135,
+    "Challenge": 313
+  },
+  "Frequencies.coincidence": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 28,
+    "Solution": 3140,
+    "Challenge": 315
+  },
+  "Frequencies.prod": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 37,
+    "Solution": 3148,
+    "Challenge": 318
+  },
+  "Frequencies.diag": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 49,
+    "Solution": 3159,
+    "Challenge": 321
+  },
+  "Frequencies.all_pairs": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 57,
+    "Solution": 3166,
+    "Challenge": 323
+  },
+  "Frequencies.step_count": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 66,
+    "Solution": 3174,
+    "Challenge": 325
+  },
+  "Frequencies.bounds": {
+    "unit": "spread",
+    "source": "spread/Frequencies.lean",
+    "line": 70,
+    "Solution": 3177,
+    "Challenge": 327
+  },
+  "BitSquare.diag_mono": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 12,
+    "Solution": 3200,
+    "Challenge": 341
+  },
+  "BitSquare.contained": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 18,
+    "Solution": 3205,
+    "Challenge": 343
+  },
+  "BitSquare.join": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 25,
+    "Solution": 3211,
+    "Challenge": 345
+  },
+  "BitSquare.ordered": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 28,
+    "Solution": 3213,
+    "Challenge": 347
+  },
+  "BitSquare.corners": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 43,
+    "Solution": 3227,
+    "Challenge": 349
+  },
+  "BitSquare.identity": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 58,
+    "Solution": 3241,
+    "Challenge": 352
+  },
+  "BitSquare.full": {
+    "unit": "spread",
+    "source": "spread/BitSquare.lean",
+    "line": 69,
+    "Solution": 3251,
+    "Challenge": 354
+  },
+  "BitSpread.variance": {
+    "unit": "spread",
+    "source": "spread/BitSpread.lean",
+    "line": 14,
+    "Solution": 3277,
+    "Challenge": 370
+  },
+  "BitSpread.upper": {
+    "unit": "spread",
+    "source": "spread/BitSpread.lean",
+    "line": 26,
+    "Solution": 3288,
+    "Challenge": 376
+  },
+  "BitSpread.tail": {
+    "unit": "spread",
+    "source": "spread/BitSpread.lean",
+    "line": 41,
+    "Solution": 3302,
+    "Challenge": 378
+  },
+  "BitSpread.control": {
+    "unit": "spread",
+    "source": "spread/BitSpread.lean",
+    "line": 53,
+    "Solution": 3313,
+    "Challenge": 381
+  },
+  "BitError.parity": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 12,
+    "Solution": 3341,
+    "Challenge": 397
+  },
+  "BitError.positive": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 17,
+    "Solution": 3345,
+    "Challenge": 398
+  },
+  "BitError.point": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 27,
+    "Solution": 3354,
+    "Challenge": 399
+  },
+  "BitError.mono": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 44,
+    "Solution": 3370,
+    "Challenge": 402
+  },
+  "BitError.geom": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 53,
+    "Solution": 3378,
+    "Challenge": 404
+  },
+  "BitError.reverse": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 62,
+    "Solution": 3386,
+    "Challenge": 406
+  },
+  "BitError.budget": {
+    "unit": "spread",
+    "source": "spread/BitError.lean",
+    "line": 78,
+    "Solution": 3401,
+    "Challenge": 408
+  },
+  "BitMoments.first_moment": {
+    "unit": "spread",
+    "source": "spread/BitMoments.lean",
+    "line": 13,
+    "Solution": 3434,
+    "Challenge": 424
+  },
+  "BitMoments.squares": {
+    "unit": "spread",
+    "source": "spread/BitMoments.lean",
+    "line": 28,
+    "Solution": 3448,
+    "Challenge": 426
+  },
+  "BitMoments.original": {
+    "unit": "spread",
+    "source": "spread/BitMoments.lean",
+    "line": 43,
+    "Solution": 3462,
+    "Challenge": 429
+  },
+  "ThreePaths.colours": {
+    "unit": "spread",
+    "source": "spread/ThreePaths.lean",
+    "line": 18,
+    "Solution": 3493,
+    "Challenge": 453
+  },
+  "ThreePaths.transition": {
+    "unit": "spread",
+    "source": "spread/ThreePaths.lean",
+    "line": 22,
+    "Solution": 3496,
+    "Challenge": 454
+  },
+  "ThreePaths.one": {
+    "unit": "spread",
+    "source": "spread/ThreePaths.lean",
+    "line": 28,
+    "Solution": 3501,
+    "Challenge": 457
+  },
+  "ThreePaths.formula": {
+    "unit": "spread",
+    "source": "spread/ThreePaths.lean",
+    "line": 37,
+    "Solution": 3509,
+    "Challenge": 459
+  },
+  "ThreePaths.gap": {
+    "unit": "spread",
+    "source": "spread/ThreePaths.lean",
+    "line": 59,
+    "Solution": 3530,
+    "Challenge": 461
+  },
+  "ThreeRuns.forced": {
+    "unit": "spread",
+    "source": "spread/ThreeRuns.lean",
+    "line": 16,
+    "Solution": 3577,
+    "Challenge": 480
+  },
+  "ThreeRuns.exits": {
+    "unit": "spread",
+    "source": "spread/ThreeRuns.lean",
+    "line": 36,
+    "Solution": 3596,
+    "Challenge": 482
+  },
+  "ThreeRuns.relabel": {
+    "unit": "spread",
+    "source": "spread/ThreeRuns.lean",
+    "line": 52,
+    "Solution": 3611,
+    "Challenge": 486
+  }
+}

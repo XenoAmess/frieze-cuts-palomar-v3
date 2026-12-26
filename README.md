@@ -281,3 +281,10 @@ the word counts above and Mathlib for real arithmetic.
 the exact sum of L over binary solution words. The correction is
 n times the number of solutions at length n minus three. The
 heptagon convolution is 16 and the leading coefficient is 406.
+
+## Binary colour frequencies
+
+[BitMoments.original](spread/RESULTS.md) bounds the second
+moments of 3Z and of 2n^2 - 3L by 28n^3 under the uniform
+measure on binary solution words. BitSpread.tail proves the
+prefix count for all 3 <= k <= n, including the wraparound edge.
