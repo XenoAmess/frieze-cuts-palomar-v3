@@ -1,0 +1,72 @@
+# Proof targets
+
+Every pair of distinct entries after the return replacement. Includes arbitrary cyclic origins, all incidences, the four-endpoint table, and degenerate gaps.
+
+| Name | Statement | Proof |
+|---|---|---|
+| Farey.stepDet | [line 129](Challenge.lean#L129) | [line 711](Solution.lean#L711) |
+| Farey.turn | [line 133](Challenge.lean#L133) | [line 717](Solution.lean#L717) |
+| Farey.frame_exists | [line 135](Challenge.lean#L135) | [line 852](Solution.lean#L852) |
+| Vertices.eq_test | [line 428](Challenge.lean#L428) | [line 3952](Solution.lean#L3952) |
+| Vertices.mass | [line 429](Challenge.lean#L429) | [line 3959](Solution.lean#L3959) |
+| Vertices.exists_reps | [line 433](Challenge.lean#L433) | [line 3975](Solution.lean#L3975) |
+| Vertices.point | [line 437](Challenge.lean#L437) | [line 3995](Solution.lean#L3995) |
+| Vertices.expand | [line 441](Challenge.lean#L441) | [line 4009](Solution.lean#L4009) |
+| Vertices.neighbours | [line 443](Challenge.lean#L443) | [line 4018](Solution.lean#L4018) |
+| Regular.sym | [line 455](Challenge.lean#L455) | [line 4032](Solution.lean#L4032) |
+| Regular.edge_ok | [line 456](Challenge.lean#L456) | [line 4034](Solution.lean#L4034) |
+| Regular.line_ok | [line 457](Challenge.lean#L457) | [line 4037](Solution.lean#L4037) |
+| Regular.degree | [line 460](Challenge.lean#L460) | [line 4045](Solution.lean#L4045) |
+| Regular.reverse | [line 461](Challenge.lean#L461) | [line 4049](Solution.lean#L4049) |
+| Regular.average | [line 462](Challenge.lean#L462) | [line 4052](Solution.lean#L4052) |
+| Regular.card | [line 464](Challenge.lean#L464) | [line 4060](Solution.lean#L4060) |
+| Common.two | [line 478](Challenge.lean#L478) | [line 4094](Solution.lean#L4094) |
+| Common.all | [line 480](Challenge.lean#L480) | [line 4100](Solution.lean#L4100) |
+| Common.fixed | [line 482](Challenge.lean#L482) | [line 4111](Solution.lean#L4111) |
+| Common.on_edge | [line 488](Challenge.lean#L488) | [line 4122](Solution.lean#L4122) |
+| Common.three | [line 489](Challenge.lean#L489) | [line 4126](Solution.lean#L4126) |
+| Common.row | [line 491](Challenge.lean#L491) | [line 4136](Solution.lean#L4136) |
+| Quadruples.roll | [line 509](Challenge.lean#L509) | [line 4176](Solution.lean#L4176) |
+| Quadruples.turn | [line 514](Challenge.lean#L514) | [line 4189](Solution.lean#L4189) |
+| Quadruples.turn_value | [line 523](Challenge.lean#L523) | [line 4204](Solution.lean#L4204) |
+| Quadruples.normal | [line 528](Challenge.lean#L528) | [line 4210](Solution.lean#L4210) |
+| Quadruples.original | [line 530](Challenge.lean#L530) | [line 4234](Solution.lean#L4234) |
+| Kernel.sym_line | [line 543](Challenge.lean#L543) | [line 4262](Solution.lean#L4262) |
+| Kernel.sym | [line 546](Challenge.lean#L546) | [line 4267](Solution.lean#L4267) |
+| Kernel.stable | [line 547](Challenge.lean#L547) | [line 4269](Solution.lean#L4269) |
+| Kernel.close | [line 549](Challenge.lean#L549) | [line 4275](Solution.lean#L4275) |
+| Kernel.split | [line 552](Challenge.lean#L552) | [line 4299](Solution.lean#L4299) |
+| Cylinder.raw | [line 569](Challenge.lean#L569) | [line 4318](Solution.lean#L4318) |
+| Cylinder.stable_sum | [line 577](Challenge.lean#L577) | [line 4352](Solution.lean#L4352) |
+| Cylinder.free | [line 581](Challenge.lean#L581) | [line 4361](Solution.lean#L4361) |
+| FourTrace.original | [line 600](Challenge.lean#L600) | [line 4403](Solution.lean#L4403) |
+| Good.invariant | [line 619](Challenge.lean#L619) | [line 4447](Solution.lean#L4447) |
+| Good.independent | [line 620](Challenge.lean#L620) | [line 4453](Solution.lean#L4453) |
+| Good.raw | [line 622](Challenge.lean#L622) | [line 4460](Solution.lean#L4460) |
+| GapFactors.hit_and | [line 637](Challenge.lean#L637) | [line 4489](Solution.lean#L4489) |
+| GapFactors.pos | [line 638](Challenge.lean#L638) | [line 4490](Solution.lean#L4490) |
+| GapFactors.mult | [line 640](Challenge.lean#L640) | [line 4492](Solution.lean#L4492) |
+| GapFactors.two | [line 642](Challenge.lean#L642) | [line 4495](Solution.lean#L4495) |
+| GapFactors.bound | [line 644](Challenge.lean#L644) | [line 4501](Solution.lean#L4501) |
+| GapFactors.term | [line 645](Challenge.lean#L645) | [line 4517](Solution.lean#L4517) |
+| Exponents.cases_bound | [line 658](Challenge.lean#L658) | [line 4539](Solution.lean#L4539) |
+| Exponents.indices | [line 662](Challenge.lean#L662) | [line 4562](Solution.lean#L4562) |
+| Exponents.calc_bound | [line 665](Challenge.lean#L665) | [line 4567](Solution.lean#L4567) |
+| Exponents.ratio | [line 670](Challenge.lean#L670) | [line 4581](Solution.lean#L4581) |
+| Interior.original | [line 684](Challenge.lean#L684) | [line 4601](Solution.lean#L4601) |
+| Pivot.reduce_ret | [line 696](Challenge.lean#L696) | [line 4634](Solution.lean#L4634) |
+| Pivot.reduce_event | [line 698](Challenge.lean#L698) | [line 4638](Solution.lean#L4638) |
+| Pivot.reverse_ret | [line 700](Challenge.lean#L700) | [line 4646](Solution.lean#L4646) |
+| Pivot.reverse_event | [line 702](Challenge.lean#L702) | [line 4650](Solution.lean#L4650) |
+| Pivot.bound | [line 706](Challenge.lean#L706) | [line 4662](Solution.lean#L4662) |
+| Discard.local_skip | [line 721](Challenge.lean#L721) | [line 4687](Solution.lean#L4687) |
+| Discard.cover | [line 723](Challenge.lean#L723) | [line 4694](Solution.lean#L4694) |
+| Discard.union5 | [line 727](Challenge.lean#L727) | [line 4725](Solution.lean#L4725) |
+| Alternating.original | [line 742](Challenge.lean#L742) | [line 4752](Solution.lean#L4752) |
+| Entries.shift_event | [line 758](Challenge.lean#L758) | [line 4779](Solution.lean#L4779) |
+| Entries.offset | [line 760](Challenge.lean#L760) | [line 4782](Solution.lean#L4782) |
+| OrderedPairs.second | [line 775](Challenge.lean#L775) | [line 4817](Solution.lean#L4817) |
+| OrderedPairs.placed | [line 780](Challenge.lean#L780) | [line 4823](Solution.lean#L4823) |
+| OrderedPairs.original | [line 785](Challenge.lean#L785) | [line 4837](Solution.lean#L4837) |
+| TwoEntries.ordered | [line 799](Challenge.lean#L799) | [line 4882](Solution.lean#L4882) |
+| TwoEntries.original | [line 802](Challenge.lean#L802) | [line 4910](Solution.lean#L4910) |

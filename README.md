@@ -241,3 +241,11 @@ three-face count and a bound of 128/p^2, with common endpoints allowed.
 Correction.original treats a residual cut of span three. Its probability
 differs from 1/p by at most 176/p^2. The case of two crossing residual
 cuts is outside these targets.
+
+## All pairs after the return replacement
+
+[TwoEntries.original](crossings/RESULTS.md) bounds the intersection
+probability of any two distinct entries by 3032/p^2 for n at least seven.
+The proof counts the four endpoint images by the positions of the unit
+gaps, then treats each two-step return separately. The estimate applies
+to every subset of the list, including the complete list.
