@@ -274,3 +274,10 @@ difference between the avoidance probability and exp(-L(S)/p)
 by 725019 m |S|/p^2 for every n at least seven and every family
 S of diagonals. Here m counts distinct endpoints. The proof uses
 the word counts above and Mathlib for real arithmetic.
+
+## Binary first moment
+
+[BitCost.original and BitCost.seven](binarymean/RESULTS.md) compute
+the exact sum of L over binary solution words. The correction is
+n times the number of solutions at length n minus three. The
+heptagon convolution is 16 and the leading coefficient is 406.

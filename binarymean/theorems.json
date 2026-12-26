@@ -1,0 +1,331 @@
+{
+  "BitMass.value": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 11,
+    "Solution": 2342,
+    "Challenge": 133
+  },
+  "BitMass.all_words": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 14,
+    "Solution": 2344,
+    "Challenge": 134
+  },
+  "BitMass.expand": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 23,
+    "Solution": 2352,
+    "Challenge": 135
+  },
+  "BitMass.split_sum": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 29,
+    "Solution": 2357,
+    "Challenge": 138
+  },
+  "BitMass.filter_mass": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 38,
+    "Solution": 2365,
+    "Challenge": 141
+  },
+  "BitMass.mass": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 45,
+    "Solution": 2371,
+    "Challenge": 143
+  },
+  "BitMass.rotate": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 52,
+    "Solution": 2376,
+    "Challenge": 147
+  },
+  "BitMass.sum_add": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMass.lean",
+    "line": 65,
+    "Solution": 2388,
+    "Challenge": 149
+  },
+  "BitStates.complete": {
+    "unit": "binarymean",
+    "source": "binarymean/BitStates.lean",
+    "line": 13,
+    "Solution": 2407,
+    "Challenge": 163
+  },
+  "BitStates.sol": {
+    "unit": "binarymean",
+    "source": "binarymean/BitStates.lean",
+    "line": 20,
+    "Solution": 2413,
+    "Challenge": 164
+  },
+  "BitStates.classify": {
+    "unit": "binarymean",
+    "source": "binarymean/BitStates.lean",
+    "line": 27,
+    "Solution": 2419,
+    "Challenge": 165
+  },
+  "BitStates.inverse": {
+    "unit": "binarymean",
+    "source": "binarymean/BitStates.lean",
+    "line": 30,
+    "Solution": 2421,
+    "Challenge": 166
+  },
+  "BitStates.card": {
+    "unit": "binarymean",
+    "source": "binarymean/BitStates.lean",
+    "line": 37,
+    "Solution": 2426,
+    "Challenge": 168
+  },
+  "BitStates.equal_counts": {
+    "unit": "binarymean",
+    "source": "binarymean/BitStates.lean",
+    "line": 46,
+    "Solution": 2434,
+    "Challenge": 169
+  },
+  "BitGaps.split": {
+    "unit": "binarymean",
+    "source": "binarymean/BitGaps.lean",
+    "line": 10,
+    "Solution": 2466,
+    "Challenge": 181
+  },
+  "BitGaps.start": {
+    "unit": "binarymean",
+    "source": "binarymean/BitGaps.lean",
+    "line": 28,
+    "Solution": 2483,
+    "Challenge": 184
+  },
+  "BitGaps.original": {
+    "unit": "binarymean",
+    "source": "binarymean/BitGaps.lean",
+    "line": 44,
+    "Solution": 2498,
+    "Challenge": 186
+  },
+  "BitMove.length": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 9,
+    "Solution": 2511,
+    "Challenge": 198
+  },
+  "BitMove.add": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 13,
+    "Solution": 2514,
+    "Challenge": 199
+  },
+  "BitMove.end_turn": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 19,
+    "Solution": 2519,
+    "Challenge": 201
+  },
+  "BitMove.preserve": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 21,
+    "Solution": 2520,
+    "Challenge": 202
+  },
+  "BitMove.reverse": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 24,
+    "Solution": 2522,
+    "Challenge": 203
+  },
+  "BitMove.prefix_c": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 39,
+    "Solution": 2536,
+    "Challenge": 205
+  },
+  "BitMove.straight": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 47,
+    "Solution": 2543,
+    "Challenge": 207
+  },
+  "BitMove.span": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 61,
+    "Solution": 2556,
+    "Challenge": 209
+  },
+  "BitMove.diagonal": {
+    "unit": "binarymean",
+    "source": "binarymean/BitMove.lean",
+    "line": 69,
+    "Solution": 2563,
+    "Challenge": 211
+  },
+  "BitRuns.local_pattern": {
+    "unit": "binarymean",
+    "source": "binarymean/BitRuns.lean",
+    "line": 16,
+    "Solution": 2588,
+    "Challenge": 229
+  },
+  "BitRuns.fixed": {
+    "unit": "binarymean",
+    "source": "binarymean/BitRuns.lean",
+    "line": 31,
+    "Solution": 2602,
+    "Challenge": 231
+  },
+  "BitRuns.reading": {
+    "unit": "binarymean",
+    "source": "binarymean/BitRuns.lean",
+    "line": 59,
+    "Solution": 2629,
+    "Challenge": 233
+  },
+  "BitRuns.original": {
+    "unit": "binarymean",
+    "source": "binarymean/BitRuns.lean",
+    "line": 66,
+    "Solution": 2635,
+    "Challenge": 235
+  },
+  "BitPairs.distances": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 15,
+    "Solution": 2661,
+    "Challenge": 253
+  },
+  "BitPairs.forward": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 21,
+    "Solution": 2666,
+    "Challenge": 254
+  },
+  "BitPairs.back": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 28,
+    "Solution": 2672,
+    "Challenge": 256
+  },
+  "BitPairs.perm": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 34,
+    "Solution": 2677,
+    "Challenge": 258
+  },
+  "BitPairs.size": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 50,
+    "Solution": 2692,
+    "Challenge": 260
+  },
+  "BitPairs.perm_total": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 57,
+    "Solution": 2698,
+    "Challenge": 261
+  },
+  "BitPairs.rect": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 65,
+    "Solution": 2705,
+    "Challenge": 263
+  },
+  "BitPairs.constant": {
+    "unit": "binarymean",
+    "source": "binarymean/BitPairs.lean",
+    "line": 74,
+    "Solution": 2713,
+    "Challenge": 265
+  },
+  "BitAverage.weighted": {
+    "unit": "binarymean",
+    "source": "binarymean/BitAverage.lean",
+    "line": 11,
+    "Solution": 2732,
+    "Challenge": 278
+  },
+  "BitAverage.average": {
+    "unit": "binarymean",
+    "source": "binarymean/BitAverage.lean",
+    "line": 25,
+    "Solution": 2745,
+    "Challenge": 281
+  },
+  "BitAverage.skips": {
+    "unit": "binarymean",
+    "source": "binarymean/BitAverage.lean",
+    "line": 38,
+    "Solution": 2757,
+    "Challenge": 283
+  },
+  "BitCost.read": {
+    "unit": "binarymean",
+    "source": "binarymean/BitCost.lean",
+    "line": 15,
+    "Solution": 2780,
+    "Challenge": 300
+  },
+  "BitCost.entry": {
+    "unit": "binarymean",
+    "source": "binarymean/BitCost.lean",
+    "line": 23,
+    "Solution": 2787,
+    "Challenge": 302
+  },
+  "BitCost.correction": {
+    "unit": "binarymean",
+    "source": "binarymean/BitCost.lean",
+    "line": 37,
+    "Solution": 2800,
+    "Challenge": 304
+  },
+  "BitCost.pointwise": {
+    "unit": "binarymean",
+    "source": "binarymean/BitCost.lean",
+    "line": 48,
+    "Solution": 2810,
+    "Challenge": 306
+  },
+  "BitCost.original": {
+    "unit": "binarymean",
+    "source": "binarymean/BitCost.lean",
+    "line": 59,
+    "Solution": 2819,
+    "Challenge": 310
+  },
+  "BitCost.seven": {
+    "unit": "binarymean",
+    "source": "binarymean/BitCost.lean",
+    "line": 67,
+    "Solution": 2826,
+    "Challenge": 313
+  }
+}
