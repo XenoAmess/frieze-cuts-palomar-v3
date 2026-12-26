@@ -204,3 +204,10 @@ labelled matrix words. The two length-seven counts distinguish the
 field size from the characteristic, including in extensions of the
 field with seven elements. The project also checks the two fixed
 strings of row K and the root count for a general quadratic.
+
+## Quadratics over fields of odd order
+
+[OddOrder.original](oddorder/RESULTS.md) starts with an odd cardinality.
+A translation of the full field list shows that two is nonzero.
+Normalization by the leading coefficient then gives the discriminant
+formula for the number of distinct roots, including a repeated root.

@@ -1,0 +1,30 @@
+{
+  "OddOrder.reorder": {
+    "unit": "oddorder",
+    "source": "oddorder/OddOrder.lean",
+    "line": 12,
+    "Solution": 104,
+    "Challenge": 23
+  },
+  "OddOrder.shifted": {
+    "unit": "oddorder",
+    "source": "oddorder/OddOrder.lean",
+    "line": 19,
+    "Solution": 110,
+    "Challenge": 24
+  },
+  "OddOrder.nonzero": {
+    "unit": "oddorder",
+    "source": "oddorder/OddOrder.lean",
+    "line": 27,
+    "Solution": 117,
+    "Challenge": 25
+  },
+  "OddOrder.original": {
+    "unit": "oddorder",
+    "source": "oddorder/OddOrder.lean",
+    "line": 44,
+    "Solution": 133,
+    "Challenge": 26
+  }
+}
