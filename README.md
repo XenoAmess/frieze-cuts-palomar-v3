@@ -231,3 +231,13 @@ and 24/p^2 respectively. The denominator is positive.
 WalkSample.original relates each fixed initial edge to the sample and
 identifies the actual vertices read along each walk. The bound on
 arbitrary entries of the walk matrix starts at three steps.
+
+## Return pairs and noncrossing cuts
+
+[ReturnPairs.original](pairs/RESULTS.md) bounds the probability of a return
+and any distinct residual cut or return by 272/p^2. The cyclic offsets
+are measured from the first return. Noncrossing.original includes the
+three-face count and a bound of 128/p^2, with common endpoints allowed.
+Correction.original treats a residual cut of span three. Its probability
+differs from 1/p by at most 176/p^2. The case of two crossing residual
+cuts is outside these targets.

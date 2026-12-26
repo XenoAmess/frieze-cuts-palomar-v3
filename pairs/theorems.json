@@ -1,0 +1,534 @@
+{
+  "Farey.stepDet": {
+    "unit": "pairs",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 129
+  },
+  "Segment.combine": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 10,
+    "Solution": 2971,
+    "Challenge": 256
+  },
+  "Segment.closing": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 14,
+    "Solution": 2974,
+    "Challenge": 258
+  },
+  "Segment.extract": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 18,
+    "Solution": 2977,
+    "Challenge": 260
+  },
+  "Segment.zero": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 22,
+    "Solution": 2980,
+    "Challenge": 262
+  },
+  "Segment.one": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 25,
+    "Solution": 2982,
+    "Challenge": 263
+  },
+  "Segment.stable_tail": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 44,
+    "Solution": 2995,
+    "Challenge": 274
+  },
+  "Segment.through": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 59,
+    "Solution": 3009,
+    "Challenge": 277
+  },
+  "Segment.remove_arc": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 69,
+    "Solution": 3018,
+    "Challenge": 279
+  },
+  "Segment.collapse": {
+    "unit": "pairs",
+    "source": "pairs/Segment.lean",
+    "line": 92,
+    "Solution": 3040,
+    "Challenge": 281
+  },
+  "Gluing.unfold_pair": {
+    "unit": "pairs",
+    "source": "pairs/Gluing.lean",
+    "line": 17,
+    "Solution": 3069,
+    "Challenge": 299
+  },
+  "Gluing.raw": {
+    "unit": "pairs",
+    "source": "pairs/Gluing.lean",
+    "line": 25,
+    "Solution": 3076,
+    "Challenge": 303
+  },
+  "Gluing.count_pair": {
+    "unit": "pairs",
+    "source": "pairs/Gluing.lean",
+    "line": 57,
+    "Solution": 3106,
+    "Challenge": 309
+  },
+  "PairCounts.along": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 6,
+    "Solution": 3126,
+    "Challenge": 320
+  },
+  "PairCounts.endpoints": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 11,
+    "Solution": 3130,
+    "Challenge": 322
+  },
+  "PairCounts.rebase": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 16,
+    "Solution": 3134,
+    "Challenge": 325
+  },
+  "PairCounts.exact_count": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 27,
+    "Solution": 3144,
+    "Challenge": 330
+  },
+  "PairCounts.three_faces": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 40,
+    "Solution": 3156,
+    "Challenge": 335
+  },
+  "PairCounts.one_return": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 48,
+    "Solution": 3163,
+    "Challenge": 339
+  },
+  "PairCounts.two_returns": {
+    "unit": "pairs",
+    "source": "pairs/PairCounts.lean",
+    "line": 56,
+    "Solution": 3170,
+    "Challenge": 343
+  },
+  "Separated.product": {
+    "unit": "pairs",
+    "source": "pairs/Separated.lean",
+    "line": 4,
+    "Solution": 3183,
+    "Challenge": 353
+  },
+  "Separated.factor_size": {
+    "unit": "pairs",
+    "source": "pairs/Separated.lean",
+    "line": 16,
+    "Solution": 3194,
+    "Challenge": 359
+  },
+  "Separated.bound": {
+    "unit": "pairs",
+    "source": "pairs/Separated.lean",
+    "line": 28,
+    "Solution": 3205,
+    "Challenge": 361
+  },
+  "Crossing.unfold_pair": {
+    "unit": "pairs",
+    "source": "pairs/Crossing.lean",
+    "line": 14,
+    "Solution": 3242,
+    "Challenge": 379
+  },
+  "Crossing.raw": {
+    "unit": "pairs",
+    "source": "pairs/Crossing.lean",
+    "line": 22,
+    "Solution": 3249,
+    "Challenge": 383
+  },
+  "Crossing.rebase": {
+    "unit": "pairs",
+    "source": "pairs/Crossing.lean",
+    "line": 51,
+    "Solution": 3277,
+    "Challenge": 387
+  },
+  "Crossing.read": {
+    "unit": "pairs",
+    "source": "pairs/Crossing.lean",
+    "line": 62,
+    "Solution": 3287,
+    "Challenge": 390
+  },
+  "Transport.symm": {
+    "unit": "pairs",
+    "source": "pairs/Transport.lean",
+    "line": 7,
+    "Solution": 3305,
+    "Challenge": 402
+  },
+  "Transport.swapped": {
+    "unit": "pairs",
+    "source": "pairs/Transport.lean",
+    "line": 14,
+    "Solution": 3311,
+    "Challenge": 403
+  },
+  "Transport.respect": {
+    "unit": "pairs",
+    "source": "pairs/Transport.lean",
+    "line": 19,
+    "Solution": 3315,
+    "Challenge": 404
+  },
+  "Transport.move": {
+    "unit": "pairs",
+    "source": "pairs/Transport.lean",
+    "line": 34,
+    "Solution": 3329,
+    "Challenge": 408
+  },
+  "Transport.stable_one": {
+    "unit": "pairs",
+    "source": "pairs/Transport.lean",
+    "line": 60,
+    "Solution": 3354,
+    "Challenge": 411
+  },
+  "Transport.stable_steps": {
+    "unit": "pairs",
+    "source": "pairs/Transport.lean",
+    "line": 75,
+    "Solution": 3368,
+    "Challenge": 413
+  },
+  "Insertion.exchange": {
+    "unit": "pairs",
+    "source": "pairs/Insertion.lean",
+    "line": 7,
+    "Solution": 3386,
+    "Challenge": 423
+  },
+  "Insertion.formula": {
+    "unit": "pairs",
+    "source": "pairs/Insertion.lean",
+    "line": 24,
+    "Solution": 3401,
+    "Challenge": 431
+  },
+  "Insertion.exact_choice": {
+    "unit": "pairs",
+    "source": "pairs/Insertion.lean",
+    "line": 46,
+    "Solution": 3422,
+    "Challenge": 434
+  },
+  "Insertion.overlap": {
+    "unit": "pairs",
+    "source": "pairs/Insertion.lean",
+    "line": 56,
+    "Solution": 3431,
+    "Challenge": 437
+  },
+  "Collision.first": {
+    "unit": "pairs",
+    "source": "pairs/Collision.lean",
+    "line": 8,
+    "Solution": 3449,
+    "Challenge": 449
+  },
+  "Collision.second": {
+    "unit": "pairs",
+    "source": "pairs/Collision.lean",
+    "line": 16,
+    "Solution": 3456,
+    "Challenge": 450
+  },
+  "Collision.loops": {
+    "unit": "pairs",
+    "source": "pairs/Collision.lean",
+    "line": 21,
+    "Solution": 3460,
+    "Challenge": 451
+  },
+  "Collision.diagonal": {
+    "unit": "pairs",
+    "source": "pairs/Collision.lean",
+    "line": 38,
+    "Solution": 3476,
+    "Challenge": 453
+  },
+  "Collision.coincidence": {
+    "unit": "pairs",
+    "source": "pairs/Collision.lean",
+    "line": 45,
+    "Solution": 3482,
+    "Challenge": 456
+  },
+  "Rare.powers": {
+    "unit": "pairs",
+    "source": "pairs/Rare.lean",
+    "line": 4,
+    "Solution": 3498,
+    "Challenge": 465
+  },
+  "Rare.sizes": {
+    "unit": "pairs",
+    "source": "pairs/Rare.lean",
+    "line": 17,
+    "Solution": 3510,
+    "Challenge": 469
+  },
+  "Rare.cost": {
+    "unit": "pairs",
+    "source": "pairs/Rare.lean",
+    "line": 26,
+    "Solution": 3518,
+    "Challenge": 471
+  },
+  "Rare.agreement": {
+    "unit": "pairs",
+    "source": "pairs/Rare.lean",
+    "line": 47,
+    "Solution": 3538,
+    "Challenge": 473
+  },
+  "Incident.compare": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 5,
+    "Solution": 3548,
+    "Challenge": 481
+  },
+  "Incident.path_pos": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 13,
+    "Solution": 3554,
+    "Challenge": 484
+  },
+  "Incident.choices_bound": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 23,
+    "Solution": 3563,
+    "Challenge": 487
+  },
+  "Incident.unscaled": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 30,
+    "Solution": 3569,
+    "Challenge": 489
+  },
+  "Incident.loss": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 45,
+    "Solution": 3582,
+    "Challenge": 495
+  },
+  "Incident.conditional": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 53,
+    "Solution": 3589,
+    "Challenge": 497
+  },
+  "Incident.bound": {
+    "unit": "pairs",
+    "source": "pairs/Incident.lean",
+    "line": 60,
+    "Solution": 3595,
+    "Challenge": 500
+  },
+  "Orbit.forget": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 19,
+    "Solution": 3621,
+    "Challenge": 520
+  },
+  "Orbit.exchange": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 25,
+    "Solution": 3626,
+    "Challenge": 522
+  },
+  "Orbit.turn_eq": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 31,
+    "Solution": 3631,
+    "Challenge": 524
+  },
+  "Orbit.entire": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 35,
+    "Solution": 3634,
+    "Challenge": 526
+  },
+  "Orbit.gate_change": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 44,
+    "Solution": 3642,
+    "Challenge": 528
+  },
+  "Orbit.read": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 52,
+    "Solution": 3649,
+    "Challenge": 530
+  },
+  "Orbit.read_pair": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 57,
+    "Solution": 3653,
+    "Challenge": 533
+  },
+  "Orbit.read_cross": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 63,
+    "Solution": 3658,
+    "Challenge": 537
+  },
+  "Orbit.bound_by": {
+    "unit": "pairs",
+    "source": "pairs/Orbit.lean",
+    "line": 69,
+    "Solution": 3663,
+    "Challenge": 541
+  },
+  "Offsets.exclusions": {
+    "unit": "pairs",
+    "source": "pairs/Offsets.lean",
+    "line": 14,
+    "Solution": 3686,
+    "Challenge": 558
+  },
+  "Offsets.options": {
+    "unit": "pairs",
+    "source": "pairs/Offsets.lean",
+    "line": 34,
+    "Solution": 3705,
+    "Challenge": 561
+  },
+  "Offsets.period_link": {
+    "unit": "pairs",
+    "source": "pairs/Offsets.lean",
+    "line": 48,
+    "Solution": 3718,
+    "Challenge": 564
+  },
+  "Offsets.none": {
+    "unit": "pairs",
+    "source": "pairs/Offsets.lean",
+    "line": 54,
+    "Solution": 3723,
+    "Challenge": 566
+  },
+  "ReturnPairs.left": {
+    "unit": "pairs",
+    "source": "pairs/ReturnPairs.lean",
+    "line": 6,
+    "Solution": 3739,
+    "Challenge": 576
+  },
+  "ReturnPairs.middle": {
+    "unit": "pairs",
+    "source": "pairs/ReturnPairs.lean",
+    "line": 25,
+    "Solution": 3757,
+    "Challenge": 580
+  },
+  "ReturnPairs.right": {
+    "unit": "pairs",
+    "source": "pairs/ReturnPairs.lean",
+    "line": 33,
+    "Solution": 3764,
+    "Challenge": 584
+  },
+  "ReturnPairs.original": {
+    "unit": "pairs",
+    "source": "pairs/ReturnPairs.lean",
+    "line": 45,
+    "Solution": 3774,
+    "Challenge": 590
+  },
+  "Noncrossing.original": {
+    "unit": "pairs",
+    "source": "pairs/Noncrossing.lean",
+    "line": 11,
+    "Solution": 3821,
+    "Challenge": 604
+  },
+  "Noncrossing.conditional": {
+    "unit": "pairs",
+    "source": "pairs/Noncrossing.lean",
+    "line": 29,
+    "Solution": 3838,
+    "Challenge": 611
+  },
+  "Correction.force": {
+    "unit": "pairs",
+    "source": "pairs/Correction.lean",
+    "line": 7,
+    "Solution": 3863,
+    "Challenge": 623
+  },
+  "Correction.difference": {
+    "unit": "pairs",
+    "source": "pairs/Correction.lean",
+    "line": 19,
+    "Solution": 3874,
+    "Challenge": 626
+  },
+  "Correction.exact": {
+    "unit": "pairs",
+    "source": "pairs/Correction.lean",
+    "line": 34,
+    "Solution": 3888,
+    "Challenge": 632
+  },
+  "Correction.original": {
+    "unit": "pairs",
+    "source": "pairs/Correction.lean",
+    "line": 64,
+    "Solution": 3917,
+    "Challenge": 635
+  }
+}

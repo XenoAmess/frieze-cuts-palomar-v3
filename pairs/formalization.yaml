@@ -1,0 +1,44 @@
+version: "v0.4"
+project:
+  name: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime (pairs)"
+  description: >-
+    Individual pairs involving a return, noncrossing diagonals including common endpoints, and the span-three correction. Includes the exact collision count and the exceptional adjacent returns. This is a partial formalization of results in the accompanying paper.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: [05A16, 05A15, 11T06]
+sources:
+  - title: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime"
+    type: article
+    id: 10.5281/zenodo.25636225
+    location: https://doi.org/10.5281/zenodo.25636225
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Additional proofs for preprint v3, developed after its publication.
+status:
+  scope: >-
+    76 explicit theorem targets. Individual pairs involving a return, noncrossing diagonals including common endpoints, and the span-three correction. Includes the exact collision count and the exceptional adjacent returns. See the declaration index for the exact scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Literature search, proof development, numerical checks, writing, Lean 4.37.1 with Std,
+        and extraction of paired statements and solutions from preprint sources and later proofs.
+  notes: Jin Xu is the responsible maintainer.
+review:
+  status: self-assessed
+fidelity:
+  divergences: >-
+    The cyclic origin is arbitrary. The four gaps for
+    noncrossing cuts allow one zero gap. All error bounds have
+    positive denominators cleared. Crossing residual cuts require
+    a separate argument.
