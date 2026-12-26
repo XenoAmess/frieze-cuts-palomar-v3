@@ -1,0 +1,177 @@
+{
+  "FiniteAvg.add": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 15,
+    "Solution": 17,
+    "Challenge": 380
+  },
+  "FiniteAvg.scale": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 26,
+    "Solution": 27,
+    "Challenge": 382
+  },
+  "FiniteAvg.sub": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 35,
+    "Solution": 35,
+    "Challenge": 384
+  },
+  "FiniteAvg.constant": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 40,
+    "Solution": 39,
+    "Challenge": 386
+  },
+  "FiniteAvg.mono": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 52,
+    "Solution": 50,
+    "Challenge": 387
+  },
+  "FiniteAvg.congr": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 60,
+    "Solution": 57,
+    "Challenge": 388
+  },
+  "FiniteAvg.center": {
+    "unit": "averages",
+    "source": "averages/FiniteAvg.lean",
+    "line": 66,
+    "Solution": 61,
+    "Challenge": 390
+  },
+  "TaylorAvg.slope": {
+    "unit": "averages",
+    "source": "averages/TaylorAvg.lean",
+    "line": 7,
+    "Solution": 74,
+    "Challenge": 399
+  },
+  "TaylorAvg.curvature": {
+    "unit": "averages",
+    "source": "averages/TaylorAvg.lean",
+    "line": 14,
+    "Solution": 80,
+    "Challenge": 400
+  },
+  "TaylorAvg.tangent": {
+    "unit": "averages",
+    "source": "averages/TaylorAvg.lean",
+    "line": 28,
+    "Solution": 93,
+    "Challenge": 402
+  },
+  "TaylorAvg.upper": {
+    "unit": "averages",
+    "source": "averages/TaylorAvg.lean",
+    "line": 35,
+    "Solution": 99,
+    "Challenge": 404
+  },
+  "TaylorAvg.average": {
+    "unit": "averages",
+    "source": "averages/TaylorAvg.lean",
+    "line": 58,
+    "Solution": 121,
+    "Challenge": 406
+  },
+  "MeanValue.positive": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 12,
+    "Solution": 151,
+    "Challenge": 420
+  },
+  "MeanValue.cast": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 17,
+    "Solution": 155,
+    "Challenge": 422
+  },
+  "MeanValue.exact_mean": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 22,
+    "Solution": 159,
+    "Challenge": 424
+  },
+  "MeanValue.loss_value": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 33,
+    "Solution": 169,
+    "Challenge": 426
+  },
+  "MeanValue.loss_mean": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 39,
+    "Solution": 174,
+    "Challenge": 428
+  },
+  "MeanValue.mean_error": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 45,
+    "Solution": 179,
+    "Challenge": 430
+  },
+  "MeanValue.colour": {
+    "unit": "averages",
+    "source": "averages/MeanValue.lean",
+    "line": 57,
+    "Solution": 190,
+    "Challenge": 432
+  },
+  "AverageLaw.centered": {
+    "unit": "averages",
+    "source": "averages/AverageLaw.lean",
+    "line": 7,
+    "Solution": 216,
+    "Challenge": 447
+  },
+  "AverageLaw.imbalance": {
+    "unit": "averages",
+    "source": "averages/AverageLaw.lean",
+    "line": 18,
+    "Solution": 226,
+    "Challenge": 449
+  },
+  "AverageLaw.original": {
+    "unit": "averages",
+    "source": "averages/AverageLaw.lean",
+    "line": 35,
+    "Solution": 242,
+    "Challenge": 452
+  },
+  "AverageLaw.formulas": {
+    "unit": "averages",
+    "source": "averages/AverageLaw.lean",
+    "line": 53,
+    "Solution": 259,
+    "Challenge": 458
+  },
+  "AverageLaw.separation": {
+    "unit": "averages",
+    "source": "averages/AverageLaw.lean",
+    "line": 73,
+    "Solution": 278,
+    "Challenge": 463
+  },
+  "AverageLaw.seven": {
+    "unit": "averages",
+    "source": "averages/AverageLaw.lean",
+    "line": 95,
+    "Solution": 299,
+    "Challenge": 467
+  }
+}

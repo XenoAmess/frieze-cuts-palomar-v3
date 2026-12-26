@@ -288,3 +288,11 @@ heptagon convolution is 16 and the leading coefficient is 406.
 moments of 3Z and of 2n^2 - 3L by 28n^3 under the uniform
 measure on binary solution words. BitSpread.tail proves the
 prefix count for all 3 <= k <= n, including the wraparound edge.
+
+## Binary averages
+
+[AverageLaw.original](averages/RESULTS.md) proves the exact mean,
+the bound 28 n^3 / 9 on the variance, and the error bound
+28 n^3 / (9 p^2) for substituting the mean into exp(-L/p).
+The input is the list of all binary solution words of length n
+with n at least seven. The parameter p can be any positive real.

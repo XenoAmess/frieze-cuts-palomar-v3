@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FiniteAvg.add",
+    "FiniteAvg.scale",
+    "FiniteAvg.sub",
+    "FiniteAvg.constant",
+    "FiniteAvg.mono",
+    "FiniteAvg.congr",
+    "FiniteAvg.center",
+    "TaylorAvg.slope",
+    "TaylorAvg.curvature",
+    "TaylorAvg.tangent",
+    "TaylorAvg.upper",
+    "TaylorAvg.average",
+    "MeanValue.positive",
+    "MeanValue.cast",
+    "MeanValue.exact_mean",
+    "MeanValue.loss_value",
+    "MeanValue.loss_mean",
+    "MeanValue.mean_error",
+    "MeanValue.colour",
+    "AverageLaw.centered",
+    "AverageLaw.imbalance",
+    "AverageLaw.original",
+    "AverageLaw.formulas",
+    "AverageLaw.separation",
+    "AverageLaw.seven"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
