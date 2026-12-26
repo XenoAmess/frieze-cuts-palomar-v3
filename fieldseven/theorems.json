@@ -1,0 +1,415 @@
+{
+  "Recipe.natEq": {
+    "unit": "fieldseven",
+    "source": "placing/Recipe.lean",
+    "line": 7,
+    "Solution": 102,
+    "Challenge": 188
+  },
+  "Recipe.clauseEq": {
+    "unit": "fieldseven",
+    "source": "placing/Recipe.lean",
+    "line": 11,
+    "Solution": 105,
+    "Challenge": 189
+  },
+  "FieldPin.all_maps": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldPin.lean",
+    "line": 11,
+    "Solution": 3772,
+    "Challenge": 569
+  },
+  "FieldPin.count_catalogue": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldPin.lean",
+    "line": 16,
+    "Solution": 3776,
+    "Challenge": 570
+  },
+  "FieldPin.normalized": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldPin.lean",
+    "line": 22,
+    "Solution": 3781,
+    "Challenge": 571
+  },
+  "FieldHept.rebase": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldHept.lean",
+    "line": 40,
+    "Solution": 3846,
+    "Challenge": 607
+  },
+  "FieldHept.from_words": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldHept.lean",
+    "line": 82,
+    "Solution": 3886,
+    "Challenge": 608
+  },
+  "FieldSchedule.parameters": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldSchedule.lean",
+    "line": 19,
+    "Solution": 3926,
+    "Challenge": 624
+  },
+  "FieldSchedule.certify": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldSchedule.lean",
+    "line": 22,
+    "Solution": 3928,
+    "Challenge": 625
+  },
+  "FieldTriples.origin": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 15,
+    "Solution": 3955,
+    "Challenge": 639
+  },
+  "FieldTriples.overwrite": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 24,
+    "Solution": 3963,
+    "Challenge": 640
+  },
+  "FieldTriples.nozero": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 30,
+    "Solution": 3968,
+    "Challenge": 641
+  },
+  "FieldTriples.area": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 42,
+    "Solution": 3978,
+    "Challenge": 643
+  },
+  "FieldTriples.nonzero": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 47,
+    "Solution": 3982,
+    "Challenge": 644
+  },
+  "FieldTriples.freeStep": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 52,
+    "Solution": 3986,
+    "Challenge": 645
+  },
+  "FieldTriples.twoStep": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 58,
+    "Solution": 3991,
+    "Challenge": 646
+  },
+  "FieldTriples.choice": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTriples.lean",
+    "line": 67,
+    "Solution": 3999,
+    "Challenge": 647
+  },
+  "FieldBans.pairs": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBans.lean",
+    "line": 20,
+    "Solution": 4023,
+    "Challenge": 664
+  },
+  "FieldBans.prefixRows": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBans.lean",
+    "line": 28,
+    "Solution": 4030,
+    "Challenge": 665
+  },
+  "FieldBans.apart": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBans.lean",
+    "line": 41,
+    "Solution": 4042,
+    "Challenge": 666
+  },
+  "FieldBans.appendStep": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBans.lean",
+    "line": 65,
+    "Solution": 4065,
+    "Challenge": 667
+  },
+  "FieldResidual.squares": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldResidual.lean",
+    "line": 15,
+    "Solution": 4088,
+    "Challenge": 681
+  },
+  "FieldResidual.vanishes": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldResidual.lean",
+    "line": 22,
+    "Solution": 4094,
+    "Challenge": 682
+  },
+  "FieldResidual.allEdges": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldResidual.lean",
+    "line": 40,
+    "Solution": 4111,
+    "Challenge": 683
+  },
+  "FieldResidual.alive": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldResidual.lean",
+    "line": 64,
+    "Solution": 4133,
+    "Challenge": 684
+  },
+  "FieldResidual.terminal": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldResidual.lean",
+    "line": 75,
+    "Solution": 4143,
+    "Challenge": 685
+  },
+  "FieldClear.stalled": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldClear.lean",
+    "line": 16,
+    "Solution": 4171,
+    "Challenge": 701
+  },
+  "FieldClear.lost": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldClear.lean",
+    "line": 20,
+    "Solution": 4174,
+    "Challenge": 702
+  },
+  "FieldClear.more": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldClear.lean",
+    "line": 25,
+    "Solution": 4178,
+    "Challenge": 703
+  },
+  "FieldClear.translate": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldClear.lean",
+    "line": 36,
+    "Solution": 4187,
+    "Challenge": 704
+  },
+  "FieldClear.distinctBase": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldClear.lean",
+    "line": 86,
+    "Solution": 4236,
+    "Challenge": 705
+  },
+  "FieldClear.pointwise": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldClear.lean",
+    "line": 94,
+    "Solution": 4243,
+    "Challenge": 706
+  },
+  "FieldBranch.weight_eq": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBranch.lean",
+    "line": 13,
+    "Solution": 4270,
+    "Challenge": 718
+  },
+  "FieldBranch.necessary": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBranch.lean",
+    "line": 17,
+    "Solution": 4273,
+    "Challenge": 719
+  },
+  "FieldBranch.rejected": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBranch.lean",
+    "line": 24,
+    "Solution": 4279,
+    "Challenge": 720
+  },
+  "FieldBranch.root": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBranch.lean",
+    "line": 32,
+    "Solution": 4286,
+    "Challenge": 721
+  },
+  "FieldBranch.single": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldBranch.lean",
+    "line": 40,
+    "Solution": 4293,
+    "Challenge": 722
+  },
+  "FieldTwelve.fixedA": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 18,
+    "Solution": 4322,
+    "Challenge": 733
+  },
+  "FieldTwelve.fixedB": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 28,
+    "Solution": 4331,
+    "Challenge": 734
+  },
+  "FieldTwelve.fixedC": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 39,
+    "Solution": 4341,
+    "Challenge": 735
+  },
+  "FieldTwelve.fixedD": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 51,
+    "Solution": 4352,
+    "Challenge": 736
+  },
+  "FieldTwelve.fixedE": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 64,
+    "Solution": 4364,
+    "Challenge": 737
+  },
+  "FieldTwelve.fixedF": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 78,
+    "Solution": 4377,
+    "Challenge": 738
+  },
+  "FieldTwelve.fixedG": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 93,
+    "Solution": 4391,
+    "Challenge": 739
+  },
+  "FieldTwelve.fixedH": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 109,
+    "Solution": 4406,
+    "Challenge": 740
+  },
+  "FieldTwelve.fixedI": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 126,
+    "Solution": 4422,
+    "Challenge": 741
+  },
+  "FieldTwelve.fixedJ": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 144,
+    "Solution": 4439,
+    "Challenge": 742
+  },
+  "FieldTwelve.fixedK": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 163,
+    "Solution": 4457,
+    "Challenge": 743
+  },
+  "FieldTwelve.fixedL": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 183,
+    "Solution": 4476,
+    "Challenge": 744
+  },
+  "FieldTwelve.twelve": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 204,
+    "Solution": 4496,
+    "Challenge": 745
+  },
+  "FieldTwelve.row": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTwelve.lean",
+    "line": 214,
+    "Solution": 4505,
+    "Challenge": 746
+  },
+  "FieldSeven.original": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldSeven.lean",
+    "line": 22,
+    "Solution": 4528,
+    "Challenge": 763
+  },
+  "FieldTests.quadratic": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTests.lean",
+    "line": 8,
+    "Solution": 4546,
+    "Challenge": 772
+  },
+  "FieldTests.constant": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTests.lean",
+    "line": 28,
+    "Solution": 4565,
+    "Challenge": 773
+  },
+  "FieldTests.fixed": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTests.lean",
+    "line": 35,
+    "Solution": 4571,
+    "Challenge": 774
+  },
+  "FieldTests.strings": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTests.lean",
+    "line": 39,
+    "Solution": 4574,
+    "Challenge": 775
+  },
+  "FieldTests.two_pass": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTests.lean",
+    "line": 41,
+    "Solution": 4575,
+    "Challenge": 776
+  },
+  "FieldTests.fixedK": {
+    "unit": "fieldseven",
+    "source": "fieldseven/FieldTests.lean",
+    "line": 48,
+    "Solution": 4581,
+    "Challenge": 777
+  },
+  "Corollary.original": {
+    "unit": "fieldseven",
+    "source": "fieldseven/Corollary.lean",
+    "line": 8,
+    "Solution": 4609,
+    "Challenge": 786
+  }
+}

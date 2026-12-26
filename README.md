@@ -195,3 +195,12 @@ by the quadratic character of minus seven in the given field.
 into additive cosets. Each coset is a cycle of length equal to the
 characteristic. For each starting vertex exactly six sign lists of
 length four close the walk, each with two steps in each direction.
+
+## All six formulas over finite fields
+
+[Corollary.original](fieldseven/RESULTS.md) gives the six counts for
+every finite field of characteristic at least seven directly from the
+labelled matrix words. The two length-seven counts distinguish the
+field size from the characteristic, including in extensions of the
+field with seven elements. The project also checks the two fixed
+strings of row K and the root count for a general quadratic.
