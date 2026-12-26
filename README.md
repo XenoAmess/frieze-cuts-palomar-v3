@@ -258,3 +258,11 @@ the union on each word. The sum of the individual probabilities differs
 from L(S)/p by at most 528 |S|/p^2. The comparison with a product in
 Telescope.of_distant assumes the distant-window estimate. The exponential
 approximation remains open in this project.
+
+## Distant cuts and the finite product
+
+[WindowLaw.original and Distant.product](windows/RESULTS.md) derive
+the two-bridge weights and the finite product bound without any
+independence assumption. For any set S of diagonals at n at least
+seven, with m distinct endpoints, the error is at most
+722955 m |S|/p^2. The passage to the exponential is separate.

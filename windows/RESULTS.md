@@ -1,0 +1,71 @@
+# Proof targets
+
+Two ten-step bridges with arbitrary outside lengths, the distant comparison and the resulting finite product bound for every set of diagonals.
+
+| Name | Statement | Proof |
+|---|---|---|
+| Farey.stepDet | [line 73](Challenge.lean#L73) | [line 711](Solution.lean#L711) |
+| Farey.turn | [line 77](Challenge.lean#L77) | [line 717](Solution.lean#L717) |
+| History.at_zero | [line 390](Challenge.lean#L390) | [line 5852](Solution.lean#L5852) |
+| History.stable | [line 392](Challenge.lean#L392) | [line 5862](Solution.lean#L5862) |
+| History.split | [line 395](Challenge.lean#L395) | [line 5875](Solution.lean#L5875) |
+| History.unfold_raw | [line 397](Challenge.lean#L397) | [line 5890](Solution.lean#L5890) |
+| FoldWalk.scale | [line 411](Challenge.lean#L411) | [line 5922](Solution.lean#L5922) |
+| FoldWalk.exchange | [line 413](Challenge.lean#L413) | [line 5932](Solution.lean#L5932) |
+| FoldWalk.linear | [line 415](Challenge.lean#L415) | [line 5944](Solution.lean#L5944) |
+| FoldWalk.mono | [line 417](Challenge.lean#L417) | [line 5954](Solution.lean#L5954) |
+| FoldWalk.endpoint | [line 421](Challenge.lean#L421) | [line 5965](Solution.lean#L5965) |
+| Closing.last | [line 434](Challenge.lean#L434) | [line 5994](Solution.lean#L5994) |
+| Closing.tag | [line 438](Challenge.lean#L438) | [line 6006](Solution.lean#L6006) |
+| Closing.stable | [line 442](Challenge.lean#L442) | [line 6025](Solution.lean#L6025) |
+| Closing.anchored_sum | [line 446](Challenge.lean#L446) | [line 6034](Solution.lean#L6034) |
+| Unpin.stable | [line 463](Challenge.lean#L463) | [line 6055](Solution.lean#L6055) |
+| Unpin.forget | [line 467](Challenge.lean#L467) | [line 6062](Solution.lean#L6062) |
+| Unpin.original | [line 472](Challenge.lean#L472) | [line 6079](Solution.lean#L6079) |
+| OffsetView.place | [line 494](Challenge.lean#L494) | [line 6108](Solution.lean#L6108) |
+| OffsetView.data | [line 496](Challenge.lean#L496) | [line 6111](Solution.lean#L6111) |
+| OffsetView.outside | [line 500](Challenge.lean#L500) | [line 6120](Solution.lean#L6120) |
+| OffsetView.ends | [line 503](Challenge.lean#L503) | [line 6130](Solution.lean#L6130) |
+| Expose.ext | [line 524](Challenge.lean#L524) | [line 6159](Solution.lean#L6159) |
+| Expose.support | [line 527](Challenge.lean#L527) | [line 6166](Solution.lean#L6166) |
+| Expose.stable | [line 529](Challenge.lean#L529) | [line 6174](Solution.lean#L6174) |
+| Expose.view | [line 531](Challenge.lean#L531) | [line 6181](Solution.lean#L6181) |
+| Expose.raw | [line 534](Challenge.lean#L534) | [line 6193](Solution.lean#L6193) |
+| FrameLaw.weighted | [line 549](Challenge.lean#L549) | [line 6225](Solution.lean#L6225) |
+| FrameLaw.original | [line 554](Challenge.lean#L554) | [line 6239](Solution.lean#L6239) |
+| Ten.original | [line 577](Challenge.lean#L577) | [line 6288](Solution.lean#L6288) |
+| Ten.mass | [line 580](Challenge.lean#L580) | [line 6308](Solution.lean#L6308) |
+| Boundary.visible_eq | [line 598](Challenge.lean#L598) | [line 6339](Solution.lean#L6339) |
+| Boundary.centers | [line 601](Challenge.lean#L601) | [line 6351](Solution.lean#L6351) |
+| Boundary.reading | [line 604](Challenge.lean#L604) | [line 6359](Solution.lean#L6359) |
+| Blocks.tail | [line 630](Challenge.lean#L630) | [line 6387](Solution.lean#L6387) |
+| Blocks.original | [line 634](Challenge.lean#L634) | [line 6398](Solution.lean#L6398) |
+| Bridges.first | [line 654](Challenge.lean#L654) | [line 6428](Solution.lean#L6428) |
+| Bridges.contracted | [line 658](Challenge.lean#L658) | [line 6444](Solution.lean#L6444) |
+| Bridges.original | [line 662](Challenge.lean#L662) | [line 6460](Solution.lean#L6460) |
+| Bridges.completions | [line 665](Challenge.lean#L665) | [line 6464](Solution.lean#L6464) |
+| Envelopes.mul | [line 677](Challenge.lean#L677) | [line 6479](Solution.lean#L6479) |
+| Envelopes.add | [line 679](Challenge.lean#L679) | [line 6483](Solution.lean#L6483) |
+| Envelopes.sum | [line 681](Challenge.lean#L681) | [line 6485](Solution.lean#L6485) |
+| Envelopes.five | [line 689](Challenge.lean#L689) | [line 6499](Solution.lean#L6499) |
+| Envelopes.bridge | [line 690](Challenge.lean#L690) | [line 6508](Solution.lean#L6508) |
+| Envelopes.all | [line 692](Challenge.lean#L692) | [line 6514](Solution.lean#L6514) |
+| WindowBounds.range | [line 705](Challenge.lean#L705) | [line 6535](Solution.lean#L6535) |
+| WindowBounds.facts | [line 707](Challenge.lean#L707) | [line 6547](Solution.lean#L6547) |
+| WindowBounds.cancel | [line 709](Challenge.lean#L709) | [line 6551](Solution.lean#L6551) |
+| WindowBounds.compare | [line 710](Challenge.lean#L710) | [line 6555](Solution.lean#L6555) |
+| Centers.one | [line 723](Challenge.lean#L723) | [line 6585](Solution.lean#L6585) |
+| Centers.single | [line 729](Challenge.lean#L729) | [line 6601](Solution.lean#L6601) |
+| Centers.pair | [line 734](Challenge.lean#L734) | [line 6623](Solution.lean#L6623) |
+| IntegrateFar.end_pos | [line 750](Challenge.lean#L750) | [line 6651](Solution.lean#L6651) |
+| IntegrateFar.mono | [line 752](Challenge.lean#L752) | [line 6659](Solution.lean#L6659) |
+| IntegrateFar.linear | [line 756](Challenge.lean#L756) | [line 6672](Solution.lean#L6672) |
+| IntegrateFar.compare | [line 760](Challenge.lean#L760) | [line 6690](Solution.lean#L6690) |
+| Far.trace | [line 777](Challenge.lean#L777) | [line 6716](Solution.lean#L6716) |
+| Far.average | [line 783](Challenge.lean#L783) | [line 6728](Solution.lean#L6728) |
+| Far.marginal | [line 788](Challenge.lean#L788) | [line 6744](Solution.lean#L6744) |
+| Distant.subtract | [line 801](Challenge.lean#L801) | [line 6773](Solution.lean#L6773) |
+| Distant.original | [line 807](Challenge.lean#L807) | [line 6787](Solution.lean#L6787) |
+| Distant.product | [line 808](Challenge.lean#L808) | [line 6793](Solution.lean#L6793) |
+| WindowLaw.fraction | [line 826](Challenge.lean#L826) | [line 6812](Solution.lean#L6812) |
+| WindowLaw.original | [line 832](Challenge.lean#L832) | [line 6835](Solution.lean#L6835) |

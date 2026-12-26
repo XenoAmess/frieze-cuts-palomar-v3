@@ -1,0 +1,457 @@
+{
+  "Farey.stepDet": {
+    "unit": "windows",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 73
+  },
+  "Farey.turn": {
+    "unit": "windows",
+    "source": "lean/Farey.lean",
+    "line": 27,
+    "Solution": 717,
+    "Challenge": 77
+  },
+  "History.at_zero": {
+    "unit": "windows",
+    "source": "windows/History.lean",
+    "line": 22,
+    "Solution": 5852,
+    "Challenge": 390
+  },
+  "History.stable": {
+    "unit": "windows",
+    "source": "windows/History.lean",
+    "line": 33,
+    "Solution": 5862,
+    "Challenge": 392
+  },
+  "History.split": {
+    "unit": "windows",
+    "source": "windows/History.lean",
+    "line": 47,
+    "Solution": 5875,
+    "Challenge": 395
+  },
+  "History.unfold_raw": {
+    "unit": "windows",
+    "source": "windows/History.lean",
+    "line": 63,
+    "Solution": 5890,
+    "Challenge": 397
+  },
+  "FoldWalk.scale": {
+    "unit": "windows",
+    "source": "windows/FoldWalk.lean",
+    "line": 10,
+    "Solution": 5922,
+    "Challenge": 411
+  },
+  "FoldWalk.exchange": {
+    "unit": "windows",
+    "source": "windows/FoldWalk.lean",
+    "line": 21,
+    "Solution": 5932,
+    "Challenge": 413
+  },
+  "FoldWalk.linear": {
+    "unit": "windows",
+    "source": "windows/FoldWalk.lean",
+    "line": 34,
+    "Solution": 5944,
+    "Challenge": 415
+  },
+  "FoldWalk.mono": {
+    "unit": "windows",
+    "source": "windows/FoldWalk.lean",
+    "line": 45,
+    "Solution": 5954,
+    "Challenge": 417
+  },
+  "FoldWalk.endpoint": {
+    "unit": "windows",
+    "source": "windows/FoldWalk.lean",
+    "line": 57,
+    "Solution": 5965,
+    "Challenge": 421
+  },
+  "Closing.last": {
+    "unit": "windows",
+    "source": "windows/Closing.lean",
+    "line": 10,
+    "Solution": 5994,
+    "Challenge": 434
+  },
+  "Closing.tag": {
+    "unit": "windows",
+    "source": "windows/Closing.lean",
+    "line": 24,
+    "Solution": 6006,
+    "Challenge": 438
+  },
+  "Closing.stable": {
+    "unit": "windows",
+    "source": "windows/Closing.lean",
+    "line": 44,
+    "Solution": 6025,
+    "Challenge": 442
+  },
+  "Closing.anchored_sum": {
+    "unit": "windows",
+    "source": "windows/Closing.lean",
+    "line": 54,
+    "Solution": 6034,
+    "Challenge": 446
+  },
+  "Unpin.stable": {
+    "unit": "windows",
+    "source": "windows/Unpin.lean",
+    "line": 12,
+    "Solution": 6055,
+    "Challenge": 463
+  },
+  "Unpin.forget": {
+    "unit": "windows",
+    "source": "windows/Unpin.lean",
+    "line": 20,
+    "Solution": 6062,
+    "Challenge": 467
+  },
+  "Unpin.original": {
+    "unit": "windows",
+    "source": "windows/Unpin.lean",
+    "line": 38,
+    "Solution": 6079,
+    "Challenge": 472
+  },
+  "OffsetView.place": {
+    "unit": "windows",
+    "source": "windows/OffsetView.lean",
+    "line": 19,
+    "Solution": 6108,
+    "Challenge": 494
+  },
+  "OffsetView.data": {
+    "unit": "windows",
+    "source": "windows/OffsetView.lean",
+    "line": 23,
+    "Solution": 6111,
+    "Challenge": 496
+  },
+  "OffsetView.outside": {
+    "unit": "windows",
+    "source": "windows/OffsetView.lean",
+    "line": 33,
+    "Solution": 6120,
+    "Challenge": 500
+  },
+  "OffsetView.ends": {
+    "unit": "windows",
+    "source": "windows/OffsetView.lean",
+    "line": 44,
+    "Solution": 6130,
+    "Challenge": 503
+  },
+  "Expose.ext": {
+    "unit": "windows",
+    "source": "windows/Expose.lean",
+    "line": 17,
+    "Solution": 6159,
+    "Challenge": 524
+  },
+  "Expose.support": {
+    "unit": "windows",
+    "source": "windows/Expose.lean",
+    "line": 25,
+    "Solution": 6166,
+    "Challenge": 527
+  },
+  "Expose.stable": {
+    "unit": "windows",
+    "source": "windows/Expose.lean",
+    "line": 34,
+    "Solution": 6174,
+    "Challenge": 529
+  },
+  "Expose.view": {
+    "unit": "windows",
+    "source": "windows/Expose.lean",
+    "line": 42,
+    "Solution": 6181,
+    "Challenge": 531
+  },
+  "Expose.raw": {
+    "unit": "windows",
+    "source": "windows/Expose.lean",
+    "line": 55,
+    "Solution": 6193,
+    "Challenge": 534
+  },
+  "FrameLaw.weighted": {
+    "unit": "windows",
+    "source": "windows/FrameLaw.lean",
+    "line": 11,
+    "Solution": 6225,
+    "Challenge": 549
+  },
+  "FrameLaw.original": {
+    "unit": "windows",
+    "source": "windows/FrameLaw.lean",
+    "line": 26,
+    "Solution": 6239,
+    "Challenge": 554
+  },
+  "Ten.original": {
+    "unit": "windows",
+    "source": "windows/Ten.lean",
+    "line": 15,
+    "Solution": 6288,
+    "Challenge": 577
+  },
+  "Ten.mass": {
+    "unit": "windows",
+    "source": "windows/Ten.lean",
+    "line": 36,
+    "Solution": 6308,
+    "Challenge": 580
+  },
+  "Boundary.visible_eq": {
+    "unit": "windows",
+    "source": "windows/Boundary.lean",
+    "line": 17,
+    "Solution": 6339,
+    "Challenge": 598
+  },
+  "Boundary.centers": {
+    "unit": "windows",
+    "source": "windows/Boundary.lean",
+    "line": 30,
+    "Solution": 6351,
+    "Challenge": 601
+  },
+  "Boundary.reading": {
+    "unit": "windows",
+    "source": "windows/Boundary.lean",
+    "line": 39,
+    "Solution": 6359,
+    "Challenge": 604
+  },
+  "Blocks.tail": {
+    "unit": "windows",
+    "source": "windows/Blocks.lean",
+    "line": 22,
+    "Solution": 6387,
+    "Challenge": 630
+  },
+  "Blocks.original": {
+    "unit": "windows",
+    "source": "windows/Blocks.lean",
+    "line": 34,
+    "Solution": 6398,
+    "Challenge": 634
+  },
+  "Bridges.first": {
+    "unit": "windows",
+    "source": "windows/Bridges.lean",
+    "line": 17,
+    "Solution": 6428,
+    "Challenge": 654
+  },
+  "Bridges.contracted": {
+    "unit": "windows",
+    "source": "windows/Bridges.lean",
+    "line": 34,
+    "Solution": 6444,
+    "Challenge": 658
+  },
+  "Bridges.original": {
+    "unit": "windows",
+    "source": "windows/Bridges.lean",
+    "line": 51,
+    "Solution": 6460,
+    "Challenge": 662
+  },
+  "Bridges.completions": {
+    "unit": "windows",
+    "source": "windows/Bridges.lean",
+    "line": 56,
+    "Solution": 6464,
+    "Challenge": 665
+  },
+  "Envelopes.mul": {
+    "unit": "windows",
+    "source": "windows/Envelopes.lean",
+    "line": 9,
+    "Solution": 6479,
+    "Challenge": 677
+  },
+  "Envelopes.add": {
+    "unit": "windows",
+    "source": "windows/Envelopes.lean",
+    "line": 14,
+    "Solution": 6483,
+    "Challenge": 679
+  },
+  "Envelopes.sum": {
+    "unit": "windows",
+    "source": "windows/Envelopes.lean",
+    "line": 17,
+    "Solution": 6485,
+    "Challenge": 681
+  },
+  "Envelopes.five": {
+    "unit": "windows",
+    "source": "windows/Envelopes.lean",
+    "line": 32,
+    "Solution": 6499,
+    "Challenge": 689
+  },
+  "Envelopes.bridge": {
+    "unit": "windows",
+    "source": "windows/Envelopes.lean",
+    "line": 42,
+    "Solution": 6508,
+    "Challenge": 690
+  },
+  "Envelopes.all": {
+    "unit": "windows",
+    "source": "windows/Envelopes.lean",
+    "line": 49,
+    "Solution": 6514,
+    "Challenge": 692
+  },
+  "WindowBounds.range": {
+    "unit": "windows",
+    "source": "windows/WindowBounds.lean",
+    "line": 9,
+    "Solution": 6535,
+    "Challenge": 705
+  },
+  "WindowBounds.facts": {
+    "unit": "windows",
+    "source": "windows/WindowBounds.lean",
+    "line": 22,
+    "Solution": 6547,
+    "Challenge": 707
+  },
+  "WindowBounds.cancel": {
+    "unit": "windows",
+    "source": "windows/WindowBounds.lean",
+    "line": 27,
+    "Solution": 6551,
+    "Challenge": 709
+  },
+  "WindowBounds.compare": {
+    "unit": "windows",
+    "source": "windows/WindowBounds.lean",
+    "line": 32,
+    "Solution": 6555,
+    "Challenge": 710
+  },
+  "Centers.one": {
+    "unit": "windows",
+    "source": "windows/Centers.lean",
+    "line": 9,
+    "Solution": 6585,
+    "Challenge": 723
+  },
+  "Centers.single": {
+    "unit": "windows",
+    "source": "windows/Centers.lean",
+    "line": 27,
+    "Solution": 6601,
+    "Challenge": 729
+  },
+  "Centers.pair": {
+    "unit": "windows",
+    "source": "windows/Centers.lean",
+    "line": 50,
+    "Solution": 6623,
+    "Challenge": 734
+  },
+  "IntegrateFar.end_pos": {
+    "unit": "windows",
+    "source": "windows/IntegrateFar.lean",
+    "line": 10,
+    "Solution": 6651,
+    "Challenge": 750
+  },
+  "IntegrateFar.mono": {
+    "unit": "windows",
+    "source": "windows/IntegrateFar.lean",
+    "line": 19,
+    "Solution": 6659,
+    "Challenge": 752
+  },
+  "IntegrateFar.linear": {
+    "unit": "windows",
+    "source": "windows/IntegrateFar.lean",
+    "line": 33,
+    "Solution": 6672,
+    "Challenge": 756
+  },
+  "IntegrateFar.compare": {
+    "unit": "windows",
+    "source": "windows/IntegrateFar.lean",
+    "line": 52,
+    "Solution": 6690,
+    "Challenge": 760
+  },
+  "Far.trace": {
+    "unit": "windows",
+    "source": "windows/Far.lean",
+    "line": 12,
+    "Solution": 6716,
+    "Challenge": 777
+  },
+  "Far.average": {
+    "unit": "windows",
+    "source": "windows/Far.lean",
+    "line": 25,
+    "Solution": 6728,
+    "Challenge": 783
+  },
+  "Far.marginal": {
+    "unit": "windows",
+    "source": "windows/Far.lean",
+    "line": 42,
+    "Solution": 6744,
+    "Challenge": 788
+  },
+  "Distant.subtract": {
+    "unit": "windows",
+    "source": "windows/Distant.lean",
+    "line": 9,
+    "Solution": 6773,
+    "Challenge": 801
+  },
+  "Distant.original": {
+    "unit": "windows",
+    "source": "windows/Distant.lean",
+    "line": 24,
+    "Solution": 6787,
+    "Challenge": 807
+  },
+  "Distant.product": {
+    "unit": "windows",
+    "source": "windows/Distant.lean",
+    "line": 31,
+    "Solution": 6793,
+    "Challenge": 808
+  },
+  "WindowLaw.fraction": {
+    "unit": "windows",
+    "source": "windows/WindowLaw.lean",
+    "line": 12,
+    "Solution": 6812,
+    "Challenge": 826
+  },
+  "WindowLaw.original": {
+    "unit": "windows",
+    "source": "windows/WindowLaw.lean",
+    "line": 36,
+    "Solution": 6835,
+    "Challenge": 832
+  }
+}
