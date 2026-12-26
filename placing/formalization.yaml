@@ -1,0 +1,44 @@
+version: "v0.4"
+project:
+  name: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime (placing)"
+  description: >-
+    At each of the twelve labelled graphs, the fixed-edge injective count equals a sum over the published sign strings for every odd prime. The thirty retained strings are computed from the graph codes and orders. This is a partial formalization of results in the accompanying paper.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: [05A16, 05A15, 11T06]
+sources:
+  - title: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime"
+    type: article
+    id: 10.5281/zenodo.25636225
+    location: https://doi.org/10.5281/zenodo.25636225
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Additional proofs for preprint v3, developed after its publication.
+status:
+  scope: >-
+    41 explicit theorem targets. At each of the twelve labelled graphs, the fixed-edge injective count equals a sum over the published sign strings for every odd prime. The thirty retained strings are computed from the graph codes and orders. See the declaration index for the exact scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Literature search, proof development, numerical checks, writing, Lean 4.37.1 with Std,
+        and extraction of paired statements and solutions from preprint sources and later proofs.
+  notes: Jin Xu is the responsible maintainer.
+review:
+  status: self-assessed
+fidelity:
+  divergences: >-
+    The sum uses vector placements and tests all constraints, including
+    nonzero denominators and injectivity modulo sign. The translation
+    of the thirty terms to the certificate's polynomial equations and
+    exclusion conditions remains open.

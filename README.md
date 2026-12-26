@@ -125,3 +125,12 @@ At primes at least five, the two heptagon counts reduce to eight graph
 terms after using the tetrahedron, prism, wheel and the second graph
 containing a four-clique. The full evaluation of those eight terms and
 the unspecialized coefficient computation remain open.
+
+## The thirty placement strings
+
+The [placement proof](placing/RESULTS.md) starts with the ordered edge fixed
+at the coordinate classes. It proves that the one- and two-parent rules
+give each feasible class exactly once. For the twelve ordered graphs a
+signed determinant test reduces 200 candidate strings to the 30 listed in
+the certificate. Each term still tests the full vector configuration.
+Its polynomial description and evaluation require further verification.

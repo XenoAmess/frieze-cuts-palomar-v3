@@ -1,0 +1,289 @@
+{
+  "Farey.stepDet": {
+    "unit": "placing",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 130
+  },
+  "Residues.inverse_exists": {
+    "unit": "placing",
+    "source": "releases/v2/sieve/Residues.lean",
+    "line": 9,
+    "Solution": 2427,
+    "Challenge": 328
+  },
+  "Assignments.seedDet": {
+    "unit": "placing",
+    "source": "sixwords/Assignments.lean",
+    "line": 11,
+    "Solution": 3794,
+    "Challenge": 567
+  },
+  "Neighbours.single": {
+    "unit": "placing",
+    "source": "placing/Neighbours.lean",
+    "line": 20,
+    "Solution": 4806,
+    "Challenge": 744
+  },
+  "Neighbours.unique": {
+    "unit": "placing",
+    "source": "placing/Neighbours.lean",
+    "line": 30,
+    "Solution": 4815,
+    "Challenge": 745
+  },
+  "Neighbours.independent": {
+    "unit": "placing",
+    "source": "placing/Neighbours.lean",
+    "line": 35,
+    "Solution": 4819,
+    "Challenge": 746
+  },
+  "Neighbours.meet_exact": {
+    "unit": "placing",
+    "source": "placing/Neighbours.lean",
+    "line": 47,
+    "Solution": 4830,
+    "Challenge": 747
+  },
+  "Neighbours.once_free": {
+    "unit": "placing",
+    "source": "placing/Neighbours.lean",
+    "line": 58,
+    "Solution": 4839,
+    "Challenge": 748
+  },
+  "Neighbours.once_pair": {
+    "unit": "placing",
+    "source": "placing/Neighbours.lean",
+    "line": 70,
+    "Solution": 4850,
+    "Challenge": 749
+  },
+  "Recipe.natEq": {
+    "unit": "placing",
+    "source": "placing/Recipe.lean",
+    "line": 7,
+    "Solution": 4889,
+    "Challenge": 757
+  },
+  "Recipe.clauseEq": {
+    "unit": "placing",
+    "source": "placing/Recipe.lean",
+    "line": 11,
+    "Solution": 4892,
+    "Challenge": 758
+  },
+  "Recipe.transport": {
+    "unit": "placing",
+    "source": "placing/Recipe.lean",
+    "line": 40,
+    "Solution": 4915,
+    "Challenge": 779
+  },
+  "Recipe.one_step": {
+    "unit": "placing",
+    "source": "placing/Recipe.lean",
+    "line": 62,
+    "Solution": 4933,
+    "Challenge": 785
+  },
+  "Arrange.update": {
+    "unit": "placing",
+    "source": "placing/Arrange.lean",
+    "line": 24,
+    "Solution": 4987,
+    "Challenge": 807
+  },
+  "Arrange.trace": {
+    "unit": "placing",
+    "source": "placing/Arrange.lean",
+    "line": 40,
+    "Solution": 5002,
+    "Challenge": 808
+  },
+  "Arrange.restrict": {
+    "unit": "placing",
+    "source": "placing/Arrange.lean",
+    "line": 67,
+    "Solution": 5028,
+    "Challenge": 809
+  },
+  "Arrange.complete": {
+    "unit": "placing",
+    "source": "placing/Arrange.lean",
+    "line": 87,
+    "Solution": 5047,
+    "Challenge": 810
+  },
+  "Strings.branch": {
+    "unit": "placing",
+    "source": "placing/Strings.lean",
+    "line": 39,
+    "Solution": 5096,
+    "Challenge": 843
+  },
+  "Strings.unused": {
+    "unit": "placing",
+    "source": "placing/Strings.lean",
+    "line": 55,
+    "Solution": 5111,
+    "Challenge": 844
+  },
+  "Strings.tally": {
+    "unit": "placing",
+    "source": "placing/Strings.lean",
+    "line": 67,
+    "Solution": 5122,
+    "Challenge": 845
+  },
+  "Schedules.verified": {
+    "unit": "placing",
+    "source": "placing/Schedules.lean",
+    "line": 33,
+    "Solution": 5198,
+    "Challenge": 874
+  },
+  "Schedules.instructions": {
+    "unit": "placing",
+    "source": "placing/Schedules.lean",
+    "line": 35,
+    "Solution": 5199,
+    "Challenge": 875
+  },
+  "Schedules.counts": {
+    "unit": "placing",
+    "source": "placing/Schedules.lean",
+    "line": 49,
+    "Solution": 5212,
+    "Challenge": 876
+  },
+  "Schedules.parameters": {
+    "unit": "placing",
+    "source": "placing/Schedules.lean",
+    "line": 63,
+    "Solution": 5222,
+    "Challenge": 883
+  },
+  "Schedules.certify": {
+    "unit": "placing",
+    "source": "placing/Schedules.lean",
+    "line": 73,
+    "Solution": 5231,
+    "Challenge": 884
+  },
+  "Schedules.paper": {
+    "unit": "placing",
+    "source": "placing/Schedules.lean",
+    "line": 88,
+    "Solution": 5245,
+    "Challenge": 885
+  },
+  "Signs.old": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 36,
+    "Solution": 5278,
+    "Challenge": 914
+  },
+  "Signs.before": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 40,
+    "Solution": 5281,
+    "Challenge": 915
+  },
+  "Signs.carry": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 47,
+    "Solution": 5287,
+    "Challenge": 916
+  },
+  "Signs.addFree": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 53,
+    "Solution": 5292,
+    "Challenge": 917
+  },
+  "Signs.addPair": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 77,
+    "Solution": 5315,
+    "Challenge": 918
+  },
+  "Signs.unsafeRepeat": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 105,
+    "Solution": 5341,
+    "Challenge": 919
+  },
+  "Signs.pass": {
+    "unit": "placing",
+    "source": "placing/Signs.lean",
+    "line": 119,
+    "Solution": 5354,
+    "Challenge": 920
+  },
+  "Prune.survives": {
+    "unit": "placing",
+    "source": "placing/Prune.lean",
+    "line": 8,
+    "Solution": 5384,
+    "Challenge": 930
+  },
+  "Prune.excluded": {
+    "unit": "placing",
+    "source": "placing/Prune.lean",
+    "line": 53,
+    "Solution": 5427,
+    "Challenge": 933
+  },
+  "Prune.omit_zero": {
+    "unit": "placing",
+    "source": "placing/Prune.lean",
+    "line": 70,
+    "Solution": 5443,
+    "Challenge": 934
+  },
+  "Prune.count": {
+    "unit": "placing",
+    "source": "placing/Prune.lean",
+    "line": 80,
+    "Solution": 5452,
+    "Challenge": 935
+  },
+  "Thirty.retained": {
+    "unit": "placing",
+    "source": "placing/Thirty.lean",
+    "line": 23,
+    "Solution": 5478,
+    "Challenge": 956
+  },
+  "Thirty.shape": {
+    "unit": "placing",
+    "source": "placing/Thirty.lean",
+    "line": 25,
+    "Solution": 5479,
+    "Challenge": 957
+  },
+  "Thirty.member": {
+    "unit": "placing",
+    "source": "placing/Thirty.lean",
+    "line": 28,
+    "Solution": 5481,
+    "Challenge": 958
+  },
+  "Thirty.paper_rows": {
+    "unit": "placing",
+    "source": "placing/Thirty.lean",
+    "line": 41,
+    "Solution": 5493,
+    "Challenge": 959
+  }
+}
