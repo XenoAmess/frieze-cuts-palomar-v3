@@ -314,3 +314,12 @@ proves attainment for every odd prime and an explicit inverse
 square root error bound starting at p >= 100. PeakLimit.original
 gives the scaled length and conditional fraction for every
 sequence of maximizers.
+
+## Section 6 enumeration checks
+
+[SectionSix.original](auditrows/RESULTS.md) treats all 11 binary
+coefficients, including 1232 at length eight, and all 16 fixed-edge
+walk tests. Each cut vector is indexed by the gap minus two and
+applies at every admissible starting position. The return count
+applies at every position, including the two that wrap around.
+The Python enumeration is separate from this proof.

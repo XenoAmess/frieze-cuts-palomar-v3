@@ -1,0 +1,145 @@
+{
+  "Farey.stepDet": {
+    "unit": "auditrows",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 264,
+    "solution_module": "WordCounts"
+  },
+  "ListedColours.edges": {
+    "unit": "auditrows",
+    "source": "auditrows/ListedColours.lean",
+    "line": 22,
+    "Solution": 1772,
+    "Challenge": 460
+  },
+  "ListedColours.signed": {
+    "unit": "auditrows",
+    "source": "auditrows/ListedColours.lean",
+    "line": 27,
+    "Solution": 1776,
+    "Challenge": 461
+  },
+  "ListedColours.unique": {
+    "unit": "auditrows",
+    "source": "auditrows/ListedColours.lean",
+    "line": 33,
+    "Solution": 1781,
+    "Challenge": 462
+  },
+  "ListedColours.all": {
+    "unit": "auditrows",
+    "source": "auditrows/ListedColours.lean",
+    "line": 38,
+    "Solution": 1785,
+    "Challenge": 463
+  },
+  "ListedColours.weights": {
+    "unit": "auditrows",
+    "source": "auditrows/ListedColours.lean",
+    "line": 55,
+    "Solution": 1801,
+    "Challenge": 465
+  },
+  "BinaryRows.count": {
+    "unit": "auditrows",
+    "source": "auditrows/BinaryRows.lean",
+    "line": 12,
+    "Solution": 1830,
+    "Challenge": 479
+  },
+  "BinaryRows.sums": {
+    "unit": "auditrows",
+    "source": "auditrows/BinaryRows.lean",
+    "line": 16,
+    "Solution": 1833,
+    "Challenge": 480
+  },
+  "BinaryRows.values": {
+    "unit": "auditrows",
+    "source": "auditrows/BinaryRows.lean",
+    "line": 24,
+    "Solution": 1840,
+    "Challenge": 481
+  },
+  "BinaryRows.real_lead": {
+    "unit": "auditrows",
+    "source": "auditrows/BinaryRows.lean",
+    "line": 27,
+    "Solution": 1842,
+    "Challenge": 482
+  },
+  "BinaryRows.original": {
+    "unit": "auditrows",
+    "source": "auditrows/BinaryRows.lean",
+    "line": 34,
+    "Solution": 1848,
+    "Challenge": 484
+  },
+  "BinaryRows.octagon": {
+    "unit": "auditrows",
+    "source": "auditrows/BinaryRows.lean",
+    "line": 51,
+    "Solution": 1864,
+    "Challenge": 488
+  },
+  "WalkTotals.evaluate": {
+    "unit": "auditrows",
+    "source": "auditrows/WalkTotals.lean",
+    "line": 16,
+    "Solution": 8235,
+    "Challenge": 504,
+    "solution_module": "WordCounts"
+  },
+  "WalkTotals.count": {
+    "unit": "auditrows",
+    "source": "auditrows/WalkTotals.lean",
+    "line": 36,
+    "Solution": 8255,
+    "Challenge": 508,
+    "solution_module": "WordCounts"
+  },
+  "OddRows.values": {
+    "unit": "auditrows",
+    "source": "auditrows/OddRows.lean",
+    "line": 18,
+    "Solution": 1888,
+    "Challenge": 527
+  },
+  "OddRows.prime": {
+    "unit": "auditrows",
+    "source": "auditrows/OddRows.lean",
+    "line": 22,
+    "Solution": 1891,
+    "Challenge": 529
+  },
+  "OddRows.position": {
+    "unit": "auditrows",
+    "source": "auditrows/OddRows.lean",
+    "line": 28,
+    "Solution": 1896,
+    "Challenge": 530
+  },
+  "OddRows.original": {
+    "unit": "auditrows",
+    "source": "auditrows/OddRows.lean",
+    "line": 34,
+    "Solution": 1901,
+    "Challenge": 532
+  },
+  "SectionSix.walk_list": {
+    "unit": "auditrows",
+    "source": "auditrows/SectionSix.lean",
+    "line": 7,
+    "Solution": 1971,
+    "Challenge": 551
+  },
+  "SectionSix.original": {
+    "unit": "auditrows",
+    "source": "auditrows/SectionSix.lean",
+    "line": 24,
+    "Solution": 1987,
+    "Challenge": 561
+  }
+}

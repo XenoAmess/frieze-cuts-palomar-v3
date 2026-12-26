@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Farey.stepDet",
+    "ListedColours.edges",
+    "ListedColours.signed",
+    "ListedColours.unique",
+    "ListedColours.all",
+    "ListedColours.weights",
+    "BinaryRows.count",
+    "BinaryRows.sums",
+    "BinaryRows.values",
+    "BinaryRows.real_lead",
+    "BinaryRows.original",
+    "BinaryRows.octagon",
+    "WalkTotals.evaluate",
+    "WalkTotals.count",
+    "OddRows.values",
+    "OddRows.prime",
+    "OddRows.position",
+    "OddRows.original",
+    "SectionSix.walk_list",
+    "SectionSix.original"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
