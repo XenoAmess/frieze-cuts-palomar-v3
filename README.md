@@ -181,3 +181,10 @@ sieves for lengths at least five, and the two length-five counts for
 fields of characteristic at least seven. For lengths six and seven it
 gives both counts in terms of the same graph inventories. The evaluations
 of those sums over general finite fields require further work.
+
+## Hexagons over finite fields
+
+[FieldSix.original](fieldsix/RESULTS.md) evaluates the two length-six
+counts above for any finite field of characteristic at least seven.
+The wheel contributes zero. The prism contributes a term determined
+by the quadratic character of minus seven in the given field.

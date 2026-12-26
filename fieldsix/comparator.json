@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FieldSpecial.excluded",
+    "FieldSpecial.wheel_zero",
+    "FieldSpecial.wheel_mass",
+    "FieldSpecial.prism_value",
+    "FieldSpecial.prism_mass",
+    "FieldSix.remove",
+    "FieldSix.split",
+    "FieldSix.cardinality",
+    "FieldSix.graph_sums",
+    "FieldSix.original"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

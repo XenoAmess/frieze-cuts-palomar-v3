@@ -1,0 +1,72 @@
+{
+  "FieldSpecial.excluded": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSpecial.lean",
+    "line": 9,
+    "Solution": 8077,
+    "Challenge": 281
+  },
+  "FieldSpecial.wheel_zero": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSpecial.lean",
+    "line": 15,
+    "Solution": 8082,
+    "Challenge": 282
+  },
+  "FieldSpecial.wheel_mass": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSpecial.lean",
+    "line": 34,
+    "Solution": 8100,
+    "Challenge": 283
+  },
+  "FieldSpecial.prism_value": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSpecial.lean",
+    "line": 43,
+    "Solution": 8108,
+    "Challenge": 284
+  },
+  "FieldSpecial.prism_mass": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSpecial.lean",
+    "line": 53,
+    "Solution": 8117,
+    "Challenge": 285
+  },
+  "FieldSix.remove": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSix.lean",
+    "line": 11,
+    "Solution": 8136,
+    "Challenge": 293
+  },
+  "FieldSix.split": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSix.lean",
+    "line": 17,
+    "Solution": 8141,
+    "Challenge": 294
+  },
+  "FieldSix.cardinality": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSix.lean",
+    "line": 25,
+    "Solution": 8147,
+    "Challenge": 295
+  },
+  "FieldSix.graph_sums": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSix.lean",
+    "line": 39,
+    "Solution": 8159,
+    "Challenge": 296
+  },
+  "FieldSix.original": {
+    "unit": "fieldsix",
+    "source": "fieldsix/FieldSix.lean",
+    "line": 60,
+    "Solution": 8179,
+    "Challenge": 297
+  }
+}
