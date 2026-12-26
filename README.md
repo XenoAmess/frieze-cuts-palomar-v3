@@ -163,3 +163,12 @@ pairs. For each code the theorem proves minimality over every vertex order
 sorted by ordinary degree and then parallel degree. It proves that the two
 common-neighbour tests at minimum degree at least three leave exactly
 the twelve listed symbols within this inventory.
+
+## The six coefficient rows
+
+[Coefficients.original](recursion/RESULTS.md) proves closure under all
+recursive calls on the inventory and collects the weights for 436 graphs.
+Each of the two sieves at each length gives a literal equality of sparse
+integer polynomials. The twelve surviving graph counts can be assigned
+independently. A witness for the normalization exists and every admissible
+choice produces the same six rows for every recursion depth at least eight.

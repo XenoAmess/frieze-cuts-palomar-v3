@@ -1,0 +1,240 @@
+{
+  "Growth.exactStrings": {
+    "unit": "recursion",
+    "source": "recursion/Growth.lean",
+    "line": 19,
+    "Solution": 12,
+    "Challenge": 128
+  },
+  "Growth.disjoint": {
+    "unit": "recursion",
+    "source": "recursion/Growth.lean",
+    "line": 30,
+    "Solution": 22,
+    "Challenge": 129
+  },
+  "Contraction.minimum": {
+    "unit": "recursion",
+    "source": "recursion/Contraction.lean",
+    "line": 81,
+    "Solution": 42,
+    "Challenge": 204
+  },
+  "Columns.insert": {
+    "unit": "recursion",
+    "source": "recursion/Columns.lean",
+    "line": 41,
+    "Solution": 50,
+    "Challenge": 237
+  },
+  "Columns.shifted": {
+    "unit": "recursion",
+    "source": "recursion/Columns.lean",
+    "line": 58,
+    "Solution": 66,
+    "Challenge": 238
+  },
+  "Columns.accumulated": {
+    "unit": "recursion",
+    "source": "recursion/Columns.lean",
+    "line": 67,
+    "Solution": 74,
+    "Challenge": 239
+  },
+  "Columns.scaling": {
+    "unit": "recursion",
+    "source": "recursion/Columns.lean",
+    "line": 77,
+    "Solution": 83,
+    "Challenge": 240
+  },
+  "Columns.denominator": {
+    "unit": "recursion",
+    "source": "recursion/Columns.lean",
+    "line": 81,
+    "Solution": 86,
+    "Challenge": 241
+  },
+  "Recursion.inKeys": {
+    "unit": "recursion",
+    "source": "recursion/Recursion.lean",
+    "line": 50,
+    "Solution": 97,
+    "Challenge": 279
+  },
+  "Recursion.correct": {
+    "unit": "recursion",
+    "source": "recursion/Recursion.lean",
+    "line": 56,
+    "Solution": 102,
+    "Challenge": 280
+  },
+  "Recursion.uniqueCode": {
+    "unit": "recursion",
+    "source": "recursion/Recursion.lean",
+    "line": 65,
+    "Solution": 110,
+    "Challenge": 281
+  },
+  "Recursion.checkedAt": {
+    "unit": "recursion",
+    "source": "recursion/Recursion.lean",
+    "line": 72,
+    "Solution": 116,
+    "Challenge": 282
+  },
+  "Recursion.same": {
+    "unit": "recursion",
+    "source": "recursion/Recursion.lean",
+    "line": 83,
+    "Solution": 123,
+    "Challenge": 285
+  },
+  "Recursion.certify": {
+    "unit": "recursion",
+    "source": "recursion/Recursion.lean",
+    "line": 93,
+    "Solution": 132,
+    "Challenge": 286
+  },
+  "Collection.distribute": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 53,
+    "Solution": 190,
+    "Challenge": 329
+  },
+  "Collection.interpret": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 64,
+    "Solution": 200,
+    "Challenge": 330
+  },
+  "Collection.meaning": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 72,
+    "Solution": 207,
+    "Challenge": 331
+  },
+  "Collection.lift": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 76,
+    "Solution": 210,
+    "Challenge": 332
+  },
+  "Collection.length": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 87,
+    "Solution": 219,
+    "Challenge": 333
+  },
+  "Collection.bounded": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 89,
+    "Solution": 220,
+    "Challenge": 334
+  },
+  "Collection.collected": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 91,
+    "Solution": 221,
+    "Challenge": 335
+  },
+  "Collection.shape": {
+    "unit": "recursion",
+    "source": "recursion/Collection.lean",
+    "line": 107,
+    "Solution": 234,
+    "Challenge": 340
+  },
+  "Validated.complete": {
+    "unit": "recursion",
+    "source": "recursion/Validated.lean",
+    "line": 57,
+    "Solution": 286,
+    "Challenge": 347
+  },
+  "InputRows.projected": {
+    "unit": "recursion",
+    "source": "recursion/InputRows.lean",
+    "line": 54,
+    "Solution": 429,
+    "Challenge": 382
+  },
+  "InputRows.pent": {
+    "unit": "recursion",
+    "source": "recursion/InputRows.lean",
+    "line": 58,
+    "Solution": 432,
+    "Challenge": 383
+  },
+  "InputRows.linked": {
+    "unit": "recursion",
+    "source": "recursion/InputRows.lean",
+    "line": 63,
+    "Solution": 436,
+    "Challenge": 384
+  },
+  "Coefficients.sameTail": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 9,
+    "Solution": 449,
+    "Challenge": 393
+  },
+  "Coefficients.alphabet": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 24,
+    "Solution": 463,
+    "Challenge": 394
+  },
+  "Coefficients.representative": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 33,
+    "Solution": 471,
+    "Challenge": 395
+  },
+  "Coefficients.samePartition": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 57,
+    "Solution": 494,
+    "Challenge": 396
+  },
+  "Coefficients.partitions": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 85,
+    "Solution": 520,
+    "Challenge": 399
+  },
+  "Coefficients.total": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 99,
+    "Solution": 532,
+    "Challenge": 404
+  },
+  "Coefficients.expanded": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 106,
+    "Solution": 538,
+    "Challenge": 405
+  },
+  "Coefficients.original": {
+    "unit": "recursion",
+    "source": "recursion/Coefficients.lean",
+    "line": 111,
+    "Solution": 542,
+    "Challenge": 406
+  }
+}

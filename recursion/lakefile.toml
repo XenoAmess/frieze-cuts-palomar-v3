@@ -1,0 +1,19 @@
+name = "friezecuts"
+version = "0.1.0"
+defaultTargets = ["Solution","Challenge"]
+[[lean_lib]]
+name = "Solution"
+[[lean_lib]]
+name = "Challenge"
+[[lean_lib]]
+name = "Engine"
+[[lean_lib]]
+name = "PackA"
+[[lean_lib]]
+name = "PackB"
+[[lean_lib]]
+name = "PackC"
+[[lean_lib]]
+name = "PackD"
+[[lean_lib]]
+name = "PackE"
