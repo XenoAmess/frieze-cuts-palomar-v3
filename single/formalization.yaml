@@ -1,0 +1,44 @@
+version: "v0.4"
+project:
+  name: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime (single)"
+  description: >-
+    A cut at any cyclic position splits the count into the two edge totals. A two-step return contributes the degree times the shorter total. Includes explicit uniform errors and fixed-edge walk sampling. This is a partial formalization of results in the accompanying paper.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO, math.NT]
+  msc2020: [05A16, 05A15, 11T06]
+sources:
+  - title: "Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime"
+    type: article
+    id: 10.5281/zenodo.25636225
+    location: https://doi.org/10.5281/zenodo.25636225
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Additional proofs for preprint v3, developed after its publication.
+status:
+  scope: >-
+    48 explicit theorem targets. A cut at any cyclic position splits the count into the two edge totals. A two-step return contributes the degree times the shorter total. Includes explicit uniform errors and fixed-edge walk sampling. See the declaration index for the exact scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Literature search, proof development, numerical checks, writing, Lean 4.37.1 with Std,
+        and extraction of paired statements and solutions from preprint sources and later proofs.
+  notes: Jin Xu is the responsible maintainer.
+review:
+  status: self-assessed
+fidelity:
+  divergences: >-
+    The finite field is listed without repetition. Probability
+    inequalities are given after multiplying by positive denominators.
+    The result treats individual cuts and returns. Estimates for pairs
+    and the avoidance law are outside this project.

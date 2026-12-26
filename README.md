@@ -221,3 +221,13 @@ reducible count, obstruction count and joint irreducible count. Modes
 additional full word scan. The histogram equalities hold for every mask.
 Numerical evaluation in Lean uses the closed counts after proving equality
 with the scans. The separate executable enumeration uses the scans directly.
+
+## Single cuts and two-step returns
+
+[Single.original](single/RESULTS.md) counts cuts and returns in the full
+labelled sample. The cyclic start and both gaps are arbitrary. At lengths
+at least seven the errors in the probabilities are bounded by 120/p^2
+and 24/p^2 respectively. The denominator is positive.
+WalkSample.original relates each fixed initial edge to the sample and
+identifies the actual vertices read along each walk. The bound on
+arbitrary entries of the walk matrix starts at three steps.

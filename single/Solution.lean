@@ -1,0 +1,2962 @@
+module
+public import Std
+@[expose] public section
+section
+-- Cuts
+open Lean.Grind
+namespace Cuts
+variable {R : Type} [CommRing R]
+structure Mat (R : Type) where
+  a : R
+  b : R
+  c : R
+  d : R
+def mul (P Q : Mat R) : Mat R :=
+  ⟨P.a*Q.a+P.b*Q.c, P.a*Q.b+P.b*Q.d, P.c*Q.a+P.d*Q.c, P.c*Q.b+P.d*Q.d⟩
+def step (x : R) : Mat R := ⟨x,-1,1,0⟩
+def scalar (x : R) : Mat R := ⟨x,0,0,x⟩
+def sign (x : R) := x = 1 ∨ x = -1
+def M : List R → Mat R
+  | [] => scalar 1
+  | x::t => mul (M t) (step x)
+def K (w : List R) := (M w).a
+def solution (w : List R) := ∃ s, sign s ∧ M w = scalar s
+theorem det (w : List R) : (M w).a*(M w).d - (M w).b*(M w).c = 1 := by
+  induction w with
+  | nil => simp only [M, scalar]; grind
+  | cons x t ih => simp only [M, mul, step]; grind
+theorem assoc (P Q T : Mat R) : mul (mul P Q) T = mul P (mul Q T) := by
+  simp only [mul, Mat.mk.injEq]
+  grind
+theorem concat (l r : List R) : M (l ++ r) = mul (M r) (M l) := by
+  induction l with
+  | nil => simp only [List.nil_append, M, scalar, mul]; cases M r; congr 1 <;> grind
+  | cons x xs ih => simp only [List.cons_append, M, ih, assoc]
+theorem one (x : R) : M [x] = step x := by
+  simp only [M, mul, scalar, step, Mat.mk.injEq]
+  grind
+theorem recur (w : List R) (x y : R) :
+    K (w ++ [x,y]) = y*K (w ++ [x]) - K w := by
+  rw [show w ++ [x,y] = (w ++ [x]) ++ [y] by simp]
+  simp only [K, concat, one, mul, step]
+  grind
+theorem cap (b : List R) :
+    (∃ x y : R, solution (x :: (b ++ [y]))) ↔ sign (K b) := by
+  have h := det b
+  have calcM (x y : R) : M (x :: (b ++ [y])) = mul (mul (step y) (M b)) (step x) := by
+    rw [M, concat, one]
+  simp only [solution, calcM, mul, step, scalar, Mat.mk.injEq, K, sign]
+  constructor
+  · rintro ⟨x,y,s,hs,_,_,_,hd⟩
+    grind
+  · intro hs
+    refine ⟨-((M b).a * (M b).b), (M b).a * (M b).c, -(M b).a, ?_⟩
+    rcases hs with h1 | h1 <;> rw [h1] at h ⊢ <;> grind
+def turn (w : List R) (rev : Bool) (k : Nat) :=
+  let u := if rev then w.reverse else w
+  u.drop k ++ u.take k
+def reducible (w : List R) : Prop :=
+  ∃ (rev : Bool) (k : Nat) (a b : List R) (u v x y : R), a ≠ [] ∧ b ≠ [] ∧
+    turn w rev k = (u+y) :: (a ++ (v+x) :: b) ∧ solution (x :: (b ++ [y]))
+def cut (w : List R) (rev : Bool) (k r : Nat) :=
+  1 ≤ r ∧ r+3 ≤ w.length ∧ sign (K ((turn w rev k).drop (w.length-r)))
+omit [CommRing R] in
+theorem turn_length (w : List R) (rev : Bool) (k : Nat) :
+    (turn w rev k).length = w.length := by
+  cases rev <;> simp [turn] <;> omega
+private theorem frame {α : Type} (t : List α) (ht : 3 ≤ t.length) :
+    ∃ u a v, t = u :: (a ++ [v]) ∧ a ≠ [] := by
+  match t with
+  | [] => simp at ht
+  | u :: l =>
+    have h := List.reverse_reverse l
+    generalize l.reverse = r at h
+    cases r with
+    | nil => simp at h; rw [h] at ht; simp at ht
+    | cons v z =>
+      simp only [List.reverse_cons] at h
+      refine ⟨u, z.reverse, v, by rw [h], List.length_pos_iff.mp ?_⟩
+      rw [← h] at ht
+      simp only [List.length_cons, List.length_append, List.length_nil] at ht
+      omega
+theorem split_iff (w : List R) :
+    reducible w ↔ ∃ rev k r, cut w rev k r := by
+  constructor
+  · rintro ⟨rev,k,a,b,u,v,x,y,ha,hb,he,hs⟩
+    have L := turn_length w rev k
+    rw [he] at L
+    simp only [List.length_cons, List.length_append] at L
+    refine ⟨rev,k,b.length,?_,?_,?_⟩
+    · have : 0 < b.length := List.length_pos_iff.mpr hb
+      omega
+    · have : 0 < a.length := List.length_pos_iff.mpr ha
+      omega
+    · rw [he, show w.length-b.length = a.length+2 by omega]
+      rw [List.drop_succ_cons, ← List.drop_drop, List.drop_append_of_le_length (Nat.le_refl _),
+        List.drop_length, List.nil_append, List.drop_succ_cons, List.drop_zero]
+      exact (cap b).mp ⟨x,y,hs⟩
+  · rintro ⟨rev,k,r,hr,hl,hs⟩
+    generalize he : turn w rev k = l at *
+    have L := turn_length w rev k
+    rw [he] at L
+    let b := l.drop (w.length-r)
+    let t := l.take (w.length-r)
+    have hb : b ≠ [] := by
+      apply List.length_pos_iff.mp
+      simp only [b, List.length_drop]; omega
+    obtain ⟨x,y,hxy⟩ := (cap b).mpr hs
+    have ht : 3 ≤ t.length := by simp only [t, List.length_take]; omega
+    have eq : l = t ++ b := (List.take_append_drop _ _).symm
+    obtain ⟨u,a,v,h,ha⟩ := frame t ht
+    refine ⟨rev,k,a,b,u-y,v-x,x,y,ha,hb,?_,hxy⟩
+    rw [he,eq,h]
+    simp only [List.cons_append,List.append_assoc,List.nil_append]
+    congr 1
+    · grind
+    · congr 2 <;> grind
+end Cuts
+end
+section
+-- Projection
+open Lean.Grind
+namespace Cuts
+open scoped Fin.IntCast
+variable {p : Nat} [NeZero p]
+def red (m : Nat) [NeZero m] (w : List Int) := w.map (fun x => (IntCast.intCast x : Fin m))
+def liftMat (m : Nat) [NeZero m] (P : Mat Int) : Mat (Fin m) :=
+  ⟨IntCast.intCast P.a, IntCast.intCast P.b, IntCast.intCast P.c, IntCast.intCast P.d⟩
+theorem cast_matrix (m : Nat) [NeZero m] (w : List Int) :
+    M (red m w) = liftMat m (M w) := by
+  induction w with
+  | nil => simp [red,M,liftMat,scalar,Ring.intCast_zero,Ring.intCast_one]
+  | cons x l ih =>
+    change mul (M (red m l)) (step (IntCast.intCast x : Fin m)) = _
+    rw [ih]
+    simp only [M,mul,step,liftMat, Ring.intCast_mul, Ring.intCast_add,
+      Ring.intCast_neg, Ring.intCast_zero, Ring.intCast_one]
+theorem cast_iff (m : Nat) [NeZero m] (x y : Int) :
+    (IntCast.intCast x : Fin m) = (IntCast.intCast y : Fin m) ↔ (m : Int) ∣ x-y := by
+  have hm : (m : Int) ≠ 0 := by exact_mod_cast (NeZero.ne m)
+  have h := Int.emod_nonneg x hm
+  have k := Int.emod_nonneg y hm
+  rw [Int.dvd_iff_emod_eq_zero, ← Int.emod_eq_emod_iff_emod_sub_eq_zero]
+  constructor
+  · intro he
+    have a := congrArg Fin.val he
+    rw [Fin.val_intCast, Fin.val_intCast] at a
+    omega
+  · intro he
+    apply Fin.ext
+    rw [Fin.val_intCast, Fin.val_intCast, he]
+theorem crt (odd : p % 2 = 1) (x y : Int) :
+    (IntCast.intCast x : Fin (2*p)) = (IntCast.intCast y : Fin (2*p)) ↔
+    (IntCast.intCast x : Fin 2) = (IntCast.intCast y : Fin 2) ∧ (IntCast.intCast x : Fin p) = (IntCast.intCast y : Fin p) := by
+  have hc : Nat.Coprime 2 p := by
+    change Nat.gcd 2 p = 1
+    rw [Nat.gcd_rec,odd]
+    decide
+  rw [cast_iff,cast_iff,cast_iff, ← Int.natAbs_dvd_natAbs, ← Int.natAbs_dvd_natAbs (a := (2 : Nat)),
+    ← Int.natAbs_dvd_natAbs (a := (p : Int))]
+  simp only [Int.natAbs_natCast]
+  exact ⟨fun h => ⟨Nat.dvd_trans (Nat.dvd_mul_right _ _) h,
+    Nat.dvd_trans (Nat.dvd_mul_left _ _) h⟩, fun h => hc.mul_dvd_of_dvd_of_dvd h.1 h.2⟩
+omit [NeZero p] in
+theorem crt_surj (odd : p % 2 = 1) (u : Fin 2) (v : Fin p) :
+    ∃ z : Nat, z < 2*p ∧ z % 2 = u.val ∧ z % p = v.val := by
+  by_cases h : v.val % 2 = u.val
+  · exact ⟨v.val, by omega,h,Nat.mod_eq_of_lt v.isLt⟩
+  · refine ⟨v.val+p, by omega, by omega, ?_⟩
+    rw [Nat.add_mod_right, Nat.mod_eq_of_lt v.isLt]
+theorem crt_sign (odd : p % 2 = 1) (x : Int) :
+    sign (IntCast.intCast x : Fin (2*p)) ↔ sign (IntCast.intCast x : Fin 2) ∧ sign (IntCast.intCast x : Fin p) := by
+  have a := crt odd x 1
+  have b := crt odd x (-1)
+  simp only [Ring.intCast_neg, Ring.intCast_one] at a b
+  unfold sign
+  rw [a, b, show (-1 : Fin 2) = 1 by decide]
+  grind
+private theorem fixed_sign (odd : p % 2 = 1) (w : List Int) (s : Int) :
+    M (red (2*p) w) = scalar (IntCast.intCast s : Fin (2*p)) ↔
+    M (red 2 w) = scalar (IntCast.intCast s : Fin 2) ∧ M (red p w) = scalar (IntCast.intCast s : Fin p) := by
+  have a := crt odd (M w).b 0
+  have b := crt odd (M w).c 0
+  simp only [Ring.intCast_zero] at a b
+  simp only [cast_matrix, liftMat, scalar, Mat.mk.injEq, crt odd, a, b]
+  grind
+theorem crt_solution (odd : p % 2 = 1) (w : List Int) :
+    solution (red (2*p) w) ↔ solution (red 2 w) ∧ solution (red p w) := by
+  have h {R : Type} [CommRing R] (l : List R) :
+      solution l ↔ M l = scalar 1 ∨ M l = scalar (-1) := by
+    constructor
+    · rintro ⟨s,hs,he⟩
+      unfold sign at hs
+      grind
+    · rintro (e|e)
+      · exact ⟨1,Or.inl rfl,e⟩
+      · exact ⟨-1,Or.inr rfl,e⟩
+  have a := fixed_sign odd w 1
+  have b := fixed_sign odd w (-1)
+  simp only [Ring.intCast_neg, Ring.intCast_one] at a b
+  rw [h, h, h, a, b, show (-1 : Fin 2) = 1 by decide]
+  grind
+theorem red_drop (m : Nat) [NeZero m] (w : List Int) (rev : Bool) (k r : Nat) :
+    (turn (red m w) rev k).drop ((red m w).length-r) =
+      red m ((turn w rev k).drop (w.length-r)) := by
+  cases rev <;> simp [turn,red,List.map_drop,List.map_take]
+theorem crt_cut (odd : p % 2 = 1) (w : List Int) (rev : Bool) (k r : Nat) :
+    cut (red (2*p) w) rev k r ↔ cut (red 2 w) rev k r ∧ cut (red p w) rev k r := by
+  simp only [cut,red_drop,K,cast_matrix,liftMat,crt_sign odd]
+  simp only [red, List.length_map]
+  grind
+theorem simultaneous (odd : p % 2 = 1) (w : List Int) :
+    reducible (red (2*p) w) ↔
+      ∃ rev k r, cut (red 2 w) rev k r ∧ cut (red p w) rev k r := by
+  simp only [split_iff, crt_cut odd]
+end Cuts
+end
+section
+-- Geometry
+open Lean.Grind
+namespace Cuts
+variable {R : Type} [CommRing R]
+def cross (x y : R × R) := x.1*y.2-x.2*y.1
+def top (P : Mat R) := (P.a,P.b)
+def bot (P : Mat R) := (P.c,P.d)
+def oriented (P : Mat R) := cross (bot P) (top P) = 1
+theorem recover (P : Mat R) (z : R × R) (h : oriented P) (hz : cross (top P) z = 1) :
+    top (mul (step (cross (bot P) z)) P) = z ∧
+    ∀ x, top (mul (step x) P) = z → x = cross (bot P) z := by
+  simp only [oriented,cross,bot,top,mul,step] at *
+  cases z
+  simp only [Prod.mk.injEq] at *
+  grind
+theorem path_entry (w : List R) (P : Mat R) (h : oriented P) :
+    cross (bot P) (top (mul (M w) P)) = K w := by
+  simp only [oriented,cross,bot,top,mul,K] at *
+  grind
+theorem path_twist (w : List R) (P : Mat R) (s : R) (h : oriented P) :
+    mul (M w) P = mul (scalar s) P ↔ M w = scalar s := by
+  constructor
+  · intro he
+    have right : mul P (⟨-P.d,P.b,P.c,-P.a⟩ : Mat R) = scalar 1 := by
+      simp only [oriented, cross, bot, top, mul, scalar, Mat.mk.injEq] at *
+      grind
+    have idR (T : Mat R) : mul T (scalar 1) = T := by
+      cases T
+      simp only [mul,scalar,Mat.mk.injEq]; grind
+    have f := congrArg (fun T => mul T (⟨-P.d,P.b,P.c,-P.a⟩ : Mat R)) he
+    simp only [assoc,right,idR] at f
+    exact f
+  · intro he; rw [he]
+theorem common (x y z : R × R) (t : R) (h : cross x y * t = 1)
+    (a b : R) :
+    cross x z = a ∧ cross y z = b ↔
+      z = ((a*y.1-b*x.1)*t,(a*y.2-b*x.2)*t) := by
+  cases z
+  simp only [cross, Prod.mk.injEq] at *
+  constructor
+  · rintro ⟨rfl,rfl⟩; grind
+  · rintro ⟨rfl,rfl⟩; grind
+end Cuts
+end
+section
+-- Walk
+open Lean.Grind
+namespace Cuts
+variable {R : Type} [CommRing R]
+def flip (z : R × R) := (-z.1,-z.2)
+def same (v w : R × R) := v = w ∨ v = flip w
+def agrees (P Q : Mat R) := same (top P) (top Q) ∧ same (bot P) (bot Q)
+def appendV (P : Mat R) (z : R × R) : Mat R := ⟨z.1,z.2,P.a,P.b⟩
+def nextFrame (P : Mat R) (x : R) := mul (step x) P
+def walks (P : Mat R) : List (R × R) → Prop
+  | [] => True
+  | z :: zs => sign (cross (top P) z) ∧ walks (appendV P z) zs
+def lastFrame (P : Mat R) : List (R × R) → Mat R
+  | [] => P
+  | z :: zs => lastFrame (appendV P z) zs
+def closed (P : Mat R) (zs : List (R × R)) :=
+  walks P zs ∧ agrees (lastFrame P zs) P
+def follows (P : Mat R) : List R → List (R × R) → Prop
+  | [], [] => True
+  | x :: xs, z :: zs => same (top (nextFrame P x)) z ∧ follows (nextFrame P x) xs zs
+  | _, _ => False
+theorem following (P : Mat R) (w : List R) : ∃ zs, follows P w zs := by
+  induction w generalizing P with
+  | nil => exact ⟨[],trivial⟩
+  | cons x xs ih =>
+    obtain ⟨zs,h⟩ := ih (nextFrame P x)
+    exact ⟨top (nextFrame P x)::zs,Or.inl rfl,h⟩
+theorem next_ok (P : Mat R) (h : oriented P) (x : R) :
+    oriented (nextFrame P x) := by
+  simp only [oriented,cross,top,bot,nextFrame,mul,step] at *
+  grind
+theorem next_bot (P : Mat R) (x : R) : bot (nextFrame P x) = top P := by
+  simp only [bot,top,nextFrame,mul,step,Prod.mk.injEq]
+  grind
+theorem run_ok (P : Mat R) (h : oriented P) (w : List R) :
+    oriented (mul (M w) P) := by
+  induction w generalizing P with
+  | nil => simp only [M,scalar,mul,oriented,cross,bot,top] at *; grind
+  | cons x xs ih =>
+    rw [M,assoc]
+    exact ih _ (next_ok P h x)
+theorem signed_edge (v w z : R × R) (e : same v w) :
+    sign (cross v z) ↔ sign (cross w z) := by
+  unfold same at e
+  rcases e with rfl | rfl <;> simp only [sign, cross,flip] <;> grind
+theorem lift_one (P : Mat R) (h : oriented P) (z : R × R) (e : sign (cross (top P) z)) :
+    ∃ x, same (top (nextFrame P x)) z := by
+  rcases e with he | he
+  · exact ⟨_, Or.inl (recover P z h he).1⟩
+  · have eq : cross (top P) (flip z) = 1 := by
+      simp only [cross,flip] at *; grind
+    exact ⟨_, Or.inr (recover P (flip z) h eq).1⟩
+theorem decode (P Q : Mat R) (h : oriented P) (a : agrees P Q)
+    (zs : List (R × R)) (e : walks Q zs) : ∃ w, follows P w zs := by
+  induction zs generalizing P Q with
+  | nil => exact ⟨[],trivial⟩
+  | cons z zs ih =>
+    rw [walks] at e
+    obtain ⟨x,hx⟩ := lift_one P h z ((signed_edge _ _ _ a.1).mpr e.1)
+    have aa : agrees (nextFrame P x) (appendV Q z) := by
+      refine ⟨?_,?_⟩
+      · exact hx
+      · rw [next_bot]; exact a.1
+    obtain ⟨w,hw⟩ := ih _ _ (next_ok P h x) aa e.2
+    exact ⟨x::w,hx,hw⟩
+theorem unique_step (P : Mat R) (h : oriented P) (x y : R) (z : R × R)
+    (hx : same (top (nextFrame P x)) z) (hy : same (top (nextFrame P y)) z) :
+    x = y := by
+  have orientedZ (t : R) : cross (top P) (top (nextFrame P t)) = 1 := by
+    have e := next_ok P h t
+    unfold oriented at e; rw [next_bot] at e; exact e
+  have u := orientedZ x
+  have v := orientedZ y
+  refine Eq.trans ((recover P _ h v).2 x ?_) ((recover P _ h v).2 y rfl).symm
+  change top (nextFrame P x) = top (nextFrame P y)
+  rcases hx with hx | hx <;> rcases hy with hy | hy <;> rw [hx] at u ⊢ <;> rw [hy] at v ⊢
+  all_goals cases z <;> simp only [cross, flip, Prod.mk.injEq] at * <;> grind
+theorem unique_word (P : Mat R) (h : oriented P) (zs : List (R × R))
+    (u v : List R) (hu : follows P u zs) (hv : follows P v zs) : u=v := by
+  induction zs generalizing P u v with
+  | nil => cases u <;> cases v <;> simp_all [follows]
+  | cons z zs ih =>
+    cases u with
+    | nil => simp [follows] at hu
+    | cons x xs =>
+      cases v with
+      | nil => simp [follows] at hv
+      | cons y ys =>
+        rw [follows] at hu hv
+        have eq := unique_step P h x y z hu.1 hv.1
+        subst y
+        rw [ih _ (next_ok P h x) xs ys hu.2 hv.2]
+theorem follow_data (P Q : Mat R) (h : oriented P) (a : agrees P Q)
+    (w : List R) (zs : List (R × R)) (f : follows P w zs) :
+    walks Q zs ∧ w.length = zs.length ∧ agrees (mul (M w) P) (lastFrame Q zs) := by
+  induction w generalizing P Q zs with
+  | nil =>
+    cases zs with
+    | nil =>
+      have u : mul (M ([] : List R)) P = P := by
+        cases P; simp only [M,scalar,mul,Mat.mk.injEq]; grind
+      rw [u]; exact ⟨trivial,rfl,a⟩
+    | cons => simp [follows] at f
+  | cons x xs ih =>
+    cases zs with
+    | nil => simp [follows] at f
+    | cons z zs =>
+      rw [follows] at f
+      have aa : agrees (nextFrame P x) (appendV Q z) := by
+        refine ⟨?_,?_⟩
+        · exact f.1
+        · rw [next_bot]; exact a.1
+      obtain ⟨hw,hl,he⟩ := ih _ _ (next_ok P h x) aa zs f.2
+      have hz := next_ok P h x
+      unfold oriented at hz
+      rw [next_bot] at hz
+      rw [M,assoc]
+      refine ⟨⟨(signed_edge _ _ _ a.1).mp ?_,hw⟩,by simp [hl],he⟩
+      rcases f.1 with h1|h1 <;> rw [h1] at hz <;> simp only [sign,cross,flip] at * <;> grind
+theorem agree_transfer (P Q S : Mat R) (a : agrees P Q) :
+    agrees P S ↔ agrees Q S := by
+  simp only [agrees,same,top,bot,flip,Prod.mk.injEq] at *
+  grind
+theorem twist_iff (P T : Mat R) (h : oriented P) (k : oriented T) :
+    agrees T P ↔ ∃ s, sign s ∧ T = mul (scalar s) P := by
+  cases P; cases T
+  simp only [agrees,oriented,cross,top,bot,same,flip,Prod.mk.injEq,sign,mul,scalar,Mat.mk.injEq] at *
+  constructor
+  · intro g
+    by_cases hz : (1:R) = -1
+    · refine ⟨1,Or.inl rfl,?_⟩
+      grind
+    · rcases g with ⟨g1|g1,g2|g2⟩
+      · refine ⟨1,Or.inl rfl,?_⟩; grind
+      · grind
+      · grind
+      · refine ⟨-1,Or.inr rfl,?_⟩; grind
+  · rintro ⟨s,rfl|rfl,he⟩ <;> grind
+theorem closed_iff (P : Mat R) (h : oriented P) (w : List R)
+    (zs : List (R × R)) (f : follows P w zs) :
+    closed P zs ↔ solution w := by
+  have d := follow_data P P h ⟨Or.inl rfl,Or.inl rfl⟩ w zs f
+  unfold closed solution
+  rw [← agree_transfer _ _ _ d.2.2, twist_iff _ _ h (run_ok _ h _)]
+  simp only [d.1,true_and,path_twist w P _ h]
+theorem closed_lift (P : Mat R) (h : oriented P) (zs : List (R × R))
+    (hc : closed P zs) :
+    ∃ w, follows P w zs ∧ solution w ∧ w.length = zs.length ∧
+      ∀ v, follows P v zs → w = v := by
+  have a : agrees P P := ⟨Or.inl rfl, Or.inl rfl⟩
+  obtain ⟨w,hw⟩ := decode _ _ h a zs hc.1
+  exact ⟨w,hw,(closed_iff _ h _ _ hw).mp hc, (follow_data _ _ h a _ _ hw).2.1,
+    fun v hv => unique_word P h zs w v hw hv⟩
+def equiv : List (R × R) → List (R × R) → Prop
+  | [], [] => True
+  | z :: zs, v :: vs => same z v ∧ equiv zs vs
+  | _, _ => False
+theorem same_classes (P : Mat R) (w : List R) (zs vs : List (R × R))
+    (h : follows P w zs) : follows P w vs ↔ equiv zs vs := by
+  induction w generalizing P zs vs with
+  | nil => cases zs <;> cases vs <;> simp_all [follows,equiv]
+  | cons x xs ih =>
+    cases zs with
+    | nil => simp [follows] at h
+    | cons z zs =>
+      rw [follows] at h
+      cases vs with
+      | nil => simp [follows,equiv]
+      | cons v vs =>
+        rw [follows,equiv,ih _ _ vs h.2]
+        have e := h.1
+        have hflip : flip (flip v) = v := by
+          cases v; simp only [flip,Prod.mk.injEq]; grind
+        have hflip' : flip (flip z) = z := by
+          cases z; simp only [flip,Prod.mk.injEq]; grind
+        simp only [same] at *
+        grind
+theorem word_walk (P : Mat R) (h : oriented P) (w : List R) (hw : solution w) :
+    ∃ zs, follows P w zs ∧ closed P zs ∧ w.length = zs.length ∧
+      ∀ vs, follows P w vs ↔ equiv zs vs := by
+  obtain ⟨zs,f⟩ := following P w
+  exact ⟨zs, f, (closed_iff _ h _ _ f).mpr hw,
+    (follow_data P P h ⟨Or.inl rfl,Or.inl rfl⟩ w zs f).2.1,fun v => same_classes P w zs v f⟩
+theorem arc (P : Mat R) (h : oriented P) (a b r : List R)
+    (u v t : List (R × R)) (f : follows P (a ++ b ++ r) (u ++ v ++ t))
+    (ha : a.length = u.length) (hb : b.length = v.length) :
+    sign (cross (bot (lastFrame P u)) (top (lastFrame P (u ++ v)))) ↔ sign (K b) := by
+  have trunc (Q : Mat R) (c d : List R) (s z : List (R × R))
+      (hs : c.length = s.length) (g : follows Q (c ++ d) (s ++ z)) : follows Q c s := by
+    induction c generalizing Q s with
+    | nil => cases s <;> simp_all [follows]
+    | cons x xs ih =>
+      cases s with
+      | nil => simp at hs
+      | cons y ys =>
+        simp only [List.cons_append, follows] at g
+        exact ⟨g.1, ih _ _ (by simpa using hs) g.2⟩
+  have ab := trunc P _ _ _ _ (by simp [ha,hb]) f
+  have aa := trunc P _ _ _ _ ha ab
+  have eq : agrees P P := ⟨Or.inl rfl,Or.inl rfl⟩
+  have e := (follow_data _ _ h eq _ _ aa).2.2.2
+  have g := (follow_data _ _ h eq _ _ ab).2.2.1
+  rw [concat,assoc] at g
+  rw [← signed_edge _ _ _ e, ← path_entry b _ (run_ok P h a)]
+  rcases g with g|g <;> rw [g] <;> simp only [sign, cross, flip] <;> grind
+theorem binary_edges :
+    ∀ x y : Fin 2 × Fin 2, sign (cross x y) ↔
+      x ≠ (0,0) ∧ y ≠ (0,0) ∧ x ≠ y := by
+  have h : ∀ a b c d : Fin 2, sign (cross (a,b) (c,d)) ↔
+      (a,b) ≠ (0,0) ∧ (c,d) ≠ (0,0) ∧ (a,b) ≠ (c,d) := by
+    unfold sign
+    decide +kernel
+  rintro ⟨a,b⟩ ⟨c,d⟩
+  exact h a b c d
+theorem binary_reduces (w : List (Fin 2)) (h : 5 ≤ w.length) : reducible w := by
+  rw [split_iff]
+  have ht : turn w false 0 = w := by simp [turn]
+  have hh : ∃ t x y, w = t ++ [x,y] := by
+    have e := List.reverse_reverse w
+    generalize w.reverse = v at e
+    have lv : v.length = w.length := by simpa using congrArg List.length e
+    match v with
+    | [] => simp at lv; omega
+    | [_] => simp at lv; omega
+    | y::x::us =>
+      refine ⟨us.reverse,x,y,?_⟩
+      simpa using e.symm
+  obtain ⟨t,x,y,he⟩ := hh
+  by_cases hy : y = 1
+  · refine ⟨false,0,1,by decide,by omega,?_⟩
+    rw [ht, he, hy, show (t ++ [x,1]).length - 1 = t.length+1 by simp]
+    rw [← List.drop_drop,List.drop_append_of_le_length (Nat.le_refl _),List.drop_length,
+        List.nil_append,List.drop_succ_cons,List.drop_zero]
+    unfold sign; decide +kernel
+  · refine ⟨false,0,2,by decide,by omega,?_⟩
+    rw [ht, he, show (t ++ [x,y]).length - 2 = t.length by simp,
+       List.drop_append_of_le_length (Nat.le_refl _), List.drop_length,List.nil_append]
+    have hx : ∀ a b : Fin 2, b ≠ 1 → sign (K [a,b]) := by
+      unfold sign
+      decide +kernel
+    exact hx x y hy
+end Cuts
+end
+section
+-- Sieve
+namespace Sieve
+variable {α β D : Type}
+def total (l : List α) (f : α → Int) := (l.map f).sum
+def hit (b : Bool) : Int := if b then 1 else 0
+def subsets : List D → List (List D)
+  | [] => [[]]
+  | x :: t => subsets t ++ (subsets t).map (x :: ·)
+def alt (s : List D) : Int := (-1 : Int)^s.length
+theorem distribute (l : List α) (u v : Int) (f g : α → Int) :
+    total l (fun a => u*f a - v*g a) = u*total l f - v*total l g := by
+  induction l with
+  | nil => simp [total]
+  | cons a t ih => simp only [total,List.map_cons,List.sum_cons] at *; rw [ih]; grind
+theorem scale (l : List α) (u : Int) (f : α → Int) :
+    total l (fun a => u*f a) = u*total l f := by
+  induction l with
+  | nil => simp [total]
+  | cons a t ih => simp only [total,List.map_cons,List.sum_cons] at *; rw [ih]; grind
+theorem swap (l : List α) (m : List β) (f : α → β → Int) :
+    total l (fun a => total m (f a)) = total m (fun b => total l (fun a => f a b)) := by
+  induction l with
+  | nil =>
+    simp [total]
+    induction m with
+    | nil => rfl
+    | cons a t ih => simpa using ih
+  | cons a t ih =>
+    change total m (f a) + total t _ = _
+    rw [ih]
+    clear ih
+    simp only [total,List.map_cons,List.sum_cons]
+    induction m with
+    | nil => rfl
+    | cons b r hr => simp only [List.map_cons,List.sum_cons]; omega
+theorem incExc (d : List D) (f : D → Bool) :
+    total (subsets d) (fun s => alt s * hit (s.all f)) = 1 - hit (d.any f) := by
+  induction d with
+  | nil => simp [subsets,total,alt,hit]
+  | cons x t ih =>
+    rw [subsets]
+    simp only [total,List.map_append,List.sum_append,List.map_map] at *
+    rw [ih]
+    cases he : f x with
+    | false =>
+      simp [Function.comp_def,he,hit]
+      induction (subsets t) with
+      | nil => simp
+      | cons a l h => simpa using h
+    | true =>
+      have neg (l : List (List D)) :
+          (l.map (fun s => alt (x::s) * hit ((x::s).all f))).sum =
+            - (l.map (fun s => alt s * hit (s.all f))).sum := by
+        induction l with
+        | nil => simp
+        | cons a r hr =>
+          simp only [List.map_cons,List.sum_cons,List.all_cons,he,Bool.true_and]
+          have : alt (x::a) = -alt a := by simp [alt,Int.pow_succ]
+          rw [this]; grind
+      simp only [Function.comp_def,neg,ih,List.any_cons,he,Bool.true_or]
+      simp [hit]; omega
+def obstruct (d : List D) (a b : D → Bool) :=
+  hit (d.any b && !(d.any fun x => a x && b x))
+theorem per_pair (d : List D) (a b : D → Bool) :
+    obstruct d a b = total (subsets d)
+      (fun s => (alt s * (hit (s.all a)-1))*hit (s.all b)) := by
+  let c := fun x => a x && b x
+  have hc (s : List D) : hit (s.all c) = hit (s.all a)*hit (s.all b) := by
+    have eq : s.all c = (s.all a && s.all b) := by
+      apply Bool.eq_iff_iff.mpr
+      simp only [List.all_eq_true,c,Bool.and_eq_true,forall_and]
+    rw [eq]
+    cases s.all a <;> cases s.all b <;> decide
+  have aux (s : List D) :
+      alt s*(hit (s.all a)-1)*hit (s.all b) =
+      1*(alt s*hit (s.all c))-1*(alt s*hit (s.all b)) := by rw [hc]; grind
+  simp only [aux]
+  rw [distribute,incExc,incExc]
+  have sub : d.any c = true → d.any b = true := by
+    simp only [List.any_eq_true,c,Bool.and_eq_true]
+    rintro ⟨i,hi,_,hb⟩
+    exact ⟨i,hi,hb⟩
+  change hit (d.any b && !(d.any c)) = _
+  cases he : d.any c <;> cases hb : d.any b <;> simp_all [hit]
+theorem weighted (d : List D) (A B : List (D → Bool)) :
+    total A (fun a => total B (fun b => obstruct d a b)) =
+    total (subsets d) (fun s =>
+      (alt s * total A (fun a => hit (s.all a)-1)) *
+        total B (fun b => hit (s.all b))) := by
+  simp only [per_pair]
+  have h (a : D → Bool) :
+      total B (fun b => total (subsets d)
+        (fun s => alt s*(hit (s.all a)-1)*hit (s.all b))) =
+      total (subsets d) (fun s => total B
+        (fun b => alt s*(hit (s.all a)-1)*hit (s.all b))) := swap _ _ _
+  simp only [h,scale]
+  rw [swap]
+  unfold total
+  congr 1
+  apply List.map_congr_left
+  intro s _
+  have aux (l : List (D → Bool)) :
+      (l.map (fun a => alt s*(hit (s.all a)-1)*(B.map (fun b => hit (s.all b))).sum)).sum =
+      alt s*(l.map (fun a => hit (s.all a)-1)).sum*(B.map (fun b => hit (s.all b))).sum := by
+    induction l with
+    | nil => simp
+    | cons a r hr => simp only [List.map_cons,List.sum_cons,hr]; grind
+  exact aux A
+end Sieve
+end
+section
+-- Mixing
+open Sieve
+namespace Mixing
+variable {X : Type}
+def walks (N : X → List X) (e : X → X → Bool) (y : X) : Nat → X → Int
+  | 0 => fun x => hit (e x y)
+  | k+1 => fun x => total (N x) (walks N e y k)
+structure Laws [BEq X] (N : X → List X) (e d : X → X → Bool) (p : Int) : Prop where
+  degree : ∀ x, ((N x).length : Int) = p
+  common : ∀ x y, walks N e y 1 x =
+    p * hit (x == y) + 2*(1-hit (d x y))
+  lines : ∀ x y, total (N x) (fun z => hit (d z y)) = 1-hit (d x y)
+  single : ∀ x y, total (N x) (fun z => hit (z == y)) = hit (e x y)
+theorem affine (l : List X) (f g : X → Int) (a b c : Int) :
+    total l (fun z => a*f z + b + c*g z) =
+      a * total l f + b * (l.length : Int) + c * total l g := by
+  induction l with
+  | nil => simp [total]
+  | cons x l ih =>
+    simp only [total,List.map_cons,List.sum_cons,List.length_cons,Int.natCast_succ] at *
+    grind
+variable {N : X → List X} {e d : X → X → Bool} {p : Int}
+variable [BEq X] (h : Laws N e d p)
+include h
+theorem three (x y : X) : walks N e y 2 x =
+    p * hit (e x y) + 2*(p-1) + 2*hit (d x y) := by
+  have a : walks N e y 1 = fun z =>
+      p*hit (z == y) + 2 + (-2)*hit (d z y) := by
+    funext z
+    rw [h.common]
+    grind
+  change total (N x) (walks N e y 1) = _
+  rw [a, affine (N x) (fun z => hit (z == y)) (fun z => hit (d z y)),
+    h.single,h.lines,h.degree]
+  grind
+theorem four (x y : X) : walks N e y 3 x =
+    p^2 * hit (x == y) + 2*(p^2+1) + (-2*(p+1))*hit (d x y) := by
+  change total (N x) (walks N e y 2) = _
+  rw [show walks N e y 2 = _ from funext (fun z => three h z y),
+    affine (N x) (fun z => hit (e z y)) (fun z => hit (d z y)),
+    h.lines,h.degree]
+  have a : total (N x) (fun z => hit (e z y)) = _ := h.common x y
+  rw [a]
+  grind
+theorem five (x y : X) : walks N e y 4 x =
+    p^2 * hit (e x y) + 2*(p^3-1) + 2*(p+1)*hit (d x y) := by
+  change total (N x) (walks N e y 3) = _
+  rw [show walks N e y 3 = _ from funext (fun z => four h z y),
+    affine (N x) (fun z => hit (z == y)) (fun z => hit (d z y)),
+    h.single,h.lines,h.degree]
+  grind
+omit h [BEq X] in
+theorem bounds (l : List X) (f : X → Int) (a b c : Int)
+    (hf : ∀ z, a ≤ c*f z ∧ c*f z ≤ b) :
+    a*(l.length : Int) ≤ c*total l f ∧ c*total l f ≤ b*(l.length : Int) := by
+  induction l with
+  | nil => simp [total]
+  | cons x l ih =>
+    have hx := hf x
+    simp only [total,List.map_cons,List.sum_cons,List.length_cons,Int.natCast_succ] at *
+    grind
+theorem uniform (hp : 3 ≤ p) (k : Nat) (x y : X) :
+    2*(p-2)*p^(k+4) ≤ (p^2-1)*walks N e y (k+4) x ∧
+    (p^2-1)*walks N e y (k+4) x ≤ 2*(p+2)*p^(k+4) := by
+  induction k generalizing x with
+  | zero =>
+    rw [Nat.zero_add, five h]
+    have a : 0 ≤ p-3 := by omega
+    have a2 : 0 ≤ (p-3)^2 := Int.pow_nonneg a
+    have a3 : 0 ≤ (p-3)^3 := Int.pow_nonneg a
+    have a4 : 0 ≤ (p-3)^4 := Int.pow_nonneg a
+    cases e x y <;> cases d x y <;> simp only [hit, Bool.false_eq_true,
+      ↓reduceIte] <;> grind
+  | succ k ih =>
+    have c := bounds (N x) (walks N e y (k+4)) _ _ _ ih
+    rw [h.degree] at c
+    rw [show k.succ+4 = (k+4).succ from rfl,Int.pow_succ,walks]
+    grind
+end Mixing
+end
+section
+-- Farey
+open Lean.Grind Cuts Sieve
+open scoped Classical
+namespace Farey
+variable {R : Type} [Field R]
+structure Frame (R : Type) [Field R] where
+  x : R × R
+  u : R × R
+  det : cross x u = 1
+noncomputable instance : BEq (Frame R) := ⟨fun v w => decide (same v.x w.x)⟩
+noncomputable def edge (v w : Frame R) := decide (sign (cross v.x w.x))
+noncomputable def line (v w : Frame R) := decide (cross v.x w.x = 0)
+theorem stepDet (v : Frame R) (t : R) : cross (v.u.1+t*v.x.1,v.u.2+t*v.x.2) (Cuts.flip v.x) = 1 := by
+    have h := v.det
+    simp only [cross,Cuts.flip] at *; grind
+def stepV (v : Frame R) (t : R) : Frame R :=
+  ⟨(v.u.1+t*v.x.1,v.u.2+t*v.x.2), Cuts.flip v.x, stepDet v t⟩
+def nb (l : List R) (v : Frame R) := l.map (stepV v)
+theorem turn (v : Frame R) (t : R) :
+    cross v.x (stepV v t).x = 1 := by
+  have h := v.det
+  simp only [stepV,cross] at *
+  grind
+theorem linear (v w : Frame R) (t : R) :
+    cross (stepV v t).x w.x = cross v.u w.x + t*cross v.x w.x := by
+  simp only [cross,stepV]; grind
+theorem identify (x y z : R × R) (h : cross x y = 1) (a : cross x z = 0) :
+    sign (cross y z) ↔ same x z := by
+  simp only [sign,same,Cuts.flip,Prod.ext_iff,cross] at *
+  grind
+theorem both_zero (v w : Frame R) (a : cross v.x w.x = 0) :
+    cross v.u w.x ≠ 0 := by
+  have h := v.det
+  have g := w.det
+  intro b
+  have e : w.x.1 = 0 ∧ w.x.2 = 0 := by
+    simp only [cross] at *; grind
+  simp only [cross,e.1,e.2] at g; grind
+theorem same_step (v w : Frame R) (t : R) :
+    same (stepV v t).x w.x ↔
+    sign (cross v.x w.x) ∧ cross (stepV v t).x w.x = 0 := by
+  have h := turn v t
+  have a : cross (stepV v t).x (Cuts.flip v.x) = 1 := (stepV v t).det
+  constructor
+  · simp only [same,Cuts.flip,sign,cross,Prod.ext_iff] at *
+    grind
+  · rintro ⟨e,b⟩
+    apply (identify _ _ _ a b).mp
+    simp only [sign,Cuts.flip,cross] at *; grind
+theorem frame_complete (v w : Frame R) :
+    sign (cross v.x w.x) ↔ ∃ t, same (stepV v t).x w.x := by
+  constructor
+  · intro h
+    have ne : cross v.x w.x ≠ 0 := by unfold sign at h; grind
+    have hi := Field.mul_inv_cancel ne
+    exact ⟨-cross v.u w.x*(cross v.x w.x)⁻¹,(same_step v w _).mpr
+      ⟨h,by rw [linear]; grind⟩⟩
+  · rintro ⟨t,h⟩; exact ((same_step v w t).mp h).1
+theorem frame_unique (v : Frame R) (s t : R) :
+    same (stepV v s).x (stepV v t).x → s=t := by
+  intro a
+  have e := ((same_step v (stepV v t) s).mp a).2
+  have h := v.det
+  simp only [stepV,cross] at *
+  grind
+omit [Field R] in
+theorem entries (l : List R) (c : Int) :
+    total l (fun _ => c) = l.length*c := by
+  induction l with
+  | nil => simp [total]
+  | cons x l ih =>
+    simp only [total,List.map_cons,List.sum_cons,List.length_cons,Int.natCast_succ] at *
+    grind
+omit [Field R] in
+theorem one (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l) (P : R → Prop)
+    (y : R) (eq : ∀ t, P t ↔ t=y) :
+    total l (fun t => hit (decide (P t))) = 1 := by
+  have h (r : List R) :
+      total r (fun t => hit (decide (P t))) =
+        ((r.filter (fun t => decide (P t))).length : Int) := by
+    induction r with
+    | nil => simp [total]
+    | cons x r ih =>
+      simp only [total,List.map_cons,List.sum_cons,List.filter_cons] at *
+      cases decide (P x) <;> simp [hit] at * <;> omega
+  have ok := nd.sublist (List.filter_sublist (p := fun t => decide (P t)))
+  have p : (l.filter (fun t => decide (P t))).Perm [y] := by
+    apply (List.perm_ext_iff_of_nodup ok (by simp)).mpr
+    intro x; simp [full,eq]
+  rw [h,p.length_eq]; rfl
+theorem linear_count (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (a b c : R) (ne : a ≠ 0) :
+    total l (fun t => hit (decide (b+t*a=c))) = 1 := by
+  have e := Field.mul_inv_cancel ne
+  apply one l nd full (fun t => b+t*a=c) ((c-b)*a⁻¹)
+  intro t; grind
+theorem split_sign (l : List R) (a b : R) (odd : (2:R) ≠ 0) :
+    total l (fun t => hit (decide (sign (b+t*a)))) =
+    total l (fun t => hit (decide (b+t*a=1))) +
+    total l (fun t => hit (decide (b+t*a= -1))) := by
+  induction l with
+  | nil => simp [total]
+  | cons x l ih =>
+    have h : hit (decide (sign (b+x*a))) =
+        hit (decide (b+x*a=1)) + hit (decide (b+x*a= -1)) := by
+      have h1 : ¬(b+x*a=1 ∧ b+x*a= -1) := by grind
+      by_cases h2 : b+x*a=1 <;> by_cases h3 : b+x*a= -1 <;>
+        simp [hit,sign,h2,h3] at * <;> grind
+    simp only [total,List.map_cons,List.sum_cons] at *
+    omega
+theorem mapped (l : List R) (v : Frame R) (f : Frame R → Int) :
+    total (nb l v) f = total l (fun t => f (stepV v t)) := by
+  simp [total,nb,Function.comp_def]
+theorem lines (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (v w : Frame R) :
+    total (nb l v) (fun z => hit (line z w)) = 1-hit (line v w) := by
+  rw [mapped]
+  simp only [line,linear]
+  by_cases a : cross v.x w.x = 0
+  · have h := both_zero v w a
+    simp only [a, show ∀ t : R, cross v.u w.x + t*0 = cross v.u w.x by intro; grind]
+    rw [entries]; simp [hit,h]
+  · rw [linear_count l nd full _ _ _ a]; simp [hit,a]
+theorem common_count (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R) ≠ 0) (v w : Frame R) :
+    Mixing.walks (nb l) edge w 1 v =
+    l.length * hit (v == w) + 2*(1-hit (line v w)) := by
+  change total (nb l v) (fun z => hit (edge z w)) =
+    (l.length : Int) * hit (decide (same v.x w.x)) + _
+  rw [mapped]
+  simp only [edge,linear,line]
+  by_cases a : cross v.x w.x = 0
+  · have k := identify _ _ _ v.det a
+    simp only [a,show ∀ t : R, cross v.u w.x + t*0 = cross v.u w.x by intro; grind,k]
+    rw [entries]; simp [hit]
+  · have k : ¬same v.x w.x := by
+      simp only [same,Cuts.flip,Prod.ext_iff,cross] at *; grind
+    rw [split_sign _ _ _ odd,linear_count l nd full _ _ _ a,linear_count l nd full _ _ _ a]
+    simp [hit,k,a]
+theorem single (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (v w : Frame R) :
+    total (nb l v) (fun z => hit (z == w)) = hit (edge v w) := by
+  change total (nb l v) (fun z => hit (decide (same z.x w.x))) = _
+  rw [mapped]
+  simp only [same_step,edge]
+  by_cases a : sign (cross v.x w.x)
+  · have ne : cross v.x w.x ≠ 0 := by unfold sign at a; grind
+    simp only [a,true_and,linear]
+    rw [linear_count l nd full _ _ _ ne]; rfl
+  · simp only [a,false_and]; rw [entries]; simp [hit]
+theorem laws (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R) ≠ 0) : Mixing.Laws (nb l) edge line (l.length : Int) :=
+  ⟨fun _ => by simp [nb], common_count l nd full odd, lines l nd full, single l nd full⟩
+theorem frame_exists (x : R × R) (h : x ≠ (0,0)) :
+    ∃ v : Frame R, v.x = x := by
+  by_cases k : x.1 = 0
+  · have b : x.2 ≠ 0 := by
+      intro g; exact h (Prod.ext k g)
+    have inv := Field.mul_inv_cancel b
+    exact ⟨⟨x,(-(x.2)⁻¹,0),by simp only [cross]; grind⟩,rfl⟩
+  · have inv := Field.mul_inv_cancel k
+    exact ⟨⟨x,(0,(x.1)⁻¹),by simp only [cross]; grind⟩,rfl⟩
+theorem mixing (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R) ≠ 0) (hp : 3 ≤ (l.length : Int)) (k : Nat) (v w : Frame R) :
+    let p : Int := l.length
+    let a := Mixing.walks (nb l) edge w (k+4) v
+    2*(p-2)*p^(k+4) ≤ (p^2-1)*a ∧ (p^2-1)*a ≤ 2*(p+2)*p^(k+4) :=
+  Mixing.uniform (laws l nd full odd) hp k v w
+theorem edge_totals (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R) ≠ 0) (v w : Frame R) (a : sign (cross v.x w.x)) :
+    let p : Int := l.length
+    let T := fun n : Nat => Mixing.walks (nb l) edge w (n-2) v
+    T 3 = 2 ∧ T 4 = 3*p-2 ∧ T 5 = 2*p^2+2 ∧ T 6 = 2*p^3+p^2-2 ∧
+    T 7 = 2*p^4+2*p^2+2 := by
+  have h := laws l nd full odd
+  have ey : hit (edge v w) = 1 := by simp [edge,hit,a]
+  have ne : cross v.x w.x ≠ 0 := by unfold sign at a; grind
+  have dy : hit (line v w) = 0 := by simp [line,hit,ne]
+  have neq : ¬ same v.x w.x := by
+    simp only [cross,same,Prod.ext_iff,Cuts.flip] at *; grind
+  have sy : hit (v == w) = 0 := by
+    change hit (decide (same v.x w.x)) = 0
+    simp [hit,neq]
+  have t3 : Mixing.walks (nb l) edge w 1 v = 2 := by
+    rw [h.common,sy,dy]; grind
+  have t7 : Mixing.walks (nb l) edge w 5 v =
+        2*(l.length : Int)^4+2*(l.length : Int)^2+2 := by
+    change total (nb l v) (Mixing.walks (nb l) edge w 4) = _
+    have C : total (nb l v) (fun z => hit (edge z w)) = 2 := t3
+    rw [show Mixing.walks (nb l) edge w 4 = _ from funext (fun z => Mixing.five h z w),
+      Mixing.affine (nb l v) (fun z => hit (edge z w)) (fun z => hit (line z w)),
+      C,h.lines,h.degree,dy]
+    grind
+  refine ⟨t3,?_,?_,?_,t7⟩
+  · change Mixing.walks (nb l) edge w 2 v = _
+    rw [Mixing.three h,ey,dy]; grind
+  · change Mixing.walks (nb l) edge w 3 v = _
+    rw [Mixing.four h,sy,dy]; grind
+  · change Mixing.walks (nb l) edge w 4 v = _
+    rw [Mixing.five h,ey,dy]; grind
+theorem forces (a x z b : Frame R)
+    (left : sign (cross a.x x.x)) (right : sign (cross z.x b.x)) (eq : same x.x z.x) :
+    edge a z = true ∧ edge x b = true := by
+  have h := (signed_edge _ _ _ eq).mpr right
+  have g : sign (cross a.x z.x) := by
+    simp only [same,Prod.ext_iff,sign,cross,Cuts.flip] at eq left ⊢; grind
+  simp [edge,h,g]
+end Farey
+end
+section
+-- Profiles
+open Sieve Cuts
+namespace Profiles
+abbrev D := Bool × Nat × Nat
+def tests (n : Nat) : List D :=
+  [false,true].flatMap fun b =>
+    (List.range (n+1)).flatMap fun k => (List.range (n+1)).map fun r => (b,k,r)
+def profile (m : Nat) [NeZero m] (w : List Int) (d : D) : Bool :=
+  let v := red m w
+  let x := K ((turn v d.1 d.2.1).drop (v.length-d.2.2))
+  decide (1 ≤ d.2.2 ∧ d.2.2+3 ≤ v.length ∧ (x = 1 ∨ x = -1))
+theorem spec (m : Nat) [NeZero m] (w : List Int) (d : D) :
+    profile m w d = true ↔ cut (red m w) d.1 d.2.1 d.2.2 := by
+  simp [profile,cut,sign]
+theorem exhaustive (m : Nat) [NeZero m] (w : List Int) :
+    (tests w.length).any (profile m w) = true ↔ reducible (red m w) := by
+  rw [List.any_eq_true,split_iff]
+  constructor
+  · rintro ⟨d,_,h⟩
+    exact ⟨_,_,_,(spec m w d).mp h⟩
+  · rintro ⟨b,k,r,h⟩
+    have le := h.2.1
+    have len : (red m w).length = w.length := by simp [red]
+    refine ⟨(b,min k w.length,r),?_,(spec m w _).mpr ?_⟩
+    · simp [tests]
+      cases b <;> simp <;> omega
+    · change cut _ b (min k w.length) r
+      by_cases hk : k ≤ w.length
+      · rwa [Nat.min_eq_left hk]
+      · rw [Nat.min_eq_right (by omega)]
+        have he : turn (red m w) b w.length = turn (red m w) b k := by
+          let t := if b then (red m w).reverse else red m w
+          have ht : t.length = w.length := by cases b <;> simp [t,len]
+          change t.drop _ ++ t.take _ = t.drop _ ++ t.take _
+          rw [List.drop_eq_nil_of_le (by omega),List.take_of_length_le (by omega),
+              List.drop_eq_nil_of_le (by omega),List.take_of_length_le (by omega)]
+        unfold cut; rw [he]; exact h
+theorem obstruction {p : Nat} [NeZero p] (odd : p % 2 = 1) (w : List Int)
+    (len : 5 ≤ w.length) :
+    obstruct (tests w.length) (profile 2 w) (profile p w) = 1 ↔
+      reducible (red 2 w) ∧ reducible (red p w) ∧ ¬reducible (red (2*p) w) := by
+  have eq : (fun d => profile 2 w d && profile p w d) = profile (2*p) w := by
+    funext d
+    apply Bool.eq_iff_iff.mpr
+    simp only [Bool.and_eq_true,spec,crt_cut odd]
+  have two := binary_reduces (red 2 w) (by simpa [red] using len)
+  unfold obstruct
+  rw [eq]
+  have he (b : Bool) : hit b = 1 ↔ b = true := by cases b <;> decide
+  rw [he,Bool.and_eq_true,Bool.not_eq_true',exhaustive]
+  have neg (b : Bool) : b = false ↔ ¬ b = true := by cases b <;> decide
+  rw [neg,exhaustive]
+  simp [two]
+theorem per_word {p : Nat} [NeZero p] (odd : p % 2 = 1) (w : List Int)
+    (len : 5 ≤ w.length) :
+    total (subsets (tests w.length))
+      (fun s => alt s*(hit (s.all (profile 2 w))-1)*hit (s.all (profile p w))) = 1 ↔
+        reducible (red 2 w) ∧ reducible (red p w) ∧ ¬reducible (red (2*p) w) := by
+  rw [← per_pair,obstruction odd w len]
+end Profiles
+end
+section
+-- Frieze
+open Lean.Grind
+open scoped Classical
+namespace Frieze
+def diagonal (n i j : Nat) : Prop :=
+  i + 1 < j ∧ j < n ∧ j + 1 < n + i
+theorem diagonal_bounds {n i j : Nat} (h : diagonal n i j) :
+    1 ≤ j - i - 1 ∧ j - i - 1 ≤ n - 3 := by
+  unfold diagonal at h
+  omega
+end Frieze
+end
+section
+-- Strata
+open Lean.Grind Cuts
+open scoped Classical
+namespace Strata
+open scoped Fin.IntCast
+variable {X Y : Type}
+def cart (l : List X) (r : List Y) :=
+  l.flatMap (fun a => r.map (fun b => (a,b)))
+theorem cart_mem (l : List X) (r : List Y) (a : X) (b : Y) :
+    (a,b) ∈ cart l r ↔ a ∈ l ∧ b ∈ r := by
+  simp [cart]
+theorem cart_size (l : List X) (r : List Y) :
+    (cart l r).length = l.length * r.length := by
+  induction l with
+  | nil => simp [cart]
+  | cons a l ih =>
+    change ((r.map (fun b => (a,b))) ++ cart l r).length = _
+    rw [List.length_append,List.length_map,ih,List.length_cons,Nat.succ_mul]
+    omega
+theorem nodup_map (f : X → Y) (l : List X) (nd : l.Nodup)
+    (inj : ∀ a ∈ l, ∀ b ∈ l, f a = f b → a = b) :
+    (l.map f).Nodup := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    rw [List.map_cons,List.nodup_cons]
+    rw [List.nodup_cons] at nd
+    constructor
+    · intro h
+      obtain ⟨b,bm,eq⟩ := List.mem_map.mp h
+      have e := inj b (by simp [bm]) a (by simp) eq
+      exact nd.1 (e ▸ bm)
+    · exact ih nd.2 (fun x hx y hy => inj x (by simp [hx]) y (by simp [hy]))
+theorem cart_nd (l : List X) (r : List Y) (hl : l.Nodup) (hr : r.Nodup) :
+    (cart l r).Nodup := by
+  induction l with
+  | nil => simp [cart]
+  | cons x l ih =>
+    change ((r.map (fun b => (x,b))) ++ cart l r).Nodup
+    rw [List.nodup_append]
+    rw [List.nodup_cons] at hl
+    refine ⟨nodup_map _ r hr (by simp),ih hl.2,?_⟩
+    rintro a ha b hb rfl
+    obtain ⟨y,_,eq⟩ := List.mem_map.mp ha
+    rw [← eq,cart_mem] at hb
+    exact hl.1 hb.1
+def words (m : Nat) : Nat → List (List (Fin m))
+  | 0 => [[]]
+  | n+1 => (cart (List.finRange m) (words m n)).map (fun a => a.1::a.2)
+theorem words_nd (m n : Nat) : (words m n).Nodup := by
+  induction n with
+  | zero => simp [words]
+  | succ n ih =>
+    rw [words]
+    apply nodup_map _ _ (cart_nd _ _ (List.nodup_finRange _) ih)
+    rintro ⟨a,b⟩ _ ⟨c,d⟩ _ e
+    simpa using e
+theorem words_mem (m n : Nat) (w : List (Fin m)) :
+    w ∈ words m n ↔ w.length = n := by
+  induction n generalizing w with
+  | zero => simp [words]
+  | succ n ih =>
+    rw [words,List.mem_map]
+    constructor
+    · rintro ⟨⟨x,r⟩,h,rfl⟩
+      rw [cart_mem,ih] at h
+      simp [h.2]
+    · cases w with
+      | nil => simp
+      | cons a l =>
+        intro h
+        exact ⟨(a,l),(cart_mem _ _ _ _).mpr ⟨List.mem_finRange a,
+          (ih l).mpr (by simpa using h)⟩,rfl⟩
+noncomputable def solutions (m n : Nat) [NeZero m] :=
+  (words m n).filter (fun w => decide (solution w))
+theorem sol_mem (m n : Nat) [NeZero m] (w : List (Fin m)) :
+    w ∈ solutions m n ↔ w.length = n ∧ solution w := by
+  simp [solutions,words_mem]
+theorem sol_nd (m n : Nat) [NeZero m] : (solutions m n).Nodup :=
+  (words_nd _ _).sublist List.filter_sublist
+variable {p : Nat} [NeZero p]
+def integral (w : List (Fin p)) : List Int := w.map (fun a => (a.val : Int))
+theorem cast_nat (m : Nat) [NeZero m] (z : Nat) :
+    (IntCast.intCast (z:Int) : Fin m).val = z % m := by
+  rw [Fin.val_intCast, ← Int.natCast_emod]; rfl
+theorem lift_red (w : List (Fin p)) : red p (integral w) = w := by
+  induction w with
+  | nil => rfl
+  | cons x r ih =>
+    change (IntCast.intCast (x.val:Int) : Fin p)::red p (integral r) = _
+    rw [ih, show (IntCast.intCast (x.val:Int) : Fin p) = x from
+      Fin.ext ((cast_nat _ _).trans (Nat.mod_eq_of_lt x.isLt))]
+def splitWord (p : Nat) [NeZero p] (w : List (Fin (2*p))) :=
+  (red 2 (integral w),red p (integral w))
+theorem split_int (odd : p % 2 = 1) (w : List Int) :
+    splitWord p (red (2*p) w) = (red 2 w,red p w) := by
+  have key (x : Int) :
+      let a : Fin (2*p) := IntCast.intCast x
+      (IntCast.intCast (a.val:Int) : Fin 2) = IntCast.intCast x ∧
+      (IntCast.intCast (a.val:Int) : Fin p) = IntCast.intCast x := by
+    apply (crt odd _ _).mp
+    exact Fin.ext ((cast_nat _ _).trans (Nat.mod_eq_of_lt (Fin.isLt _)))
+  induction w with
+  | nil => rfl
+  | cons x r ih =>
+    simp only [splitWord,integral,red,List.map_cons,Prod.mk.injEq] at ih ⊢
+    simp only [ih.1,ih.2,(key x).1,(key x).2]
+    exact ⟨trivial,trivial⟩
+theorem cons_eq {a b : X} {u v : List X} (h : a=b) (g : u=v) : a::u = b::v := by rw [h,g]
+theorem split_injective (odd : p % 2 = 1) (u v : List (Fin (2*p)))
+    (h : splitWord p u = splitWord p v) : u=v := by
+  have inj (a b : List Int) (e : red 2 a = red 2 b ∧ red p a = red p b) :
+      red (2*p) a = red (2*p) b := by
+    induction a generalizing b with
+    | nil => cases b <;> simp_all [red]
+    | cons x a ih =>
+      cases b with
+      | nil => simp [red] at e
+      | cons y b =>
+        simp only [red,List.map_cons,List.cons.injEq] at e
+        have same := (crt odd x y).mpr ⟨e.1.1,e.2.1⟩
+        exact cons_eq same (ih b ⟨e.1.2,e.2.2⟩)
+  have m := inj (integral u) (integral v) (Prod.mk.inj h)
+  simpa only [lift_red] using m
+theorem lifts (odd : p % 2 = 1) (a : List (Fin 2)) (b : List (Fin p))
+    (h : a.length=b.length) : ∃ w, red 2 w = a ∧ red p w = b := by
+  induction a generalizing b with
+  | nil => cases b <;> simp_all; exact ⟨[],rfl,rfl⟩
+  | cons x l ih =>
+    cases b with
+    | nil => simp at h
+    | cons y r =>
+      obtain ⟨w,a,b⟩ := ih r (by simpa using h)
+      obtain ⟨z,_,u,v⟩ := crt_surj odd x y
+      exact ⟨z::w,cons_eq (Fin.ext ((cast_nat _ _).trans u)) a,
+        cons_eq (Fin.ext ((cast_nat _ _).trans v)) b⟩
+theorem crt_perm (odd : p % 2 = 1) (n : Nat) :
+    ((solutions (2*p) n).map (splitWord p)).Perm
+      (cart (solutions 2 n) (solutions p n)) := by
+  apply (List.perm_ext_iff_of_nodup (nodup_map _ _ (sol_nd _ _)
+    (fun x _ y _ => split_injective odd x y)) (cart_nd _ _ (sol_nd _ _) (sol_nd _ _))).mpr
+  rintro ⟨a,b⟩
+  rw [List.mem_map,cart_mem,sol_mem,sol_mem]
+  constructor
+  · rintro ⟨w,hw,h⟩
+    rw [sol_mem] at hw
+    have hs := (crt_solution odd (integral w)).mp (by rw [lift_red]; exact hw.2)
+    have eq := Prod.mk.inj h
+    rw [← eq.1,← eq.2]
+    exact ⟨⟨by simp [red,integral,hw.1],hs.1⟩,⟨by simp [red,integral,hw.1],hs.2⟩⟩
+  · rintro ⟨⟨an,sa⟩,⟨bn,sb⟩⟩
+    obtain ⟨w,wa,wb⟩ := lifts odd a b (an.trans bn.symm)
+    have he : w.length=n := by simpa [red] using (congrArg List.length wa).trans an
+    refine ⟨red (2*p) w,(sol_mem _ _ _).mpr ⟨by simp [red,he],?_⟩,?_⟩
+    · rw [crt_solution odd,wa,wb]; exact ⟨sa,sb⟩
+    · rw [split_int odd,wa,wb]
+noncomputable def rr (w : List (Fin p)) := decide (reducible w)
+noncomputable def oc (p : Nat) [NeZero p] (w : List (Fin (2*p))) :=
+  rr (splitWord p w).1 && rr (splitWord p w).2 && !rr w
+theorem cuts_down (odd : p % 2 = 1) (w : List (Fin (2*p))) (h : rr w) :
+    rr (splitWord p w).2 := by
+  simp only [rr,decide_eq_true_eq] at h ⊢
+  have r := (simultaneous odd (integral w)).mp (by rw [lift_red]; exact h)
+  obtain ⟨d,k,m,_,s⟩ := r
+  exact (split_iff _).mpr ⟨d,k,m,s⟩
+theorem count_cart (l : List X) (r : List Y) (f : Y → Bool) :
+    ((cart l r).filter (fun z => f z.2)).length = l.length*(r.filter f).length := by
+  induction l with
+  | nil => simp [cart]
+  | cons x l ih =>
+    have e : cart (x::l) r = r.map (fun b => (x,b)) ++ cart l r := rfl
+    rw [e,List.filter_append,List.length_append,ih,List.filter_map,List.length_map,
+      List.length_cons,Nat.succ_mul]
+    exact Nat.add_comm _ _
+theorem split_count (l : List X) (f : X → Bool) :
+    (l.filter f).length + (l.filter (fun x => !f x)).length = l.length := by
+  induction l with
+  | nil => simp
+  | cons x l ih =>
+    simp only [List.filter_cons,List.length_cons]
+    cases f x <;> simp <;> omega
+theorem projected (odd : p % 2 = 1) (n : Nat) (f : List (Fin p) → Bool) :
+    ((solutions (2*p) n).filter (fun w => f (splitWord p w).2)).length =
+      (solutions 2 n).length * ((solutions p n).filter f).length := by
+  have h := (List.Perm.filter (fun z => f z.2) (crt_perm odd n)).length_eq
+  rw [List.filter_map,List.length_map,count_cart] at h
+  exact h
+theorem reduced_partition (odd : p % 2 = 1) (l : List (List (Fin (2*p))))
+    (hl : ∀ w ∈ l, 5 ≤ w.length) :
+    (l.filter rr).length + (l.filter (oc p)).length =
+    (l.filter (fun w => rr (splitWord p w).2)).length := by
+  induction l with
+  | nil => rfl
+  | cons w l ih =>
+    have len := hl w (by simp)
+    have b : rr (splitWord p w).1 = true := by
+      simp only [rr,decide_eq_true_eq]
+      apply binary_reduces
+      simpa [splitWord,red,integral] using len
+    specialize ih (fun z hz => hl z (by simp [hz]))
+    have o : oc p w = (rr (splitWord p w).2 && !rr w) := by
+      unfold oc; rw [b,Bool.true_and]
+    simp only [List.filter_cons,o]
+    cases h : rr w with
+    | true => rw [cuts_down odd w h]; simp; omega
+    | false => cases rr (splitWord p w).2 <;> simp <;> omega
+theorem strata (odd : p % 2 = 1) (n : Nat) (hn : 5 ≤ n) :
+    let W := solutions (2*p) n
+    let b := (solutions 2 n).length
+    let T := (solutions p n).length
+    let R := ((solutions p n).filter rr).length
+    let O := (W.filter (oc p)).length
+    W.length = b*T ∧
+    (W.filter (fun w => !rr w && !rr (splitWord p w).2)).length = b*(T-R) ∧
+    (W.filter (fun w => !rr w && rr (splitWord p w).2)).length = O ∧
+    (W.filter rr).length = b*R-O := by
+  dsimp only
+  refine ⟨?_,?_,?_,?_⟩
+  · simpa only [List.length_map,cart_size] using (crt_perm odd n).length_eq
+  · have eq : (fun w : List (Fin (2*p)) => !rr w && !rr (splitWord p w).2) =
+        (fun w => !rr (splitWord p w).2) := by
+      funext w
+      cases h : rr w with
+      | false => simp
+      | true => rw [cuts_down odd w h]; simp
+    rw [eq,projected odd n (fun w => !rr w)]
+    have split := split_count (solutions p n) rr
+    congr 1
+    omega
+  · apply congrArg List.length
+    apply List.filter_congr
+    intro w hw
+    have len := ((sol_mem _ _ _).mp hw).1
+    have b : rr (splitWord p w).1 = true := by
+      simp only [rr,decide_eq_true_eq]
+      apply binary_reduces
+      simpa [splitWord,red,integral,len] using hn
+    unfold oc
+    rw [b,Bool.true_and,Bool.and_comm]
+  · have h := reduced_partition odd (solutions (2*p) n)
+      (fun w hw => by rw [((sol_mem _ _ _).mp hw).1]; exact hn)
+    rw [projected odd n rr] at h
+    omega
+theorem four :
+    let w : List Int := [4,2,4,2]
+    solution (red 6 w) ∧ ¬reducible (red 2 w) ∧
+    reducible (red 3 w) ∧ ¬reducible (red 6 w) ∧
+    Sieve.obstruct (Profiles.tests w.length) (Profiles.profile 2 w)
+      (Profiles.profile 3 w) = 1 := by
+  dsimp only
+  have h2 : ¬reducible (red 2 [4,2,4,2]) := by
+    rw [← Profiles.exhaustive]
+    decide +kernel
+  have h3 : reducible (red 3 [4,2,4,2]) := by
+    rw [← Profiles.exhaustive]
+    decide +kernel
+  refine ⟨?_,h2,h3,?_,?_⟩
+  · change solution (red (2*3) [4,2,4,2])
+    rw [crt_solution (by decide)]
+    refine ⟨⟨1,Or.inl rfl,?_⟩,⟨-1,Or.inr rfl,?_⟩⟩ <;>
+      simp only [M,scalar,mul,Mat.mk.injEq,red,List.map_cons,List.map_nil,step] <;> decide +kernel
+  · rw [← Profiles.exhaustive]
+    decide +kernel
+  · decide +kernel
+end Strata
+end
+section
+-- Binary
+open Lean.Grind Cuts Strata
+open scoped Classical
+namespace Binary
+abbrev B := Mat (Fin 2)
+def I : B := scalar 1
+def J : B := step 0
+def K : B := step 1
+def L : B := mul J K
+def Q : B := mul K J
+def W : B := mul K K
+noncomputable def paths (n : Nat) (P : B) : Int :=
+  ((words 2 n).filter (fun w => decide (mul (M w) P = I))).length
+theorem next_paths (n : Nat) (P : B) :
+    paths (n+1) P = paths n (mul J P) + paths n (mul K P) := by
+  have step : words 2 (n+1) =
+      (words 2 n).map (List.cons 0) ++ (words 2 n).map (List.cons 1) := by
+    rw [words]
+    simp only [cart,show List.finRange 2 = [0,1] from rfl,
+      List.flatMap_cons,List.flatMap_nil,List.append_nil,List.map_append,
+      List.map_map,Function.comp_def]
+  simp only [paths,step,List.filter_append,List.filter_map,List.length_append,
+    List.length_map,Function.comp_def,M,assoc,J,K,Int.natCast_add]
+  rfl
+theorem initial (P : B) :
+    paths 0 P = if P = I then 1 else 0 := by
+  have e : mul (scalar 1) P = P := by
+    cases P; simp only [mul,scalar,Mat.mk.injEq]; grind
+  unfold paths
+  rw [words,List.filter_cons,M,e]
+  by_cases h : P = I <;> simp [h]
+theorem transitions (n : Nat) :
+    paths (n+1) I = paths n J + paths n K ∧
+    paths (n+1) J = paths n I + paths n Q ∧
+    paths (n+1) K = paths n L + paths n W ∧
+    paths (n+1) L = paths n K + paths n J ∧
+    paths (n+1) Q = paths n W + paths n L ∧
+    paths (n+1) W = paths n Q + paths n I := by
+  simp only [next_paths]
+  exact ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+theorem invariant (k : Nat) :
+    paths (k+1) I = paths (k+1) L ∧
+    paths (k+1) J = paths (k+1) W ∧
+    paths (k+1) K = paths (k+1) Q ∧
+    paths (k+1) I + paths (k+1) J + paths (k+1) K = 2^k ∧
+    6*paths (k+1) I = 2^(k+1)+2*(-1)^(k+1) := by
+  induction k with
+  | zero =>
+    have h := transitions 0
+    have eq : paths 0 I = 1 ∧ paths 0 J = 0 ∧ paths 0 K = 0 ∧
+        paths 0 L = 0 ∧ paths 0 Q = 0 ∧ paths 0 W = 0 := by
+      simp only [initial,I,J,K,L,Q,W,mul,step,scalar,Mat.mk.injEq]
+      decide +kernel
+    omega
+  | succ k ih =>
+    have h := transitions (k+1)
+    rw [Int.pow_succ 2 (k+1), Int.pow_succ (-1) (k+1),Int.pow_succ 2 k]
+    rw [Int.pow_succ 2 k] at ih
+    omega
+theorem binary_count (n : Nat) (hn : 1 ≤ n) :
+    6*((solutions 2 n).length : Int) = 2^n+2*(-1)^n := by
+  have eq : ((solutions 2 n).length : Int) = paths n I := by
+    have pp : (fun w : List (Fin 2) => decide (solution w)) =
+        fun w => decide (mul (M w) I = I) := by
+      funext w
+      have e : mul (M w) I = M w := by
+        generalize M w = p
+        cases p; simp only [mul,I,scalar,Mat.mk.injEq]; grind
+      rw [e]
+      apply Bool.eq_iff_iff.mpr
+      simp only [decide_eq_true_eq]
+      constructor
+      · rintro ⟨x,h,rfl'⟩
+        have g : x=1 := by unfold sign at h; rw [show (-1:Fin 2)=1 by decide] at h; exact h.elim id id
+        rw [rfl',g]; rfl
+      · exact fun h => ⟨1,.inl rfl,h⟩
+    unfold solutions paths
+    rw [pp]
+  rw [eq]
+  cases n with
+  | zero => omega
+  | succ k => exact (invariant k).2.2.2.2
+end Binary
+end
+section
+-- Diagonals
+open Strata Frieze Sieve
+namespace Diagonals
+def gaps : Nat → List (Nat × Nat)
+  | 0 => []
+  | n+1 => gaps n ++ (List.range (n-1)).map (fun i => (i,n))
+def testList (n : Nat) :=
+  gaps (n-1) ++ (List.range (n-3)).map (fun i => (i+1,n-1))
+theorem gaps_mem (n i j : Nat) :
+    (i,j) ∈ gaps n ↔ i+1<j ∧ j<n := by
+  induction n with
+  | zero => simp [gaps]
+  | succ n ih =>
+    rw [gaps,List.mem_append,ih,List.mem_map]
+    simp only [Prod.mk.injEq,List.mem_range]
+    constructor
+    · rintro (h|⟨k,h,hk,jn⟩) <;> omega
+    · rintro ⟨a,b⟩
+      by_cases h : j=n
+      · exact .inr ⟨i,by omega,rfl,h.symm⟩
+      · exact .inl ⟨a,by omega⟩
+theorem gaps_nd (n : Nat) : (gaps n).Nodup := by
+  induction n with
+  | zero => simp [gaps]
+  | succ n ih =>
+    rw [gaps,List.nodup_append]
+    refine ⟨ih,nodup_map _ _ List.nodup_range (by simp),?_⟩
+    rintro ⟨i,j⟩ h b hb rfl
+    simp [gaps_mem] at h
+    simp at hb
+    omega
+theorem exact_tests (n i j : Nat) :
+    (i,j) ∈ testList n ↔ diagonal n i j := by
+  simp only [testList,List.mem_append,gaps_mem,List.mem_map,List.mem_range,
+    Prod.mk.injEq,diagonal]
+  constructor
+  · rintro (⟨a,b⟩|⟨k,h,g,r⟩) <;> omega
+  · rintro ⟨a,b,c⟩
+    by_cases h : j<n-1
+    · exact .inl ⟨a,h⟩
+    · exact .inr ⟨i-1,by omega,by omega,by omega⟩
+theorem no_repetition (n : Nat) : (testList n).Nodup := by
+  rw [testList,List.nodup_append]
+  refine ⟨gaps_nd _,nodup_map _ _ List.nodup_range (by simp),?_⟩
+  rintro ⟨i,j⟩ h b hb rfl
+  rw [gaps_mem] at h
+  obtain ⟨k,_,e⟩ := List.mem_map.mp hb
+  simp only [Prod.mk.injEq] at e
+  omega
+theorem gaps_size (n : Nat) :
+    2*(gaps (n+1)).length = n*n-n := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [gaps,List.length_append,List.length_map,List.length_range]
+    have sq : (n+1)*(n+1) = n*n+n+n+1 := by grind
+    have ge : n ≤ n*n := by cases n <;> simp [Nat.succ_mul] <;> omega
+    omega
+theorem size (n : Nat) (h : 3≤n) :
+    (testList n).length = n*(n-3)/2 := by
+  obtain ⟨k,hk⟩ : ∃ k, n=k+3 := ⟨n-3,by omega⟩
+  subst n
+  rw [testList,List.length_append,List.length_map,List.length_range]
+  have a := gaps_size (k+1)
+  have sq : (k+1)*(k+1) = (k+3)*k-k+1 := by
+    rw [Nat.add_mul,Nat.add_mul,Nat.mul_add]
+    omega
+  have eq : k+3-1 = k+1+1 := by omega
+  rw [eq,show k+3-3 = k by omega]
+  have ge : 2*k ≤ (k+3)*k := by rw [Nat.add_mul]; omega
+  rw [sq] at a
+  omega
+theorem power_size {X : Type} (l : List X) : (subsets l).length = 2^l.length := by
+  induction l with
+  | nil => rfl
+  | cons x l ih =>
+    rw [subsets,List.length_append,List.length_map,ih,List.length_cons,Nat.pow_succ]
+    omega
+theorem subset_spec {X : Type} (l s : List X) : s ∈ subsets l ↔ s.Sublist l := by
+  induction l generalizing s with
+  | nil => simp [subsets]
+  | cons x l ih =>
+    rw [subsets,List.mem_append,List.mem_map,ih]
+    constructor
+    · rintro (h|⟨r,hr,rfl⟩)
+      · exact List.Sublist.cons x h
+      · exact List.Sublist.cons_cons x ((ih _).mp hr)
+    · intro h
+      cases h with
+      | cons _ h => exact .inl h
+      | cons_cons _ h => exact .inr ⟨_,(ih _).mpr h,rfl⟩
+theorem subsets_nd {X : Type} (l : List X) (d : l.Nodup) :
+    (subsets l).Nodup := by
+  induction l with
+  | nil => simp [subsets]
+  | cons x l ih =>
+    rw [List.nodup_cons] at d
+    rw [subsets,List.nodup_append]
+    refine ⟨ih d.2,nodup_map _ _ (ih d.2) (by simp),?_⟩
+    rintro a ha b hb rfl
+    obtain ⟨r,_,e⟩ := List.mem_map.mp hb
+    subst a
+    exact d.1 (((subset_spec _ _).mp ha).subset (by simp))
+def checks (n : Nat) := (subsets (testList n)).erase []
+theorem checks_size (n : Nat) (h : 3≤n) :
+    (checks n).length = 2^(n*(n-3)/2)-1 := by
+  have mem : [] ∈ subsets (testList n) := (subset_spec _ _).mpr (List.nil_sublist _)
+  rw [checks,List.length_erase_of_mem mem,power_size,size n h]
+theorem short_checks :
+    (checks 5).length = 31 ∧ (checks 6).length = 511 ∧ (checks 7).length = 16383 := by
+  rw [checks_size 5 (by decide),checks_size 6 (by decide),checks_size 7 (by decide)]
+  decide
+end Diagonals
+end
+section
+-- Delete
+open Lean.Grind Cuts Farey Sieve
+open scoped Classical
+namespace Delete
+variable {R : Type} [Field R]
+def transversal (X : List (Frame R)) :=
+  ∀ v : Frame R, total X (fun w => hit (v == w)) = 1
+theorem same_iff (v z w : Frame R) (h : same v.x z.x) : same v.x w.x ↔ same z.x w.x := by
+  simp only [same,Cuts.flip,Prod.ext_iff] at *; grind
+theorem select_classes (L : List (Frame R)) :
+    ∃ X : List (Frame R), ∀ v : Frame R, total X (fun w => hit (v == w)) =
+      hit (L.any (fun w => v == w)) := by
+  induction L with
+  | nil => exact ⟨[],fun _ => rfl⟩
+  | cons a L ih =>
+    obtain ⟨X,hx⟩ := ih
+    by_cases h : L.any (fun w => a == w)
+    · refine ⟨X,fun v => ?_⟩
+      rw [hx,List.any_cons]
+      by_cases k : v == a
+      · have e : (fun w => v == w) = (fun w => a == w) := by
+          funext w
+          change decide (same v.x w.x) = decide (same a.x w.x)
+          change decide (same v.x a.x) = true at k
+          rw [same_iff v a w (_root_.of_decide_eq_true k)]
+        rw [e,h]
+        simp
+      · simp [k]
+    · refine ⟨a::X,fun v => ?_⟩
+      change hit (v == a) + total X _ = _
+      rw [hx,List.any_cons]
+      by_cases k : v == a
+      · have e : (fun w => v == w) = (fun w => a == w) := by
+          funext w
+          change decide (same v.x w.x) = decide (same a.x w.x)
+          change decide (same v.x a.x) = true at k
+          rw [same_iff v a w (_root_.of_decide_eq_true k)]
+        rw [e]
+        simp [k,h,hit]
+      · simp [k,hit]
+theorem transversal_exists (l : List R) (full : ∀ x, x ∈ l) :
+    ∃ X : List (Frame R), transversal X := by
+  have ex (x : R × R) : ∃ v : Frame R, x ≠ (0,0) → v.x=x := by
+    by_cases h : x = (0,0)
+    · exact ⟨⟨(1,0),(0,1),by simp only [cross]; grind⟩,fun p => (p h).elim⟩
+    · obtain ⟨v,e⟩ := frame_exists x h
+      exact ⟨v, fun _ => e⟩
+  let g := fun x => Classical.choose (ex x)
+  obtain ⟨X,h⟩ := select_classes ((Strata.cart l l).map g)
+  refine ⟨X,fun v => ?_⟩
+  have ne : v.x ≠ (0,0) := by
+    have q := v.det
+    intro bad
+    rw [bad] at q
+    simp only [cross] at q; grind
+  have k : ((Strata.cart l l).map g).any (fun w => v == w) := by
+    refine List.any_eq_true.mpr ⟨g v.x,List.mem_map.mpr
+      ⟨v.x,(Strata.cart_mem _ _ _ _).mpr ⟨full _,full _⟩,rfl⟩,?_⟩
+    change decide (same v.x (g v.x).x) = true
+    exact _root_.decide_eq_true (Or.inl (Classical.choose_spec (ex v.x) ne).symm)
+  rw [h,k]
+  rfl
+theorem sym_edge (v w : Frame R) : edge v w = edge w v := by
+  apply Bool.eq_iff_iff.mpr
+  simp only [edge,sign,cross]; grind
+theorem sym_line (v w : Frame R) : line v w = line w v := by
+  apply Bool.eq_iff_iff.mpr
+  simp only [line,cross]; grind
+def invariant (f : Frame R → Int) := ∀ v w : Frame R, same v.x w.x → f v = f w
+theorem adj_inv (w : Frame R) : invariant (fun v => hit (edge v w)) := by
+  intro a b h
+  simp only [edge,hit,decide_eq_true_eq,signed_edge a.x _ _ h]
+theorem line_inv (w : Frame R) : invariant (fun v => hit (line v w)) := by
+  intro a b h
+  have k : cross a.x w.x = 0 ↔ cross b.x w.x = 0 := by
+    simp only [same,cross,Cuts.flip,Prod.ext_iff] at *
+    grind
+  simp only [line,hit,decide_eq_true_eq,k]
+theorem measure (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (X : List (Frame R)) (hx : transversal X)
+    (v : Frame R) (f : Frame R → Int) (hf : invariant f) :
+    total X (fun w => hit (edge v w)*f w) = total (nb l v) f := by
+  have h (w : Frame R) : hit (edge v w)*f w =
+      total (nb l v) (fun z => hit (z == w)*f w) := by
+    rw [← Farey.single l nd full,Int.mul_comm]
+    simp only [Int.mul_comm _ (f w),scale]
+  simp only [h]
+  rw [swap]
+  congr 1
+  funext z
+  have eq (w : Frame R) : hit (z == w)*f w = f z*hit (z == w) := by
+    by_cases p : same z.x w.x
+    · rw [hf z w p,Int.mul_comm]
+    · change hit (decide (same z.x w.x))*_ = _*hit (decide (same z.x w.x))
+      simp [p,hit]
+  simp only [eq,scale,hx z,Int.mul_one]
+theorem degree (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (X : List (Frame R)) (hx : transversal X) (v : Frame R) :
+    total X (fun w => hit (edge v w)) = (l.length : Int) := by
+  simpa [Farey.entries,nb] using measure l nd full X hx v (fun _ => 1) (by intro _ _ _;rfl)
+theorem twice (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (X : List (Frame R)) (hx : transversal X) (f : Frame R → Int) (hf : invariant f) :
+    total X (fun v => total (nb l v) f) = (l.length : Int)*total X f := by
+  simp only [← measure l nd full X hx _ f hf]
+  rw [swap]
+  have eq (w : Frame R) :
+      total X (fun z => hit (edge z w)*f w) = l.length*f w := by
+    simp only [sym_edge _ w,Int.mul_comm _ (f w),scale,degree l nd full X hx]
+  simp only [eq,scale]
+theorem sizes (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (odd : (2:R) ≠ 0) (X : List (Frame R)) (hx : transversal X) (w : Frame R) :
+    let p : Int := l.length
+    2*(X.length : Int) = p^2-1 ∧
+    2*total X (fun v => hit (line v w)) = p-1 := by
+  have a := twice l nd full X hx _ (adj_inv w)
+  have b := twice l nd full X hx _ (line_inv w)
+  have hn (v : Frame R) :
+      total (nb l v) (fun z => hit (edge z w)) =
+      (l.length : Int)*hit (w == v) + 2 + (-2)*hit (line v w) := by
+    have h := Farey.common_count l nd full odd v w
+    have s : (v == w) = (w == v) := by
+      change decide (same v.x w.x) = decide (same w.x v.x)
+      apply Bool.eq_iff_iff.mpr
+      simp only [same,Cuts.flip,Prod.ext_iff,decide_eq_true_eq]; grind
+    rw [s] at h
+    change total (nb l v) (fun z => hit (edge z w)) = _ at h
+    grind
+  simp only [hn,Mixing.affine,hx w] at a
+  simp only [sym_edge _ w,degree l nd full X hx] at a
+  have hsub (v : Frame R) : total (nb l v) (fun z => hit (line z w)) =
+      1*1-1*hit (line v w) := by rw [Farey.lines l nd full];grind
+  simp only [hsub,distribute,Farey.entries] at b
+  have pos : (l.length : Int) ≠ 0 := by
+    have m := List.length_pos_of_mem (full 0)
+    omega
+  have h : (l.length : Int)*(2*total X (fun v => hit (line v w))-l.length+1)=0 := by grind
+  have c := (Int.mul_eq_zero.mp h).resolve_left pos
+  dsimp only
+  constructor <;> grind
+theorem parallel (v z w : Frame R) (h : line z v) :
+    line z w = line v w := by
+  have aux (a b c : Frame R) (hab : cross a.x b.x = 0) (hac : cross a.x c.x = 0) :
+      cross b.x c.x = 0 := by
+    have d := a.det
+    simp only [cross] at *
+    grind
+  have g := h
+  rw [sym_line] at g
+  apply Bool.eq_iff_iff.mpr
+  simp only [line,decide_eq_true_eq] at *
+  exact ⟨aux z v w h,aux v z w g⟩
+theorem two_lines (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (odd : (2:R) ≠ 0) (X : List (Frame R)) (hx : transversal X) (v w : Frame R) :
+    2*total X (fun z => hit (line z v)*hit (line z w)) =
+    (l.length-1 : Int)*hit (line v w) := by
+  have key (z : Frame R) : hit (line z v)*hit (line z w) =
+      hit (line v w)*hit (line z v) := by
+    by_cases k : line z v
+    · rw [parallel v z w k,Int.mul_comm]
+    · simp [k,hit]
+  simp only [key,scale]
+  have h := (sizes l nd full odd X hx v).2
+  grind
+variable {M : Type}
+theorem deletion (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (odd : (2:R) ≠ 0) (X : List (Frame R)) (hx : transversal X)
+    (r : List M) (a b : M → Frame R) :
+    let p : Int := l.length
+    let Y : Int := r.length
+    let Z := total r (fun f => hit (line (a f) (b f)))
+    let W := total r (fun f => hit (a f == b f))
+    total r (fun _ => total X (fun _ => 1)) = X.length*Y ∧
+    total r (fun f => total X (fun z => hit (edge (a f) z))) = p*Y ∧
+    2*total r (fun f => total X (fun z => hit (line z (a f)))) = (p-1)*Y ∧
+    total r (fun f => total X (fun z =>
+      hit (edge (a f) z)*hit (edge z (b f)))) = 2*(Y-Z)+p*W ∧
+    total r (fun f => total X (fun z =>
+      hit (edge (a f) z)*hit (line z (b f)))) = Y-Z ∧
+    2*total r (fun f => total X (fun z =>
+      hit (line z (a f))*hit (line z (b f)))) = (p-1)*Z := by
+  dsimp only
+  refine ⟨?_,?_,?_,?_,?_,?_⟩
+  · rw [show total X (fun _ => 1) = X.length by simp [entries]]
+    rw [entries,Int.mul_comm]
+  · simp only [degree l nd full X hx,entries,Int.mul_comm]
+  · rw [← scale]
+    simp only [(sizes l nd full odd X hx _).2,entries]
+    grind
+  · have both (v w : Frame R) : total X (fun z => hit (edge v z)*hit (edge z w)) =
+        (l.length : Int)*hit (v == w)+2+(-2)*hit (line v w) := by
+      rw [measure l nd full X hx v _ (adj_inv w)]
+      change Mixing.walks (nb l) edge w 1 v = _
+      rw [common_count l nd full odd]
+      grind
+    simp only [both,Mixing.affine]
+    grind
+  · have mixed (v w : Frame R) : total X (fun z => hit (edge v z)*hit (line z w)) =
+        1*1-1*hit (line v w) := by
+      rw [measure l nd full X hx v _ (line_inv w),Farey.lines l nd full]
+      grind
+    simp only [mixed,distribute,entries]
+    grind
+  · rw [← scale]
+    simp only [two_lines l nd full odd X hx,scale]
+end Delete
+end
+section
+-- Mobius
+open Sieve
+open scoped Classical
+namespace Mobius
+variable {V A : Type}
+abbrev Part (V : Type) := List (List V)
+def attach (x : V) : Part V → List (Part V)
+  | [] => []
+  | b::r => ((x::b)::r)::(attach x r).map (b::·)
+def partitions : List V → List (Part V)
+  | [] => [[]]
+  | x::s => (partitions s).flatMap fun p => ([x]::p)::attach x p
+def fact : Nat → Int
+  | 0 => 1
+  | n+1 => (n+1 : Nat)*fact n
+def weight (n : Nat) : Int := (-1 : Int)^(n-1)*fact (n-1)
+def mu : Part V → Int
+  | [] => 1
+  | b::q => weight b.length*mu q
+def mono (f : V → A) (b : List V) := ∀ x ∈ b, ∀ y ∈ b, f x=f y
+def respects (f : V → A) (p : Part V) := ∀ b ∈ p, mono f b
+noncomputable def score (f : V → A) (p : Part V) :=
+  if respects f p then mu p else 0
+noncomputable def matchesAt (f : V → A) (x : V) (b : List V) :=
+  total b fun y => hit (decide (f y=f x))
+noncomputable def block (f : V → A) (b : List V) :=
+  if mono f b then weight b.length else 0
+theorem factor (f : V → A) (b : List V) (p : Part V) :
+    score f (b::p) = block f b*score f p := by
+  have e : respects f (b::p) ↔ mono f b ∧ respects f p := by simp [respects]
+  simp only [score,mu,block,e]
+  split <;> split <;> split <;> grind
+theorem singleton (f : V → A) (x : V) (p : Part V) :
+    score f ([x]::p) = score f p := by
+  rw [factor]
+  simp [block,mono,weight,fact]
+theorem insertion (f : V → A) (x : V) (b : List V) (ne : b≠[]) :
+    block f (x::b) = -(matchesAt f x b)*block f b := by
+  have inc : weight (b.length+1) = -(b.length : Int)*weight b.length := by
+    cases b with
+    | nil => contradiction
+    | cons y t =>
+      simp only [List.length_cons,weight,Nat.add_sub_cancel,fact,Int.pow_succ]
+      grind
+  by_cases good : mono f (x::b)
+  · have ok : mono f b := fun u a v c => good u (by simp [a]) v (by simp [c])
+    have eq : matchesAt f x b = b.length := by
+      have aux : b.map (fun y => hit (decide (f y=f x))) = b.map (fun _ => (1:Int)) := by
+        apply List.map_congr_left
+        intro y h
+        simp [hit,good y (by simp [h]) x (by simp)]
+      unfold matchesAt
+      have c := Farey.entries b 1
+      simp only [total,aux] at *
+      grind
+    simp [block,good,ok,eq,inc]
+  · by_cases ok : mono f b
+    · have h (y : V) (m : y ∈ b) : f y ≠ f x := by
+        intro e
+        apply good
+        simp only [mono,List.mem_cons]
+        unfold mono at ok
+        grind
+      have e : matchesAt f x b = 0 := by
+        have aux : b.map (fun y => hit (decide (f y=f x))) = b.map (fun _ => (0:Int)) := by
+          apply List.map_congr_left
+          intro y m
+          simp [hit,h y m]
+        simp only [matchesAt,total,aux]
+        simpa [total] using Farey.entries b 0
+      simp [block,good,e]
+    · simp [block,good,ok]
+theorem flatten (x : V) (p q : Part V) (h : q ∈ attach x p) :
+    q.flatten.Perm (x::p.flatten) ∧
+    ((∀ b ∈ p, b≠[]) → ∀ b ∈ q, b≠[]) := by
+  induction p generalizing q with
+  | nil => simp [attach] at h
+  | cons b p ih =>
+    simp only [attach,List.mem_cons,List.mem_map] at h
+    rcases h with rfl|⟨y,hy,rfl⟩
+    · simp
+    · obtain ⟨e,d⟩ := ih y hy
+      refine ⟨?_,?_⟩
+      · rw [List.flatten_cons,List.flatten_cons]
+        exact (List.Perm.append_left b e).trans List.perm_middle
+      · simp only [List.forall_mem_cons]
+        grind
+theorem canonical (s : List V) (p : Part V) (m : p ∈ partitions s) :
+    p.flatten.Perm s ∧ ∀ b ∈ p, b≠[] := by
+  induction s generalizing p with
+  | nil => simp [partitions] at m; simp [m]
+  | cons x s ih =>
+    rw [partitions,List.mem_flatMap] at m
+    obtain ⟨q,hq,m⟩ := m
+    obtain ⟨e,d⟩ := ih q hq
+    rcases List.mem_cons.mp m with rfl|k
+    · exact ⟨.cons x e,by rw [List.forall_mem_cons];exact ⟨by simp,d⟩⟩
+    · have h := flatten x q p k
+      exact ⟨h.1.trans (.cons _ e),h.2 d⟩
+noncomputable def remove (x : V) (p : Part V) :=
+  p.flatMap fun b => if x ∈ b then (if b.tail=[] then [] else [b.tail]) else [b]
+theorem remove_fresh (x : V) (p : Part V) (k : x ∉ p.flatten) :
+    remove x p=p := by
+  induction p with
+  | nil => rfl
+  | cons b p ih =>
+    simp only [List.flatten_cons,List.mem_append,not_or] at k
+    unfold remove at *
+    simp [k.1,ih k.2]
+theorem parent (x : V) (p q : Part V) (k : x ∉ p.flatten) (d : ∀ b ∈ p, b≠[])
+    (m : q ∈ ([x]::p)::attach x p) : remove x q = p := by
+  rcases List.mem_cons.mp m with rfl|m
+  · have e := remove_fresh _ _ k
+    unfold remove at *
+    simp [e]
+  · induction p generalizing q with
+    | nil => simp [attach] at m
+    | cons b p ih =>
+      simp only [List.flatten_cons,List.mem_append,not_or] at k
+      rw [List.forall_mem_cons] at d
+      simp only [attach,List.mem_cons,List.mem_map] at m
+      rcases m with rfl|⟨y,my,rfl⟩
+      · have e := remove_fresh _ _ k.2
+        unfold remove at *
+        simp [d.1,e]
+      · have e := ih y k.2 d.2 (List.mem_cons_of_mem _ my) my
+        unfold remove at *
+        simp [k.1,e]
+theorem child_nd (x : V) (p : Part V) (k : x ∉ p.flatten) (d : ∀ b ∈ p, b≠[]) :
+    (([x]::p)::attach x p).Nodup := by
+  induction p with
+  | nil => simp [attach]
+  | cons b p ih =>
+    simp only [List.flatten_cons,List.mem_append,not_or] at k
+    rw [List.forall_mem_cons] at d
+    have n := (List.nodup_cons.mp (ih k.2 d.2)).2
+    have nd := Strata.nodup_map (b::·) _ n (by simp)
+    rw [attach,List.nodup_cons,List.nodup_cons]
+    simp only [List.mem_cons,List.cons.injEq,List.mem_map,nd]
+    have u : [x]≠b := by rintro rfl; simp at k
+    have w : x::b≠b := by intro e; have := congrArg List.length e; simp at this
+    grind
+theorem partitions_nd (s : List V) (d : s.Nodup) : (partitions s).Nodup := by
+  induction s with
+  | nil => simp [partitions]
+  | cons x s ih =>
+    rw [List.nodup_cons] at d
+    rw [partitions]
+    have h := ih d.2
+    have ok (p : Part V) (m : p ∈ partitions s) : x ∉ p.flatten ∧ ∀ b ∈ p, b≠[] := by
+      have t := canonical _ _ m
+      exact ⟨fun k => d.1 (t.1.mem_iff.mp k), t.2⟩
+    clear ih
+    generalize partitions s = r at *
+    induction r with
+    | nil => simp
+    | cons p r ihr =>
+      rw [List.nodup_cons] at h
+      rw [List.flatMap_cons,List.nodup_append]
+      have k := ok p (by simp)
+      refine ⟨child_nd x p k.1 k.2,?_,?_⟩
+      · apply ihr h.2
+        intro q m;exact ok q (by simp [m])
+      · intro a m b n eq
+        subst b
+        obtain ⟨q,mq,t⟩ := List.mem_flatMap.mp n
+        have j := ok q (by simp [mq])
+        have e := (parent x p a k.1 k.2 m).symm.trans (parent x q a j.1 j.2 t)
+        exact h.1 (e.symm ▸ mq)
+theorem attached (f : V → A) (x : V) (p : Part V) (d : ∀ b ∈ p, b≠[]) :
+    total (attach x p) (score f) = -(matchesAt f x p.flatten)*score f p := by
+  induction p with
+  | nil => simp [total,attach,matchesAt]
+  | cons b p ih =>
+    rw [List.forall_mem_cons] at d
+    rw [attach]
+    have e : total ((attach x p).map (b::·)) (score f) =
+        block f b*total (attach x p) (score f) := by
+      rw [← scale]
+      simp [total,Function.comp_def,factor]
+    change score f ((x::b)::p) + total _ _ = _
+    rw [e,ih d.2,factor,insertion f x b d.1,factor]
+    simp only [matchesAt,total,List.flatten_cons,List.map_append,List.sum_append]
+    grind
+theorem flat_total {X Y : Type} (l : List X) (g : X → List Y) (f : Y → Int) :
+    total (l.flatMap g) f = total l (fun t => total (g t) f) := by
+  induction l with
+  | nil => rfl
+  | cons a l ih =>
+    simp only [total,List.flatMap_cons,List.map_append,List.sum_append,List.map_cons,List.sum_cons] at *
+    rw [ih]
+theorem sum_congr (l r : List Int) (p : l.Perm r) : l.sum=r.sum := by
+  induction p with
+  | nil => rfl
+  | cons _ _ ih => simp [ih]
+  | swap => simp only [List.sum_cons];grind
+  | trans _ _ ih jh => exact ih.trans jh
+theorem recurrence (f : V → A) (x : V) (s : List V) :
+    total (partitions (x::s)) (score f) =
+    (1-matchesAt f x s)*total (partitions s) (score f) := by
+  rw [partitions,flat_total,← scale]
+  unfold total
+  congr 1
+  apply List.map_congr_left
+  intro p hp
+  have h := canonical s p hp
+  have e : matchesAt f x p.flatten = matchesAt f x s :=
+    sum_congr _ _ (h.1.map _)
+  change score f ([x]::p) + total (attach x p) _ = _
+  rw [singleton,attached f x p h.2,e]
+  grind
+theorem inversion (f : V → A) (s : List V) :
+    total (partitions s) (score f) = hit (decide (s.map f).Nodup) := by
+  induction s with
+  | nil => simp [partitions,total,score,respects,mu,hit]
+  | cons x s ih =>
+    rw [recurrence,ih,List.map_cons]
+    by_cases d : (s.map f).Nodup
+    · have eq : matchesAt f x s = hit (decide (f x ∈ s.map f)) := by
+        have sub (t : List A) (k : t.Nodup) :
+            total t (fun y => hit (decide (y = f x))) = hit (decide (f x ∈ t)) := by
+          induction t with
+          | nil => simp [total,hit]
+          | cons y t ih =>
+            rw [List.nodup_cons] at k
+            change hit (decide (y=f x)) + total t _ = _
+            rw [ih k.2]
+            by_cases e : y=f x
+            · subst y; simp [hit,k.1]
+            · simp [hit,e,Ne.symm e]
+        simpa [total,Function.comp_def,matchesAt] using sub (s.map f) d
+      rw [eq]
+      by_cases e : f x ∈ s.map f <;> simp [hit,d,e]
+    · simp [hit,d]
+theorem by_partition (s : List V) (maps : List (V → A)) :
+    total maps (fun f => hit (decide (s.map f).Nodup)) =
+    total (partitions s) (fun p =>
+      mu p * total maps (fun f => hit (decide (respects f p)))) := by
+  have e (f : V → A) (p : Part V) :
+      score f p = mu p*hit (decide (respects f p)) := by
+    by_cases h : respects f p <;> simp [score,hit,h]
+  simp only [← inversion,← scale,← e]
+  exact swap _ _ _
+def relation (p : Part V) (x y : V) := ∃ b ∈ p, x ∈ b ∧ y ∈ b
+theorem quotient_maps (p : Part V) (f : V → A) :
+    respects f p ↔ ∃ g : Quot (relation p) → A,
+       (∀ x, g (Quot.mk (relation p) x) = f x) ∧
+       ∀ h : Quot (relation p) → A, (∀ x, h (Quot.mk (relation p) x) = f x) → h=g := by
+  constructor
+  · intro k
+    have good : ∀ a b, relation p a b → f a=f b := by
+      rintro x y ⟨b,h,s,t⟩
+      exact k b h x s y t
+    refine ⟨Quot.lift f good,fun _ => rfl,?_⟩
+    intro h hh
+    funext u
+    induction u using Quot.ind with
+    | _ x => exact hh x
+  · rintro ⟨g,h,_⟩ b m x i y j
+    rw [← h x,← h y]
+    exact congrArg g (Quot.sound ⟨b,m,i,j⟩)
+open Lean.Grind Farey Cuts
+variable {R : Type} [Field R]
+theorem common_parallel (v w z : Frame R) (h : edge v z) (g : edge z w)
+    (d : line v w) : same v.x w.x := by
+  simp only [edge,line,decide_eq_true_eq] at h g d
+  obtain ⟨s,a⟩ := (frame_complete v z).mp h
+  have b := (signed_edge _ _ _ a).mpr g
+  rw [linear,d,show s*0=0 by grind,show cross v.u w.x+0=cross v.u w.x by grind] at b
+  exact (identify _ _ _ v.det d).mp b
+theorem three_common (v w x y z : Frame R) (vx : edge v x) (vy : edge v y) (vz : edge v z)
+    (xw : edge x w) (yw : edge y w) (zw : edge z w) (ne : ¬same v.x w.x) :
+    same x.x y.x ∨ same x.x z.x ∨ same y.x z.x := by
+  have nz : cross v.x w.x ≠ 0 := by
+    intro eq
+    exact ne (common_parallel v w x vx xw (by simp [line,eq]))
+  have inv := Field.mul_inv_cancel nz
+  simp only [edge,decide_eq_true_eq] at vx vy vz xw yw zw
+  obtain ⟨r,hr⟩ := (frame_complete v x).mp vx
+  obtain ⟨s,hs⟩ := (frame_complete v y).mp vy
+  obtain ⟨t,ht⟩ := (frame_complete v z).mp vz
+  have a := (signed_edge _ _ _ hr).mpr xw
+  have b := (signed_edge _ _ _ hs).mpr yw
+  have c := (signed_edge _ _ _ ht).mpr zw
+  simp only [linear,sign] at a b c
+  have eq : r=s ∨ r=t ∨ s=t := by grind
+  rcases eq with e|e|e
+  · subst r;exact Or.inl ((Delete.same_iff _ _ _ hr).mp hs)
+  · subst r;exact Or.inr (Or.inl ((Delete.same_iff _ _ _ hr).mp ht))
+  · subst s;exact Or.inr (Or.inr ((Delete.same_iff _ _ _ hs).mp ht))
+end Mobius
+end
+section
+-- Arcs
+open Cuts Lean.Grind Frieze Diagonals Sieve
+open scoped Classical
+namespace Arcs
+variable {R : Type} [CommRing R]
+def reflect (P : Mat R) : Mat R := ⟨P.a,-P.c,-P.b,P.d⟩
+theorem backward (w : List R) : M w.reverse = reflect (M w) := by
+  induction w with
+  | nil => simp only [List.reverse_nil,M,reflect,scalar,Mat.mk.injEq];grind
+  | cons a w ih =>
+    rw [List.reverse_cons,concat,one,ih,M]
+    simp only [reflect,step,mul,Mat.mk.injEq];grind
+theorem back (w : List R) : solution w.reverse ↔ solution w := by
+  unfold solution
+  rw [backward]
+  simp only [reflect,scalar,Mat.mk.injEq]
+  cases M w
+  simp only [Mat.mk.injEq];grind
+theorem rotate (l r : List R) (h : solution (l++r)) : solution (r++l) := by
+  obtain ⟨s,d,e⟩ := h
+  rw [concat] at e
+  refine ⟨s,d,?_⟩
+  rw [concat]
+  have a := det l
+  have t : mul (M l) (mul (M r) (M l)) = mul (scalar s) (M l) := by
+    rw [e]
+    simp only [mul,scalar,Mat.mk.injEq];grind
+  rw [←assoc] at t
+  generalize mul (M l) (M r) = D at *
+  cases D
+  simp only [mul,scalar,Mat.mk.injEq] at t ⊢
+  grind
+theorem complement (u b : List R) (x y : R) (h : solution ((x::(b++[y]))++u))
+    (hu : sign (K u)) : sign (K b) := by
+  obtain ⟨s,d,e⟩ := h
+  rw [concat] at e
+  have a := det u
+  have k : (M (x::(b++[y]))).d = s*(M u).a := by
+    simp only [mul,scalar,Mat.mk.injEq] at e
+    grind
+  rw [M,concat,one] at k
+  simp only [sign,K,mul,step] at k d hu ⊢
+  grind
+def inner (w : List R) :=
+  ∃ a u b : List R, w=a++u++b ∧ 1≤a.length ∧ 1≤b.length ∧
+      3≤a.length+b.length ∧ 1≤u.length ∧ sign (K u)
+theorem across (l v r : List R) (h : solution (l++v++r))
+    (hv : 3≤v.length) (hu : 1≤(r++l).length) (k : sign (K (r++l))) :
+    inner (l++v++r) := by
+  have hs : solution (v++(r++l)) := by
+    rw [List.append_assoc] at h
+    simpa [List.append_assoc] using rotate l (v++r) h
+  cases v with
+  | nil => simp at hv
+  | cons x v =>
+    obtain ⟨b,y,he⟩ : ∃ b y, v=b++[y] := by
+      have t := List.reverse_reverse v
+      generalize v.reverse = z at t
+      cases z with
+      | nil => simp at t;subst v;simp at hv
+      | cons y z => exact ⟨z.reverse,y,by simpa using t.symm⟩
+    subst v
+    refine ⟨l++[x],b,y::r,by simp,?_,?_,?_,?_,complement _ _ _ _ hs k⟩ <;>
+      simp only [List.length_append,List.length_cons,List.length_nil] at * <;> omega
+theorem suffix (l r v u : List R) (h : solution (l++r))
+    (eq : r++l=v++u) (hv : 3≤v.length) (hu : 1≤u.length) (k : sign (K u)) :
+    inner (l++r) := by
+  rcases List.append_eq_append_iff.mp eq with ⟨a,rfl,rfl⟩|⟨b,rfl,rfl⟩
+  · by_cases e : a=[]
+    · subst a
+      simpa using across u r [] (by simpa using h) (by simpa using hv)
+        (by simpa using hu) (by simpa using k)
+    by_cases f : r=[]
+    · subst r
+      simpa using across [] a u (by simpa using h) (by simpa using hv)
+        (by simpa using hu) (by simpa using k)
+    exact ⟨a,u,r,rfl,List.length_pos_iff.mpr e,List.length_pos_iff.mpr f,
+      by simpa [Nat.add_comm] using hv,hu,k⟩
+  · rw [←List.append_assoc] at h ⊢
+    exact across _ _ _ h hv hu k
+theorem undo (w : List R) (h : inner w.reverse) : inner w := by
+  obtain ⟨a,u,b,e,x,y,z,t,k⟩ := h
+  refine ⟨b.reverse,u.reverse,a.reverse,?_,?_,?_,?_,?_,?_⟩
+  · simpa using congrArg List.reverse e
+  · simpa using y
+  · simpa using x
+  · simpa [Nat.add_comm] using z
+  · simpa using t
+  · simpa [K,backward,reflect] using k
+theorem forward (w : List R) (hw : solution w) (k r : Nat) (h : cut w false k r) :
+    inner w := by
+  obtain ⟨a,b,e⟩ := h
+  have len := turn_length w false k
+  have eq : turn w false k = w.drop k ++ w.take k := by simp [turn]
+  have ans := suffix (w.take k) (w.drop k) ((turn w false k).take (w.length-r))
+    ((turn w false k).drop (w.length-r)) (by simpa using hw)
+    (by rw [List.take_append_drop,eq])
+    (by rw [List.length_take,len];omega) (by rw [List.length_drop,len];omega) e
+  simpa using ans
+theorem internal (w : List R) (hw : solution w) : reducible w ↔ inner w := by
+  rw [split_iff]
+  constructor
+  · rintro ⟨d,k,r,h⟩
+    cases d with
+    | false => exact forward _ hw _ _ h
+    | true =>
+      apply undo
+      apply forward _ ((back w).mpr hw) k r
+      simpa [cut,turn] using h
+  · rintro ⟨a,u,b,rfl,x,y,z,t,k⟩
+    refine ⟨false,(a++u).length,u.length,t,by simp;omega,?_⟩
+    rw [show turn (a++u++b) false (a++u).length = b++(a++u) by
+      simp only [turn,Bool.false_eq_true,ite_false,List.drop_left,List.take_left]]
+    rw [← List.append_assoc,show (a++u++b).length-u.length = (b++a).length by
+      simp only [List.length_append]; omega,List.drop_left]
+    exact k
+def middle (w : List R) (d : Nat × Nat) := (w.drop (d.1+1)).take (d.2-d.1-1)
+noncomputable def flag (w : List R) (d : Nat × Nat) := decide (sign (K (middle w d)))
+theorem canonical (w : List R) (hw : solution w) :
+    (testList w.length).any (flag w) = true ↔ reducible w := by
+  rw [List.any_eq_true,internal _ hw]
+  constructor
+  · rintro ⟨⟨i,j⟩,m,e⟩
+    rw [exact_tests] at m
+    unfold diagonal at m
+    let r := w.drop (i+1)
+    let n := j-i-1
+    refine ⟨w.take (i+1),r.take n,r.drop n,?_,?_,?_,?_,?_,?_⟩
+    · rw [List.append_assoc,List.take_append_drop]
+      exact (List.take_append_drop _ _).symm
+    · rw [List.length_take];omega
+    · simp only [r,n,List.length_drop];omega
+    · simp only [r,n,List.length_drop,List.length_take];omega
+    · simp only [r,n,List.length_drop,List.length_take];omega
+    · exact _root_.of_decide_eq_true e
+  · rintro ⟨a,u,b,rfl,x,y,z,t,k⟩
+    refine ⟨(a.length-1,a.length+u.length),?_,?_⟩
+    · rw [exact_tests]
+      simp only [diagonal,List.length_append];omega
+    · simp only [flag,decide_eq_true_eq,middle,List.append_assoc,
+        show a.length-1+1=a.length by omega,
+        show a.length+u.length-(a.length-1)-1=u.length by omega,List.drop_left,List.take_left]
+      exact k
+open Strata
+open scoped Fin.IntCast
+variable {p : Nat} [NeZero p]
+theorem cut_red (m : Nat) [NeZero m] (w : List Int) (d : Nat × Nat) :
+    middle (red m w) d = red m (middle w d) := by
+  simp [middle,red,List.map_drop,List.map_take]
+theorem common_flag (odd : p%2=1) (w : List (Fin (2*p))) (d : Nat × Nat) :
+    flag w d = (flag (splitWord p w).1 d && flag (splitWord p w).2 d) := by
+  have eq (u : List Int) :
+      flag (red (2*p) u) d = (flag (red 2 u) d && flag (red p u) d) := by
+    apply Bool.eq_iff_iff.mpr
+    simp only [flag,Bool.and_eq_true,decide_eq_true_eq,cut_red,K,cast_matrix,liftMat,crt_sign odd]
+  simpa only [splitWord,lift_red] using eq (integral w)
+theorem whole_flag (odd : p%2=1) (n : Nat) (hn : 5≤n)
+    (w : List (Fin (2*p))) (hw : w ∈ solutions (2*p) n) :
+    hit (oc p w) =
+      obstruct (testList n) (flag (splitWord p w).1) (flag (splitWord p w).2) := by
+  obtain ⟨len,s⟩ := (sol_mem _ _ _).mp hw
+  have h := (crt_solution odd (integral w)).mp (by rw [lift_red]; exact s)
+  have a : solution (splitWord p w).2 := h.2
+  have L : (splitWord p w).2.length=n := by simp [splitWord,integral,red,len]
+  have b : rr (splitWord p w).1 = true := by
+    apply _root_.decide_eq_true
+    apply binary_reduces
+    simpa [splitWord,red,integral,len] using hn
+  have eq {m : Nat} [NeZero m] (v : List (Fin m)) (sv : solution v) (e : v.length=n) :
+      (testList n).any (flag v) = rr v := by
+    apply Bool.eq_iff_iff.mpr
+    simpa only [rr,decide_eq_true_eq,e] using canonical v sv
+  unfold oc obstruct
+  rw [b,Bool.true_and,eq _ a L,← funext (common_flag odd w),eq _ s len]
+end Arcs
+end
+section
+-- Labelled
+open Cuts Sieve Arcs Diagonals Strata
+open scoped Classical
+namespace Labelled
+variable {p : Nat} [NeZero p]
+theorem mass {X : Type} (s : List X) (f : X → Bool) :
+    ((s.filter f).length : Int) = total s (fun x => hit (f x)) := by
+  induction s with
+  | nil => rfl
+  | cons a s ih =>
+    rw [List.filter_cons]
+    change _ = hit (f a) + total s _
+    rw [← ih]
+    cases f a <;> simp [hit] <;> omega
+theorem eq_total {X : Type} (s : List X) (f g : X → Int)
+    (e : ∀ x ∈ s, f x = g x) : total s f = total s g := by
+  unfold total
+  rw [List.map_congr_left e]
+noncomputable def allow (p : Nat) [NeZero p] (n : Nat) (s : List (Nat × Nat)) :=
+  total (solutions p n) (fun w => hit (s.all (flag w)))
+theorem ordinary (n : Nat) (m : Nat) [NeZero m] :
+    (((solutions m n).filter rr).length : Int) =
+      total (subsets (testList n)) (fun s =>
+        (if s=[] then 0 else -alt s)*allow m n s) := by
+  have tail (d : List (Nat × Nat)) (hd : d.Nodup) (f : Nat × Nat → Bool) :
+      total (subsets d) (fun s => (if s=[] then 0 else -alt s)*hit (s.all f)) =
+        hit (d.any f) := by
+    let l := subsets d
+    have single : total l (fun s => hit (decide (s=[]))) = 1 := by
+      have m : ([] : List (Nat × Nat)) ∈ l := (subset_spec _ _).mpr (by simp)
+      have e : (l.filter (fun s => decide (s=[]))) = [[]] := by
+        have nd := (subsets_nd d hd).filter (fun s => decide (s=[]))
+        have h := (List.perm_ext_iff_of_nodup nd (show ([[]] : List (List (Nat × Nat))).Nodup by simp)).mpr
+          (by intro s; simp;grind)
+        simpa using h
+      rw [← mass,e];rfl
+    have key (s : List (Nat × Nat)) :
+        (if s=[] then 0 else -alt s)*hit (s.all f) =
+          1*hit (decide (s=[]))-1*(alt s*hit (s.all f)) := by
+      by_cases e : s=[] <;> simp [e,alt,hit] <;> grind
+    simp only [key,distribute,incExc]
+    unfold l at single
+    rw [single];grind
+  rw [mass]
+  unfold allow
+  simp only [←scale]
+  rw [swap]
+  apply eq_total
+  intro w hw
+  obtain ⟨e,h⟩ := (sol_mem _ _ _).mp hw
+  have he := canonical w h
+  rw [e] at he
+  rw [tail _ (no_repetition n)]
+  congr 1
+  apply Bool.eq_iff_iff.mpr
+  simpa [rr] using he.symm
+theorem product (odd : p%2=1) (n : Nat) (hn : 5≤n) :
+    (((solutions (2*p) n).filter (oc p)).length : Int) =
+      total (solutions 2 n) (fun u => total (solutions p n) (fun v =>
+        obstruct (testList n) (flag u) (flag v))) := by
+  let f := fun z : List (Fin 2) × List (Fin p) => obstruct (testList n) (flag z.1) (flag z.2)
+  rw [mass]
+  have h := Mobius.sum_congr _ _ ((crt_perm odd n).map f)
+  change total _ _ = total _ _ at h
+  have e : total (solutions (2*p) n) (fun w => hit (oc p w)) =
+      total ((solutions (2*p) n).map (splitWord p)) f := by
+    simp only [total,List.map_map]
+    congr 1
+    exact List.map_congr_left (whole_flag odd n hn)
+  rw [e,h,cart,Mobius.flat_total]
+  simp [total,Function.comp_def,f]
+theorem obstruction (odd : p%2=1) (n : Nat) (hn : 5≤n) :
+    (((solutions (2*p) n).filter (oc p)).length : Int) =
+      total (subsets (testList n)) (fun s =>
+        -alt s*((solutions 2 n).length-allow 2 n s)*allow p n s) := by
+  have h := weighted (testList n) ((solutions 2 n).map flag) ((solutions p n).map flag)
+  have e {m : Nat} [NeZero m] (s : List (Nat × Nat)) :
+      total ((solutions m n).map flag) (fun a => hit (s.all a)) = allow m n s := by
+    simp [allow,total,Function.comp_def]
+  have b (s : List (Nat × Nat)) :
+      total ((solutions 2 n).map flag) (fun a => hit (s.all a)-1) =
+        allow 2 n s-(solutions 2 n).length := by
+    have g := distribute ((solutions 2 n).map flag) 1 1 (fun a => hit (s.all a)) (fun _ => 1)
+    rw [e,Farey.entries,List.length_map] at g
+    simpa using g
+  rw [product odd n hn]
+  simp only [e,b] at h
+  have k : total (solutions 2 n) (fun u => total (solutions p n) (fun v =>
+        obstruct (testList n) (flag u) (flag v))) =
+      total ((solutions 2 n).map flag) (fun a => total ((solutions p n).map flag)
+        (fun b => obstruct (testList n) a b)) := by
+    simp [total,Function.comp_def]
+  rw [k,h]
+  apply eq_total
+  intro s _
+  grind
+end Labelled
+end
+section
+-- Totals
+open Lean.Grind Cuts Sieve Farey
+open scoped Classical
+namespace Totals
+variable {R : Type} [Field R]
+def mat (v : Frame R) : Mat R := ⟨v.x.1,v.x.2,-v.u.1,-v.u.2⟩
+
+theorem ok (v : Frame R) : oriented (mat v) := by
+  have h := v.det
+  simp only [oriented,bot,top,cross,mat] at *
+  grind
+
+theorem step_mat (v : Frame R) (x : R) :
+    mat (stepV v x) = nextFrame (mat v) x := by
+  simp only [mat,stepV,Cuts.flip,nextFrame,mul,step,Mat.mk.injEq]
+  grind
+
+def alphabet (l : List R) : Nat → List (List R)
+  | 0 => [[]]
+  | n+1 => l.flatMap (fun x => (alphabet l n).map (x :: ·))
+
+omit [Field R] in
+theorem expand (l : List R) (n : Nat) (f : List R → Int) :
+    total (alphabet l (n+1)) f =
+    total l (fun t => total (alphabet l n) (fun w => f (t::w))) := by
+  rw [alphabet]
+  generalize alphabet l n = r
+  induction l with
+  | nil => rfl
+  | cons x l ih =>
+    simp only [List.flatMap_cons,total,List.map_append,List.map_map,
+      List.map_cons,List.sum_append,List.sum_cons,Function.comp_def] at *
+    rw [ih]
+
+noncomputable def paths (l : List R) (v : Frame R) (P : Mat R) (n : Nat) :=
+  total (alphabet l n) (fun w => hit (decide (agrees (mul (M w) (mat v)) P)))
+
+theorem paths_succ (l : List R) (v : Frame R) (P : Mat R) (n : Nat) :
+    paths l v P (n+1) = total l (fun t => paths l (stepV v t) P n) := by
+  unfold paths
+  rw [expand]
+  simp only [M,assoc,step_mat,nextFrame]
+
+theorem paths_zero (l : List R) (v : Frame R) (P : Mat R) :
+    paths l v P 0 = hit (decide (agrees (mat v) P)) := by
+  have h : mul (M ([] : List R)) (mat v) = mat v := by
+    simp only [mat,M,scalar,mul,Mat.mk.injEq]; grind
+  simp only [paths,total,alphabet,List.map_cons,List.map_nil,List.sum_cons,
+    List.sum_nil,h,Int.add_zero]
+
+theorem last_step (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (v : Frame R) (P : Mat R) (hp : oriented P) :
+    paths l v P 1 = hit (decide (same v.x (bot P))) := by
+  rw [paths_succ]
+  simp only [paths_zero,step_mat,agrees,next_bot,show top (mat v) = v.x from rfl]
+  by_cases h : same v.x (bot P)
+  · have a := (signed_edge v.x _ (top P) h).mpr (Or.inl hp)
+    obtain ⟨y,hy⟩ := lift_one (mat v) (ok v) _ a
+    rw [show hit (decide (same v.x (bot P))) = 1 from by simp [h,hit]]
+    simp only [h,and_true]
+    refine Farey.one l nd full (fun t => same (top (nextFrame (mat v) t)) (top P)) y ?_
+    intro t
+    exact ⟨fun k => unique_step _ (ok v) _ _ _ k hy,fun e => e.symm ▸ hy⟩
+  · simp [h,hit,Farey.entries]
+
+theorem words_walks (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (v w : Frame R) (P : Mat R) (hp : oriented P) (hw : w.x = bot P) (k : Nat) :
+    paths l v P (k+2) = Mixing.walks (nb l) edge w k v := by
+  induction k generalizing v with
+  | zero =>
+    rw [paths_succ]
+    simp only [last_step l nd full _ P hp,← hw]
+    simp only [Mixing.walks]
+    rw [← Farey.single l nd full v w,Farey.mapped]
+    rfl
+  | succ k ih =>
+    simp only [paths_succ l _ P (k+2),Mixing.walks,Farey.mapped,ih]
+
+noncomputable def count (l : List R) (n : Nat) :=
+  total (alphabet l n) (fun w => hit (decide (solution w)))
+
+theorem anchored (l : List R) (n : Nat) (v : Frame R) :
+    count l n = paths l v (mat v) n := by
+  unfold count paths
+  congr 1
+  funext w
+  simp only [twist_iff _ _ (ok v) (run_ok _ (ok v) _),path_twist w _ _ (ok v),solution,hit,decide_eq_true_eq]
+  split <;> rename_i h
+  · simpa using _root_.of_decide_eq_true h
+  · simpa using fun a => h (_root_.decide_eq_true a)
+
+theorem odd_counts (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l)
+    (odd : (2:R) ≠ 0) :
+    let p : Int := l.length
+    count l 3 = 2 ∧ count l 4 = 3*p-2 ∧ count l 5 = 2*p^2+2 ∧
+    count l 6 = 2*p^3+p^2-2 ∧ count l 7 = 2*p^4+2*p^2+2 := by
+  let v : Frame R := ⟨(1,0),(0,1),by simp only [cross]; grind⟩
+  let w : Frame R := ⟨bot (mat v),top (mat v),ok v⟩
+  have he : sign (cross v.x w.x) := by
+    apply Or.inr
+    simp only [v,w,bot,mat,cross]; grind
+  have key (k : Nat) : count l (k+2) = Mixing.walks (nb l) edge w k v :=
+    (anchored _ _ v).trans (words_walks l nd full v w _ (ok v) rfl k)
+  rw [key 1,key 2,key 3,key 4,key 5]
+  exact edge_totals l nd full odd v w he
+
+end Totals
+end
+section
+-- Distance
+open Lean.Grind Cuts Farey Sieve Mixing
+open scoped Classical
+namespace Distance
+variable {X : Type}
+theorem add (l : List X) (f g : X → Int) :
+    total l (fun x => f x+g x) = total l f+total l g := by
+  induction l <;> simp only [total,List.map_nil,List.sum_nil,List.map_cons,List.sum_cons] at * <;> grind
+theorem const (l : List X) (a : Int) : total l (fun _ => a) = a*(l.length:Int) := by
+  induction l <;> simp only [total,List.map_nil,List.sum_nil,List.map_cons,List.sum_cons,
+    List.length_cons,List.length_nil,Int.natCast_succ,Int.natCast_zero] at * <;> grind
+variable [BEq X]
+theorem forms {N : X → List X} {e d : X → X → Bool} {p : Int} (h : Laws N e d p) (k : Nat) :
+    ∃ a b c r : Int, ∀ x y, Mixing.walks N e y k x =
+      a*hit (x==y)+b*hit (e x y)+c*hit (d x y)+r := by
+  induction k with
+  | zero => exact ⟨0,1,0,0,fun x y => by simp [Mixing.walks]⟩
+  | succ k ih =>
+    obtain ⟨a,b,c,r,q⟩ := ih
+    refine ⟨b*p,a,-(2*b+c),2*b+c+r*p,?_⟩
+    intro x y
+    have u : total (N x) (fun z => hit (e z y))=p*hit (x==y)+2*(1-hit (d x y)) := h.common x y
+    rw [Mixing.walks,show Mixing.walks N e y k = _ from funext fun z => q z y]
+    dsimp only
+    rw [add,add,add,scale,scale,scale,const,h.degree,h.single,h.lines,u]
+    grind
+variable {R : Type} [Field R] (l : List R) (nd : l.Nodup) (full : ∀ x, x ∈ l) (odd : (2:R)≠0)
+include nd full odd
+theorem invariant (x y x' y' : Frame R) (k : Nat)
+    (i : (x==y)=(x'==y')) (a : edge x y=edge x' y') (b : line x y=line x' y') :
+    Mixing.walks (nb l) edge y k x=Mixing.walks (nb l) edge y' k x' := by
+  obtain ⟨_,_,_,_,q⟩ := forms (laws l nd full odd) k
+  rw [q,q,i,a,b]
+omit nd full odd in
+theorem adjacent (x y : Frame R) (a : sign (cross x.x y.x)) :
+    (x==y)=false ∧ edge x y=true ∧ line x y=false := by
+  have b : ¬same x.x y.x := by
+    simp only [sign,same,cross,Prod.ext_iff,Cuts.flip] at *
+    grind
+  have c : cross x.x y.x ≠ 0 := by unfold sign at a; grind
+  change decide (same x.x y.x)=false ∧ _
+  simp [b,edge,line,a,c]
+def prev (v : Frame R) : Frame R :=
+  ⟨Cuts.flip v.u,v.x,by have h:=v.det; simp only [Cuts.flip,cross] at *; grind⟩
+theorem at_edge (x y : Frame R) (k : Nat) (a : sign (cross x.x y.x)) :
+    Mixing.walks (nb l) edge y k x=Totals.count l (k+2) := by
+  rw [Totals.anchored l (k+2) x,Totals.words_walks l nd full x (prev x) _ (Totals.ok x) rfl]
+  have b : sign (cross x.x (prev x).x) := by
+    have h:=x.det
+    simp only [sign,prev,cross,Cuts.flip] at *
+    grind
+  obtain ⟨c,d,e⟩ := adjacent _ _ a
+  obtain ⟨f,g,j⟩ := adjacent _ _ b
+  exact invariant l nd full odd _ _ _ _ k (c.trans f.symm) (d.trans g.symm) (e.trans j.symm)
+theorem same_start (x y v : Frame R) (k : Nat) (eq : same x.x y.x) :
+    Mixing.walks (nb l) edge v k x=Mixing.walks (nb l) edge v k y := by
+  apply invariant l nd full odd
+  · change decide (same x.x v.x) = decide (same y.x v.x)
+    have e : same x.x v.x ↔ same y.x v.x := by
+      simp only [same,Prod.ext_iff,Cuts.flip] at *
+      grind
+    simp [e]
+  · simp [edge,signed_edge _ _ _ eq]
+  · have e : cross x.x v.x=0 ↔ cross y.x v.x=0 := by
+      simp only [same,Prod.ext_iff,Cuts.flip,cross] at *
+      grind
+    simp [line,e]
+end Distance
+end
+section
+-- Splice
+open Lean.Grind Cuts Farey Sieve Totals Distance
+open scoped Classical
+namespace Splice
+variable {R : Type} [Field R]
+def run (x : Frame R) : List R → Frame R
+  | [] => x
+  | t::ts => run (stepV x t) ts
+theorem matrix (x : Frame R) (w : List R) :
+    mat (run x w) = mul (M w) (mat x) := by
+  induction w generalizing x with
+  | nil => simp only [run,M,scalar,mul,mat,Mat.mk.injEq];grind
+  | cons t ts ih => rw [run,ih,step_mat,M,assoc];rfl
+theorem congr_total {A : Type} (l : List A) (f g : A → Int)
+    (e : ∀ a ∈ l, f a=g a) : total l f=total l g :=
+  congrArg List.sum (List.map_congr_left e)
+variable (l : List R)
+omit [Field R] in
+theorem size (k : Nat) (w : List R) (a : w ∈ alphabet l k) : w.length=k := by
+  induction k generalizing w with
+  | zero => simp [alphabet] at a; simp [a]
+  | succ k ih =>
+    rw [alphabet] at a
+    obtain ⟨x,_,b⟩ := List.mem_flatMap.mp a
+    obtain ⟨y,m,rfl⟩ := List.mem_map.mp b
+    simp [ih y m]
+omit [Field R] in
+theorem split_sum (i j : Nat) (f : List R → Int) :
+    total (alphabet l (i+j)) f =
+    total (alphabet l i) (fun a => total (alphabet l j) (fun b => f (a++b))) := by
+  induction i generalizing f with
+  | zero => simp [alphabet,total]
+  | succ i ih =>
+    rw [Nat.succ_add,expand,expand l i]
+    exact congr_total _ _ _ (fun t _ => ih (fun w => f (t::w)))
+noncomputable def weigh (n : Nat) (f : List R → Int) :=
+  total (alphabet l n) (fun w => f w*hit (decide (solution w)))
+theorem split (x : Frame R) (i j : Nat) (f : Frame R → Int) :
+    weigh l (i+j) (fun w => f (run x (w.take i))) =
+    total (alphabet l i) (fun s => f (run x s)*paths l (run x s) (mat x) j) := by
+  rw [weigh,split_sum]
+  apply congr_total
+  intro a m
+  simp only [paths,←scale]
+  apply congr_total
+  intro b _
+  have e := size l _ _ m
+  rw [← e,List.take_left,matrix,←assoc,←concat]
+  simp [twist_iff _ _ (ok x) (run_ok _ (ok x) _),path_twist _ _ _ (ok x),solution,hit,decide_eq_true_eq]
+  split <;> rename_i h
+  · simp [_root_.of_decide_eq_true h]
+  · rw [ite_eq_right (fun a => h (_root_.decide_eq_true a)),Int.mul_zero]
+variable (nd : l.Nodup) (full : ∀ t, t ∈ l)
+include nd full
+theorem ends (x y : Frame R) (k : Nat) :
+    total (alphabet l (k+1)) (fun w => hit (run x w==y)) =
+      Mixing.walks (nb l) edge y k x := by
+  induction k generalizing x with
+  | zero =>
+    rw [expand]
+    change _ = hit (edge x y)
+    rw [←single l nd full,mapped]
+    simp [alphabet,total,run]
+  | succ k ih =>
+    rw [expand]
+    change _ = total (nb l x) (Mixing.walks (nb l) edge y k)
+    rw [mapped]
+    exact congr_total _ _ _ (fun t _ => ih (stepV x t))
+variable (odd : (2:R)≠0)
+include odd
+theorem terminal (u z x : Frame R) (k : Nat) (h : same u.x z.x) :
+    paths l u (mat x) (k+2)=paths l z (mat x) (k+2) := by
+  rw [words_walks l nd full u (prev x) _ (ok x) rfl,
+      words_walks l nd full z (prev x) _ (ok x) rfl]
+  exact same_start l nd full odd _ _ _ _ h
+theorem fixed (x z : Frame R) (a b : Nat) :
+    weigh l (a+1+(b+2)) (fun w => hit (run x (w.take (a+1))==z)) =
+    Mixing.walks (nb l) edge z a x*paths l z (mat x) (b+2) := by
+  rw [split l x (a+1) (b+2) (fun u => hit (u==z)),←ends l nd full,Int.mul_comm,←scale]
+  apply congr_total
+  intro s _
+  by_cases h : same (run x s).x z.x
+  · rw [terminal l nd full odd _ z x b h,Int.mul_comm]
+  · have t : (run x s==z)=false := decide_eq_false h
+    simp [hit,t]
+end Splice
+end
+section
+-- ArcCounts
+open Lean.Grind Cuts Farey Sieve Totals Distance Splice
+open scoped Classical
+namespace ArcCounts
+variable {R : Type} [Field R] (l : List R)
+def shift (w : List R) (i : Nat) := w.drop i ++ w.take i
+theorem rotate (i n : Nat) (hi : i≤n) (f : List R → Int) :
+    weigh l n (fun w => f (shift w i))=weigh l n f := by
+  have e : n=i+(n-i) := by omega
+  unfold weigh
+  rw [e,split_sum,swap,show i+(n-i)=n-i+i by omega,split_sum]
+  apply congr_total
+  intro b _
+  apply congr_total
+  intro a ha
+  have len := size l i a ha
+  have r : solution (a++b) ↔ solution (b++a) := ⟨Arcs.rotate a b,Arcs.rotate b a⟩
+  dsimp only
+  rw [shift,←len,List.drop_left,List.take_left]
+  simp only [hit,decide_eq_true_eq,r]
+noncomputable def chord (x : Frame R) (i a : Nat) (w : List R) :=
+  hit (edge x (run x ((shift w i).take a)))
+noncomputable def back (x : Frame R) (i : Nat) (w : List R) :=
+  hit (run x ((shift w i).take 2)==x)
+variable (nd : l.Nodup) (full : ∀ t, t ∈ l) (odd : (2:R)≠0)
+include nd full odd
+theorem first (x : Frame R) (a b : Nat) :
+    weigh l (a+1+(b+2)) (fun w => hit (edge x (run x (w.take (a+1))))) =
+      count l (a+2)*count l (b+3) := by
+  have expand_edge (y : Frame R) :
+      hit (edge x y)=total (nb l x) (fun z => hit (y==z)) := by
+    rw [← single l nd full x y]
+    apply congr_total
+    intro z _
+    have h : same z.x y.x ↔ same y.x z.x := by
+      simp only [same,Cuts.flip,Prod.ext_iff]
+      grind
+    change hit (decide (same z.x y.x))=hit (decide (same y.x z.x))
+    simp [hit,h]
+  unfold weigh
+  simp only [expand_edge,show ∀ (r : Int) (f : Frame R → Int),total (nb l x) f*r=
+    total (nb l x) (fun z => f z*r) from fun r f => by
+      rw [Int.mul_comm,←scale];exact congr_total _ _ _ (fun _ _ => Int.mul_comm _ _)]
+  rw [swap,anchored l (b+3) x,paths_succ,←scale]
+  rw [mapped]
+  apply congr_total
+  intro t _
+  exact (fixed l nd full odd x (stepV x t) a b).trans (by
+    rw [at_edge l nd full odd x _ _ (Or.inl (Farey.turn x t))])
+theorem diagonal (x : Frame R) (i a b : Nat) (hi : i<a+b) (ha : 2≤a) (hb : 2≤b) :
+    weigh l (a+b) (chord x i a)=count l (a+1)*count l (b+1) := by
+  unfold chord
+  rw [rotate l i _ (by omega) (fun w => hit (edge x (run x (w.take a))))]
+  obtain ⟨a,rfl⟩ : ∃ k, a=k+1 := ⟨a-1,by omega⟩
+  obtain ⟨b,rfl⟩ : ∃ k, b=k+2 := ⟨b-2,by omega⟩
+  exact first l nd full odd x a b
+theorem excursion (x : Frame R) (i n : Nat) (hi : i<n) (hn : 4≤n) :
+    weigh l n (back x i)=(l.length:Int)*count l (n-2) := by
+  unfold back
+  rw [rotate l i n (by omega) (fun w => hit (run x (w.take 2)==x))]
+  obtain ⟨b,rfl⟩ : ∃ k, n=2+(k+2) := ⟨n-4,by omega⟩
+  rw [fixed l nd full odd x x 1 b, (laws l nd full odd).common,
+    show (x==x)=true from _root_.decide_eq_true (show same x.x x.x from Or.inl rfl),
+    show line x x=true by simp [line,cross];grind,
+    show 2+(b+2)-2=b+2 by omega,anchored _ _ x]
+  simp [hit]
+end ArcCounts
+end
+section
+-- Around
+open Lean.Grind Cuts Farey Sieve Totals Distance Splice ArcCounts
+open scoped Classical
+namespace Around
+variable {R : Type} [Field R]
+theorem append (x : Frame R) (u v : List R) :
+    run x (u++v)=run (run x u) v := by
+  induction u generalizing x with
+  | nil => rfl
+  | cons a u ih => exact ih (stepV x a)
+theorem entries (x : Frame R) (w : List R) :
+    cross x.x (run x w).x= -(M w).b ∧ cross (run x w).x x.u=(M w).a := by
+  have a := congrArg top (matrix x w)
+  have h := x.det
+  simp only [top,mat,mul,Prod.mk.injEq,cross] at *
+  grind
+theorem test (x : Frame R) (w : List R) :
+    same (run x w).x x.x ↔ (M w).b=0 ∧ sign (M w).a := by
+  have a := congrArg top (matrix x w)
+  have h := x.det
+  have b := entries x w
+  simp only [same,sign,top,mat,mul,Prod.ext_iff,cross,Cuts.flip] at *
+  grind
+theorem independent (x y : Frame R) (w : List R) :
+    edge x (run x w)=edge y (run y w) ∧
+    (run x w==x)=(run y w==y) := by
+  constructor
+  · simp [edge,(entries x w).1,(entries y w).1]
+  · change decide (same (run x w).x x.x) = decide (same (run y w).x y.x)
+    simp [test]
+def visit (x : Frame R) (w : List R) (i : Nat) := run x ((w++w).take i)
+theorem adjacent (x : Frame R) (w : List R) (i : Nat) (h : i<2*w.length) :
+    sign (cross (visit x w i).x (visit x w (i+1)).x) := by
+  have a : i<(w++w).length := by simp;omega
+  unfold visit
+  rw [List.take_succ_eq_append_getElem a,append]
+  exact Or.inl (Farey.turn _ _)
+theorem period (x : Frame R) (w : List R) (sol : solution w) (i : Nat) (h : i≤w.length) :
+    same (visit x w (w.length+i)).x (visit x w i).x := by
+  unfold visit
+  rw [List.take_append_of_le_length h,List.take_append,List.take_of_length_le (by omega),
+      show w.length+i-w.length=i by omega]
+  have e := congrArg top (matrix x (w++w.take i))
+  have d := congrArg top (matrix x (w.take i))
+  obtain ⟨s,b,c⟩ := sol
+  rw [concat,c] at e
+  simp only [top,same,sign,mat,mul,scalar,Prod.ext_iff,Cuts.flip] at *
+  grind
+theorem advance (x : Frame R) (w : List R) (i a : Nat) (hi : i≤w.length) (ha : a≤w.length) :
+    visit x w (i+a)=run (visit x w i) ((shift w i).take a) := by
+  unfold visit shift
+  rw [List.take_add,append,List.drop_append_of_le_length hi,List.take_append,List.take_append,List.take_append]
+  simp only [List.take_take,List.length_drop]
+  rw [Nat.min_eq_left (show a-(w.length-i)≤i by omega)]
+theorem interpretation (x : Frame R) (w : List R) (i a : Nat) (hi : i<w.length) (ha : a≤w.length) :
+    edge (visit x w i) (visit x w (i+a))=edge x (run x ((shift w i).take a)) ∧
+    (visit x w (i+a)==visit x w i)=(run x ((shift w i).take a)==x) := by
+  rw [advance x w i a (by omega) ha]
+  exact independent _ _ _
+theorem forces (x : Frame R) (w : List R) (i : Nat) (hi : i<w.length) (h : 4≤w.length)
+    (back : (visit x w (i+3)==visit x w (i+1))=true) :
+    edge (visit x w i) (visit x w (i+3))=true ∧
+    edge (visit x w (i+1)) (visit x w (i+4))=true := by
+  have a : same (visit x w (i+3)).x (visit x w (i+1)).x := _root_.of_decide_eq_true back
+  have b : same (visit x w (i+1)).x (visit x w (i+3)).x := by
+    simp only [same,Cuts.flip,Prod.ext_iff] at *
+    grind
+  exact Farey.forces _ _ _ _ (adjacent x w i (by omega)) (adjacent x w (i+3) (by omega)) b
+end Around
+end
+section
+-- Sizes
+open Lean.Grind Cuts Farey Sieve Totals Distance
+namespace Sizes
+def near (d e : Int) := -e ≤ d ∧ d ≤ e
+def main (n : Nat) : Int := if n=4 then 3 else 2
+def range (p X a T : Int) :=
+  0<X ∧ 0<T ∧ X≤2*T ∧ T≤4*X ∧ near (p*(T-a*X)) (6*X)
+theorem long (p X T : Int) (hp : 3≤p) (hx : 0<X)
+    (lo : 2*(p-2)*(X*p) ≤ (p^2-1)*T)
+    (hi : (p^2-1)*T ≤ 2*(p+2)*(X*p)) : range p X 2 T := by
+  have square : 0≤(p-3)^2 := Int.pow_nonneg (by omega)
+  have d : 0<p^2-1 := by grind
+  have r := Int.mul_le_mul_of_nonneg_right (show 4*(p-2)*p≥p^2-1 by grind) (show X≥0 by omega)
+  have s := Int.mul_le_mul_of_nonneg_right (show 2*(p+2)*p≤4*(p^2-1) by grind) (show X≥0 by omega)
+  have a : X≤2*T := Int.le_of_mul_le_mul_left (by grind) d
+  have b : T≤4*X := Int.le_of_mul_le_mul_left (by grind) d
+  have c := Int.mul_le_mul_of_nonneg_right hp (show X≥0 by omega)
+  refine ⟨hx,by omega,a,b,?_,?_⟩ <;> apply Int.le_of_mul_le_mul_left _ (show 0<p by omega) <;> grind
+variable {R : Type} [Field R] (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R)≠0) (hp : 3≤(l.length:Int))
+include nd full odd hp
+theorem estimate (x : Frame R) (n : Nat) (hn : 3≤n) :
+    range (l.length:Int) ((l.length:Int)^(n-3)) (main n) (count l n) := by
+  have square : 0≤((l.length:Int)-3)^2 := Int.pow_nonneg (by omega)
+  obtain ⟨a,b,c,_⟩ := odd_counts l nd full odd
+  by_cases u : n=3
+  · subst n
+    rw [a]
+    simp only [range,main,near,show 3-3=0 by decide,Int.pow_zero]
+    grind
+  by_cases v : n=4
+  · subst n
+    rw [b]
+    simp only [range,main,near,show 4-3=1 by decide,Int.pow_one]
+    grind
+  by_cases w : n=5
+  · subst n
+    rw [c]
+    simp only [range,main,near,show 5-3=2 by decide]
+    grind
+  obtain ⟨k,rfl⟩ : ∃ k, n=k+6 := ⟨n-6,by omega⟩
+  have t := Farey.mixing l nd full odd hp k x (stepV x 0)
+  dsimp only at t
+  rw [at_edge l nd full odd _ _ _ (Or.inl (Farey.turn x 0)),Int.pow_succ _ (k+3)] at t
+  rw [show k+6-3=k+3 by omega, main,ite_eq_right (by omega)]
+  exact long _ _ _ hp (Int.pow_pos (by omega)) t.1 t.2
+end Sizes
+end
+section
+-- Errors
+open Lean.Grind Cuts Farey Totals Sizes
+namespace Errors
+theorem two {p A B T X Y a b : Int} (hp : 3≤p)
+    (s : Sizes.range p X a A) (t : Sizes.range p Y b B)
+    (u : Sizes.range p (p*(X*Y)) 2 T) (ha : 2≤a) (ka : a≤3) :
+    p*(A*B)≤32*T ∧ ∀ c : Int, 0≤c → c≤3 → a*b=2*c →
+    near (p*(p*(A*B)-c*T)) (120*T) := by
+  obtain ⟨hx,_,_,ax,al,ar⟩ := s
+  obtain ⟨hy,hb,_,byy,bl,br⟩ := t
+  obtain ⟨_,_,dt,_,tl,tr⟩ := u
+  have h1 := Int.mul_le_mul_of_nonneg_right ax (Int.le_of_lt hb)
+  have h2 := Int.mul_le_mul_of_nonneg_left byy (Int.le_of_lt hx)
+  have bd : A*B≤16*(X*Y) := by grind
+  have bd' := Int.mul_le_mul_of_nonneg_left bd (show 0≤p by omega)
+  refine ⟨by grind,?_⟩
+  intro c hc kc e
+  have h3 := Int.mul_le_mul_of_nonneg_right al (Int.le_of_lt hb)
+  have h4 := Int.mul_le_mul_of_nonneg_right ar (Int.le_of_lt hb)
+  have h5 := Int.mul_le_mul_of_nonneg_left bl (Int.mul_nonneg (show 0≤a by omega) (Int.le_of_lt hx))
+  have h6 := Int.mul_le_mul_of_nonneg_left br (Int.mul_nonneg (show 0≤a by omega) (Int.le_of_lt hx))
+  have h7 := Int.mul_le_mul_of_nonneg_right ka (Int.mul_nonneg (Int.le_of_lt hx) (Int.le_of_lt hy))
+  have h8 := congrArg (fun z => z*(X*Y)) e
+  have d : near (p*(A*B-2*c*(X*Y))) (42*(X*Y)) := by
+    have h : p*(A*B-2*c*(X*Y))=p*(A-a*X)*B+a*X*(p*(B-b*Y)) := by
+      rw [←h8]
+      simp only [Int.mul_sub,Int.mul_left_comm,Int.mul_comm] <;> omega
+    rw [h]
+    constructor <;> grind
+  have h9 := Int.mul_le_mul_of_nonneg_left d.1 (show 0≤p by omega)
+  have h10 := Int.mul_le_mul_of_nonneg_left d.2 (show 0≤p by omega)
+  have h11 := Int.mul_le_mul_of_nonneg_left tl hc
+  have h12 := Int.mul_le_mul_of_nonneg_left tr hc
+  have h13 := Int.mul_le_mul_of_nonneg_right kc
+    (Int.mul_nonneg (show 0≤p by omega) (Int.mul_nonneg (Int.le_of_lt hx) (Int.le_of_lt hy)))
+  have h : p*(p*(A*B)-c*T)=p*(p*(A*B-2*c*(X*Y)))-c*(p*(T-2*(p*(X*Y)))) := by
+    simp only [Int.mul_sub,Int.mul_assoc,Int.mul_left_comm,Int.mul_comm] <;> omega
+  rw [h]
+  constructor <;> grind
+theorem one {p A T X : Int} (hp : 3≤p) (s : Sizes.range p X 2 A)
+    (u : Sizes.range p (X*p^2) 2 T) :
+    p*(p*A)≤8*T ∧ near (p*(p*(p*A)-T)) (24*T) := by
+  obtain ⟨_,_,_,a,b,c⟩ := s
+  obtain ⟨_,_,d,_,e,f⟩ := u
+  have h : 0≤p^2 := Int.pow_nonneg (by omega)
+  have h1 := Int.mul_le_mul_of_nonneg_left a h
+  have h2 := Int.mul_le_mul_of_nonneg_left b h
+  have h3 := Int.mul_le_mul_of_nonneg_left c h
+  exact ⟨by grind,by grind,by grind⟩
+def coeff (a b : Nat) : Int := if a=3 ∨ b=3 then 3 else 2
+theorem leading (a b : Nat) (le : 7≤a+b) :
+    0≤coeff a b ∧ coeff a b≤3 ∧ main (a+1)*main (b+1)=2*coeff a b := by
+  unfold main coeff
+  split <;> split <;> split <;> omega
+end Errors
+end
+section
+-- Sample
+open Lean.Grind Cuts Farey Sieve Totals Distance Splice ArcCounts Around
+open scoped Classical
+namespace Sample
+variable {R : Type} [Field R] (l : List R)
+noncomputable def population (n : Nat) := (alphabet l n).filter (fun w => decide (solution w))
+noncomputable def number (n : Nat) (f : List R → Bool) : Int := ((population l n).filter f).length
+noncomputable def E (x : Frame R) (i a : Nat) (w : List R) : Bool :=
+  edge (visit x w i) (visit x w (i+a))
+noncomputable def Y (x : Frame R) (i : Nat) (w : List R) : Bool :=
+  visit x w (i+2)==visit x w i
+omit [Field R] in
+theorem no_repeats (nd : l.Nodup) (n : Nat) : (alphabet l n).Nodup := by
+  induction n with
+  | zero => simp [alphabet]
+  | succ n ih =>
+    have eq : alphabet l (n+1)=(Strata.cart l (alphabet l n)).map (fun e => e.1::e.2) := by
+      rw [alphabet]
+      simp only [Strata.cart,List.map_flatMap,List.map_map,Function.comp_def]
+    rw [eq]
+    apply Strata.nodup_map _ _ (Strata.cart_nd _ _ nd ih)
+    rintro ⟨u,v⟩ _ ⟨x,y⟩ _ h
+    simpa using h
+omit [Field R] in
+theorem complete (full : ∀ t, t ∈ l) (w : List R) : w ∈ alphabet l w.length := by
+  induction w with
+  | nil => simp [alphabet]
+  | cons x w ih =>
+    rw [List.length_cons,alphabet]
+    exact List.mem_flatMap.mpr ⟨x,full x,List.mem_map.mpr ⟨w,ih,rfl⟩⟩
+theorem sample (nd : l.Nodup) (full : ∀ t, t ∈ l) (n : Nat) :
+    (population l n).Nodup ∧ ((population l n).length:Int)=count l n ∧
+    ∀ w, w ∈ population l n ↔ w.length=n ∧ solution w := by
+  unfold population count
+  refine ⟨List.Nodup.sublist List.filter_sublist (no_repeats l nd n),?_,?_⟩
+  · rw [Labelled.mass]
+  intro w
+  simp only [List.mem_filter,decide_eq_true_eq]
+  exact and_congr_left' ⟨size l n w,fun e => e ▸ complete l full w⟩
+theorem measure (n : Nat) (f : List R → Bool) :
+    number l n f=weigh l n (fun w => hit (f w)) := by
+  rw [number,population,List.filter_filter,weigh,Labelled.mass]
+  apply congr_total
+  intro w _
+  unfold hit
+  cases f w <;> simp
+variable (nd : l.Nodup) (full : ∀ t, t ∈ l) (odd : (2:R)≠0)
+include nd full odd
+theorem single (x : Frame R) (i a b : Nat) (hi : i<a+b) (ha : 2≤a) (hb : 2≤b) :
+    number l (a+b) (E x i a)=count l (a+1)*count l (b+1) := by
+  rw [measure,←diagonal l nd full odd x i a b hi ha hb]
+  apply congr_total
+  intro w m
+  have len := size l _ w m
+  simp only [E,chord,(interpretation x w i a (by omega) (by omega)).1]
+theorem returns (x : Frame R) (i n : Nat) (hi : i<n) (hn : 4≤n) :
+    number l n (Y x i)=(l.length:Int)*count l (n-2) := by
+  rw [measure,←excursion l nd full odd x i n hi hn]
+  apply congr_total
+  intro w m
+  have len := size l _ w m
+  simp only [Y,back,(interpretation x w i 2 (by omega) (by omega)).2]
+end Sample
+end
+section
+-- Single
+open Lean.Grind Cuts Farey Sieve Totals Splice Around Sample Sizes Errors
+namespace Single
+variable {R : Type} [Field R] (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R)≠0) (hp : 3≤(l.length:Int))
+include nd full odd hp
+theorem chord_rate (x : Frame R) (i a b : Nat) (hi : i<a+b) (ha : 2≤a) (hb : 2≤b) :
+    let p : Int := l.length
+    let t := count l (a+b)
+    let u := number l (a+b) (E x i a)
+    u=count l (a+1)*count l (b+1) ∧ p*u≤32*t ∧
+      (7≤a+b → near (p*(p*u-coeff a b*t)) (120*t)) := by
+  dsimp only
+  rw [Sample.single l nd full odd x i a b hi ha hb]
+  by_cases four : a+b=4
+  · have ea : a=2 := by omega
+    have eb : b=2 := by omega
+    subst a b
+    have e := odd_counts l nd full odd
+    rw [show 2+1=3 by decide,show 2+2=4 by decide,e.1,e.2.1]
+    exact ⟨rfl,by omega,by omega⟩
+  have s := estimate l nd full odd hp x (a+1) (by omega)
+  have q := estimate l nd full odd hp x (b+1) (by omega)
+  have t := estimate l nd full odd hp x (a+b) (by omega)
+  rw [main,ite_eq_right (by omega),show a+b-3=(a+1-3+(b+1-3))+1 by omega,
+      Int.pow_succ,Int.pow_add,Int.mul_comm _ (l.length:Int)] at t
+  have h := Errors.two hp s q t (by unfold main;split <;> omega) (by unfold main;split <;> omega)
+  refine ⟨rfl,h.1,?_⟩
+  intro n
+  have k := leading a b n
+  exact h.2 _ k.1 k.2.1 k.2.2
+theorem return_rate (x : Frame R) (i n : Nat) (hi : i<n) (hn : 4≤n) :
+    let p : Int := l.length
+    let t := count l n
+    let u := number l n (Y x i)
+    u=p*count l (n-2) ∧ (7≤n → p*u≤8*t ∧ near (p*(p*u-t)) (24*t)) := by
+  dsimp only
+  rw [returns l nd full odd x i n hi hn]
+  refine ⟨rfl,?_⟩
+  intro big
+  have s := estimate l nd full odd hp x (n-2) (by omega)
+  have q := estimate l nd full odd hp x n (by omega)
+  rw [main,ite_eq_right (by omega)] at s
+  rw [main,ite_eq_right (by omega),show n-3=n-2-3+2 by omega,Int.pow_add] at q
+  exact Errors.one hp s q
+omit hp in
+theorem short (x : Frame R) (i : Nat) (hi : i<4) :
+    number l 4 (Y x i)=(l.length:Int) ∧ count l 4=3*(l.length:Int)-2 := by
+  rw [returns l nd full odd x i 4 hi (by decide)]
+  have eq : count l 2=1 := by
+    have a := Distance.at_edge l nd full odd x (stepV x 0) 0 (Or.inl (Farey.turn x 0))
+    rw [← a]
+    simp [Mixing.walks,hit,(Distance.adjacent _ _ (Or.inl (Farey.turn x 0))).2.1]
+  exact ⟨by rw [show 4-2=2 by decide,eq,Int.mul_one],(odd_counts l nd full odd).2.1⟩
+theorem original (x : Frame R) :
+    let p : Int := l.length
+    (∀ n : Nat, 3≤n → (population l n).Nodup ∧ ((population l n).length:Int)=count l n ∧
+      (∀ w, w ∈ population l n ↔ w.length=n ∧ solution w) ∧
+      Sizes.range p (p^(n-3)) (main n) (count l n)) ∧
+    (∀ i a b : Nat, i<a+b → 2≤a → 2≤b →
+      let u := number l (a+b) (E x i a)
+      let t := count l (a+b)
+      u=count l (a+1)*count l (b+1) ∧ p*u≤32*t ∧
+      (7≤a+b → near (p*(p*u-coeff a b*t)) (120*t))) ∧
+    (∀ i n : Nat, i<n → 4≤n →
+      let u := number l n (Y x i)
+      let t := count l n
+      u=p*count l (n-2) ∧ (7≤n → p*u≤8*t ∧ near (p*(p*u-t)) (24*t))) ∧
+    (∀ i : Nat, i<4 → number l 4 (Y x i)=p ∧ count l 4=3*p-2) ∧
+    ∀ w : List R, solution w → 4≤w.length → ∀ i : Nat, i<w.length →
+      same (visit x w (w.length+i)).x (visit x w i).x ∧
+      (Y x (i+1) w=true → E x i 3 w=true ∧ E x (i+1) 3 w=true) := by
+  refine ⟨?_,chord_rate l nd full odd hp x,return_rate l nd full odd hp x,short l nd full odd x,?_⟩
+  · intro n h
+    obtain ⟨a,b,c⟩ := sample l nd full n
+    exact ⟨a,b,c,estimate l nd full odd hp x n h⟩
+  · intro w sw hw i hi
+    exact ⟨period x w sw i (by omega),Around.forces x w i hi hw⟩
+end Single
+end
+section
+-- WalkSample
+open Lean.Grind Cuts Farey Sieve Totals Splice Around Sample Sizes Errors
+namespace WalkSample
+variable {R : Type} [Field R]
+theorem positions (x : Frame R) (w : List R) (z : List (R × R))
+    (f : follows (mat x) w z) (i : Nat) (hi : i<z.length) :
+    same (run x (w.take (i+1))).x z[i] := by
+  induction w generalizing x z i with
+  | nil =>
+    cases z with
+    | nil => simp at hi
+    | cons => contradiction
+  | cons t w ih =>
+    cases z with
+    | nil => simp at hi
+    | cons u z =>
+      rw [follows,←step_mat] at f
+      cases i with
+      | zero => exact f.1
+      | succ i =>
+        rw [List.getElem_cons_succ,List.take_succ_cons,run]
+        exact ih (stepV x t) z f.2 i (by simpa using hi)
+theorem arbitrary (v u : R × R) (e : sign (cross v u)) :
+    ∃ x : Frame R, x.x=u ∧ same (bot (mat x)) v := by
+  rcases e with a|b
+  · refine ⟨⟨u,Cuts.flip v,?_⟩,rfl,Or.inl ?_⟩
+    · simp only [cross,Cuts.flip] at *;grind
+    · simp only [bot,mat,Cuts.flip,Prod.ext_iff];grind
+  · refine ⟨⟨u,v,?_⟩,rfl,Or.inr rfl⟩
+    simp only [cross] at *;grind
+theorem original (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l) (x : Frame R) (n : Nat) :
+    (∀ w ∈ population l n, ∃ z, follows (mat x) w z ∧ closed (mat x) z ∧ z.length=n ∧
+        ∀ t, follows (mat x) w t ↔ Cuts.equiv z t) ∧
+    (∀ z, closed (mat x) z → z.length=n →
+        ∃ w ∈ population l n, follows (mat x) w z ∧
+          (∀ v, follows (mat x) v z → w=v) ∧
+          (∀ i : Nat, ∀ h : i<z.length, same (visit x w (i+1)).x z[i])) ∧
+    (∀ u v : R × R, sign (cross u v) → ∃ y : Frame R, y.x=v ∧ same (bot (mat y)) u) ∧
+    ∀ y : Frame R, ∀ w ∈ population l n, ∀ i a : Nat, i<n → a≤n →
+      E x i a w=E y i a w ∧
+      (visit x w (i+a)==visit x w i)=(visit y w (i+a)==visit y w i) := by
+  have mem := (sample l nd full n).2.2
+  refine ⟨?_,?_,arbitrary,?_⟩
+  · intro w m
+    obtain ⟨h,s⟩ := (mem w).mp m
+    obtain ⟨z,f,c,q,t⟩ := word_walk _ (ok x) w s
+    exact ⟨z,f,c,q.symm.trans h,t⟩
+  · intro z c h
+    obtain ⟨w,f,s,r,u⟩ := closed_lift _ (ok x) z c
+    refine ⟨w,(mem w).mpr ⟨r.trans h,s⟩,f,u,?_⟩
+    intro i hi
+    rw [visit,List.take_append_of_le_length (by omega)]
+    exact positions x w z f i hi
+  · intro y w m i a hi ha
+    have h := ((mem w).mp m).1
+    have d := interpretation x w i a (by omega) (by omega)
+    have b := interpretation y w i a (by omega) (by omega)
+    have t := independent x y ((ArcCounts.shift w i).take a)
+    exact ⟨d.1.trans (t.1.trans b.1.symm),d.2.trans (t.2.trans b.2.symm)⟩
+theorem upper (l : List R) (nd : l.Nodup) (full : ∀ t, t ∈ l)
+    (odd : (2:R)≠0) (hp : 3≤(l.length:Int)) (k : Nat) (x y : Frame R) :
+    0 ≤ Mixing.walks (nb l) edge y (k+2) x ∧
+    Mixing.walks (nb l) edge y (k+2) x ≤ 3*(l.length:Int)^(k+1) := by
+  have g := laws l nd full odd
+  induction k generalizing x with
+  | zero =>
+    rw [Mixing.three g]
+    cases edge x y <;> cases line x y <;> simp [hit,Int.pow_one] <;> omega
+  | succ k ih =>
+    have a := Mixing.bounds (nb l x) (Mixing.walks (nb l) edge y (k+2))
+      0 (3*(l.length:Int)^(k+1)) 1 (fun z => by simpa using ih z)
+    rw [g.degree] at a
+    change 0 ≤ total (nb l x) _ ∧ total (nb l x) _ ≤ _
+    rw [Int.pow_succ]
+    simpa [Int.mul_assoc] using a
+end WalkSample
+end
