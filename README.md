@@ -153,3 +153,13 @@ then evaluates the equations and exclusions over the prime field. The
 cases 3 and 5 use direct reductions. The formula for primes at least 7
 includes the extra term at 7. The project includes the table derivation
 in WordTables and the polynomial root counts in Valuations.
+
+## Canonical graph codes
+
+[Canonical.inventory](canonical/RESULTS.md) checks 667 codes, including
+the 436 initial keys. The first entry is the number of vertices. Read the
+second as a decimal string padded with zeros to the number of unordered
+pairs. For each code the theorem proves minimality over every vertex order
+sorted by ordinary degree and then parallel degree. It proves that the two
+common-neighbour tests at minimum degree at least three leave exactly
+the twelve listed symbols within this inventory.

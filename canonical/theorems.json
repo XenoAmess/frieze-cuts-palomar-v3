@@ -1,0 +1,303 @@
+{
+  "Sorting.exactOrders": {
+    "unit": "canonical",
+    "source": "canonical/Sorting.lean",
+    "line": 41,
+    "Solution": 35,
+    "Challenge": 35
+  },
+  "Sorting.verified": {
+    "unit": "canonical",
+    "source": "canonical/Sorting.lean",
+    "line": 84,
+    "Solution": 76,
+    "Challenge": 45
+  },
+  "Renaming.liftOrder": {
+    "unit": "canonical",
+    "source": "canonical/Renaming.lean",
+    "line": 15,
+    "Solution": 96,
+    "Challenge": 59
+  },
+  "Renaming.degreeOf": {
+    "unit": "canonical",
+    "source": "canonical/Renaming.lean",
+    "line": 31,
+    "Solution": 111,
+    "Challenge": 60
+  },
+  "Renaming.sortedOf": {
+    "unit": "canonical",
+    "source": "canonical/Renaming.lean",
+    "line": 40,
+    "Solution": 119,
+    "Challenge": 61
+  },
+  "Renaming.readOf": {
+    "unit": "canonical",
+    "source": "canonical/Renaming.lean",
+    "line": 46,
+    "Solution": 124,
+    "Challenge": 62
+  },
+  "Renaming.minimumOf": {
+    "unit": "canonical",
+    "source": "canonical/Renaming.lean",
+    "line": 56,
+    "Solution": 133,
+    "Challenge": 63
+  },
+  "Renaming.unique": {
+    "unit": "canonical",
+    "source": "canonical/Renaming.lean",
+    "line": 67,
+    "Solution": 143,
+    "Challenge": 64
+  },
+  "Inventory.okA": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 7,
+    "Solution": 156,
+    "Challenge": 72
+  },
+  "Inventory.okB": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 9,
+    "Solution": 158,
+    "Challenge": 74
+  },
+  "Inventory.okE": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 11,
+    "Solution": 160,
+    "Challenge": 76
+  },
+  "Inventory.okF": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 13,
+    "Solution": 162,
+    "Challenge": 78
+  },
+  "Inventory.okG": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 15,
+    "Solution": 164,
+    "Challenge": 80
+  },
+  "Inventory.okH": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 17,
+    "Solution": 166,
+    "Challenge": 82
+  },
+  "Inventory.okI": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 19,
+    "Solution": 168,
+    "Challenge": 84
+  },
+  "Inventory.okJ": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 21,
+    "Solution": 170,
+    "Challenge": 86
+  },
+  "Inventory.okC": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 23,
+    "Solution": 172,
+    "Challenge": 88
+  },
+  "Inventory.okK": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 25,
+    "Solution": 174,
+    "Challenge": 90
+  },
+  "Inventory.okL": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 27,
+    "Solution": 176,
+    "Challenge": 92
+  },
+  "Inventory.okM": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 29,
+    "Solution": 178,
+    "Challenge": 94
+  },
+  "Inventory.okN": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 31,
+    "Solution": 180,
+    "Challenge": 96
+  },
+  "Inventory.okO": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 33,
+    "Solution": 182,
+    "Challenge": 98
+  },
+  "Inventory.okP": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 35,
+    "Solution": 184,
+    "Challenge": 100
+  },
+  "Inventory.okD": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 37,
+    "Solution": 186,
+    "Challenge": 102
+  },
+  "Inventory.okQ": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 39,
+    "Solution": 188,
+    "Challenge": 104
+  },
+  "Inventory.okR": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 41,
+    "Solution": 190,
+    "Challenge": 106
+  },
+  "Inventory.okS": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 43,
+    "Solution": 192,
+    "Challenge": 108
+  },
+  "Inventory.okT": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 45,
+    "Solution": 194,
+    "Challenge": 110
+  },
+  "Inventory.checked": {
+    "unit": "canonical",
+    "source": "canonical/Inventory.lean",
+    "line": 49,
+    "Solution": 198,
+    "Challenge": 114
+  },
+  "Pruning.criterion": {
+    "unit": "canonical",
+    "source": "canonical/Pruning.lean",
+    "line": 24,
+    "Solution": 221,
+    "Challenge": 136
+  },
+  "Pruning.ordered": {
+    "unit": "canonical",
+    "source": "canonical/Pruning.lean",
+    "line": 35,
+    "Solution": 229,
+    "Challenge": 143
+  },
+  "Pruning.different": {
+    "unit": "canonical",
+    "source": "canonical/Pruning.lean",
+    "line": 52,
+    "Solution": 245,
+    "Challenge": 144
+  },
+  "Pruning.combine_perm": {
+    "unit": "canonical",
+    "source": "canonical/Pruning.lean",
+    "line": 62,
+    "Solution": 253,
+    "Challenge": 151
+  },
+  "Pruning.gather_perm": {
+    "unit": "canonical",
+    "source": "canonical/Pruning.lean",
+    "line": 81,
+    "Solution": 270,
+    "Challenge": 155
+  },
+  "Canonical.indexed": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 12,
+    "Solution": 284,
+    "Challenge": 163
+  },
+  "Canonical.inputs": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 14,
+    "Solution": 285,
+    "Challenge": 164
+  },
+  "Canonical.sizes": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 16,
+    "Solution": 286,
+    "Challenge": 165
+  },
+  "Canonical.distinct": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 18,
+    "Solution": 287,
+    "Challenge": 166
+  },
+  "Canonical.residual": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 20,
+    "Solution": 288,
+    "Challenge": 167
+  },
+  "Canonical.survivors_iff": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 22,
+    "Solution": 289,
+    "Challenge": 168
+  },
+  "Canonical.code": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 25,
+    "Solution": 291,
+    "Challenge": 169
+  },
+  "Canonical.orbit": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 35,
+    "Solution": 299,
+    "Challenge": 174
+  },
+  "Canonical.inventory": {
+    "unit": "canonical",
+    "source": "canonical/Canonical.lean",
+    "line": 42,
+    "Solution": 305,
+    "Challenge": 175
+  }
+}
