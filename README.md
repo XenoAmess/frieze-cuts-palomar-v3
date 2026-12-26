@@ -305,3 +305,12 @@ terms with explicit errors. SparseLaw.original gives the conditional
 limit 1/3 along arbitrary sequences of odd primes and lengths
 with n tending to infinity and n^2/p tending to zero.
 The comparison starts at the original labelled word counts.
+
+## Theorem 1 and the peak
+
+[Regimes.finite and Regimes.distant](peak/RESULTS.md) give the
+limiting obstruction fraction for all scales. PeakLaw.original
+proves attainment for every odd prime and an explicit inverse
+square root error bound starting at p >= 100. PeakLimit.original
+gives the scaled length and conditional fraction for every
+sequence of maximizers.
