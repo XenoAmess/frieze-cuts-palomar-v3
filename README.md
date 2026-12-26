@@ -144,3 +144,12 @@ is zero. Each equation must vanish. In each forbidden group at least one
 entry must be nonzero. A free parameter ranges over the field, and a
 string without a free step uses the singleton input 0. The count identity
 and the pointwise equivalence hold at every odd prime.
+
+## The two heptagon formulas
+
+[SevenWords.original](sevenwords/RESULTS.md) starts from the two labelled
+word counts. It applies the graph table and the thirty branch systems,
+then evaluates the equations and exclusions over the prime field. The
+cases 3 and 5 use direct reductions. The formula for primes at least 7
+includes the extra term at 7. The project includes the table derivation
+in WordTables and the polynomial root counts in Valuations.
