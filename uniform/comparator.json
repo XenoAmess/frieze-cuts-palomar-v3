@@ -1,0 +1,43 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RawMass.complement",
+    "RawMass.difference",
+    "RawMass.product",
+    "RawMass.alphabet",
+    "RawMass.population",
+    "RawMass.selection",
+    "RawMass.limits",
+    "PrimeMass.size",
+    "PrimeMass.point",
+    "PrimeMass.bound",
+    "PrimeMass.reduced",
+    "PrimeMass.obstruction",
+    "UniformLaw.compare",
+    "UniformLaw.full",
+    "UniformLaw.selected",
+    "UniformLaw.intermediate",
+    "UniformLaw.original",
+    "LinearLaw.coefficients",
+    "LinearLaw.quadratic",
+    "LinearLaw.scale",
+    "LinearLaw.original",
+    "FixedLaw.transfer",
+    "FixedLaw.original",
+    "ScaledLaw.line",
+    "ScaledLaw.bounds",
+    "ScaledLaw.approach",
+    "ScaledLaw.means",
+    "SparseLaw.conditional",
+    "SparseLaw.normalize",
+    "SparseLaw.scaled",
+    "SparseLaw.original"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

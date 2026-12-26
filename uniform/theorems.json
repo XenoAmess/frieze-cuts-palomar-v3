@@ -1,0 +1,219 @@
+{
+  "RawMass.complement": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 15,
+    "Solution": 521,
+    "Challenge": 231
+  },
+  "RawMass.difference": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 32,
+    "Solution": 537,
+    "Challenge": 232
+  },
+  "RawMass.product": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 49,
+    "Solution": 553,
+    "Challenge": 235
+  },
+  "RawMass.alphabet": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 54,
+    "Solution": 557,
+    "Challenge": 237
+  },
+  "RawMass.population": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 62,
+    "Solution": 563,
+    "Challenge": 239
+  },
+  "RawMass.selection": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 88,
+    "Solution": 588,
+    "Challenge": 243
+  },
+  "RawMass.limits": {
+    "unit": "uniform",
+    "source": "uniform/RawMass.lean",
+    "line": 93,
+    "Solution": 592,
+    "Challenge": 245
+  },
+  "PrimeMass.size": {
+    "unit": "uniform",
+    "source": "uniform/PrimeMass.lean",
+    "line": 13,
+    "Solution": 614,
+    "Challenge": 258
+  },
+  "PrimeMass.point": {
+    "unit": "uniform",
+    "source": "uniform/PrimeMass.lean",
+    "line": 28,
+    "Solution": 628,
+    "Challenge": 261
+  },
+  "PrimeMass.bound": {
+    "unit": "uniform",
+    "source": "uniform/PrimeMass.lean",
+    "line": 38,
+    "Solution": 637,
+    "Challenge": 265
+  },
+  "PrimeMass.reduced": {
+    "unit": "uniform",
+    "source": "uniform/PrimeMass.lean",
+    "line": 48,
+    "Solution": 646,
+    "Challenge": 268
+  },
+  "PrimeMass.obstruction": {
+    "unit": "uniform",
+    "source": "uniform/PrimeMass.lean",
+    "line": 53,
+    "Solution": 650,
+    "Challenge": 270
+  },
+  "UniformLaw.compare": {
+    "unit": "uniform",
+    "source": "uniform/UniformLaw.lean",
+    "line": 6,
+    "Solution": 665,
+    "Challenge": 279
+  },
+  "UniformLaw.full": {
+    "unit": "uniform",
+    "source": "uniform/UniformLaw.lean",
+    "line": 17,
+    "Solution": 674,
+    "Challenge": 282
+  },
+  "UniformLaw.selected": {
+    "unit": "uniform",
+    "source": "uniform/UniformLaw.lean",
+    "line": 24,
+    "Solution": 680,
+    "Challenge": 284
+  },
+  "UniformLaw.intermediate": {
+    "unit": "uniform",
+    "source": "uniform/UniformLaw.lean",
+    "line": 34,
+    "Solution": 689,
+    "Challenge": 287
+  },
+  "UniformLaw.original": {
+    "unit": "uniform",
+    "source": "uniform/UniformLaw.lean",
+    "line": 43,
+    "Solution": 697,
+    "Challenge": 290
+  },
+  "LinearLaw.coefficients": {
+    "unit": "uniform",
+    "source": "uniform/LinearLaw.lean",
+    "line": 6,
+    "Solution": 717,
+    "Challenge": 301
+  },
+  "LinearLaw.quadratic": {
+    "unit": "uniform",
+    "source": "uniform/LinearLaw.lean",
+    "line": 16,
+    "Solution": 726,
+    "Challenge": 304
+  },
+  "LinearLaw.scale": {
+    "unit": "uniform",
+    "source": "uniform/LinearLaw.lean",
+    "line": 29,
+    "Solution": 738,
+    "Challenge": 306
+  },
+  "LinearLaw.original": {
+    "unit": "uniform",
+    "source": "uniform/LinearLaw.lean",
+    "line": 34,
+    "Solution": 742,
+    "Challenge": 308
+  },
+  "FixedLaw.transfer": {
+    "unit": "uniform",
+    "source": "uniform/FixedLaw.lean",
+    "line": 6,
+    "Solution": 766,
+    "Challenge": 319
+  },
+  "FixedLaw.original": {
+    "unit": "uniform",
+    "source": "uniform/FixedLaw.lean",
+    "line": 27,
+    "Solution": 786,
+    "Challenge": 323
+  },
+  "ScaledLaw.line": {
+    "unit": "uniform",
+    "source": "uniform/ScaledLaw.lean",
+    "line": 7,
+    "Solution": 812,
+    "Challenge": 335
+  },
+  "ScaledLaw.bounds": {
+    "unit": "uniform",
+    "source": "uniform/ScaledLaw.lean",
+    "line": 17,
+    "Solution": 821,
+    "Challenge": 338
+  },
+  "ScaledLaw.approach": {
+    "unit": "uniform",
+    "source": "uniform/ScaledLaw.lean",
+    "line": 30,
+    "Solution": 833,
+    "Challenge": 342
+  },
+  "ScaledLaw.means": {
+    "unit": "uniform",
+    "source": "uniform/ScaledLaw.lean",
+    "line": 37,
+    "Solution": 839,
+    "Challenge": 345
+  },
+  "SparseLaw.conditional": {
+    "unit": "uniform",
+    "source": "uniform/SparseLaw.lean",
+    "line": 7,
+    "Solution": 871,
+    "Challenge": 355
+  },
+  "SparseLaw.normalize": {
+    "unit": "uniform",
+    "source": "uniform/SparseLaw.lean",
+    "line": 12,
+    "Solution": 875,
+    "Challenge": 357
+  },
+  "SparseLaw.scaled": {
+    "unit": "uniform",
+    "source": "uniform/SparseLaw.lean",
+    "line": 25,
+    "Solution": 886,
+    "Challenge": 362
+  },
+  "SparseLaw.original": {
+    "unit": "uniform",
+    "source": "uniform/SparseLaw.lean",
+    "line": 41,
+    "Solution": 901,
+    "Challenge": 367
+  }
+}

@@ -296,3 +296,12 @@ the bound 28 n^3 / 9 on the variance, and the error bound
 28 n^3 / (9 p^2) for substituting the mean into exp(-L/p).
 The input is the list of all binary solution words of length n
 with n at least seven. The parameter p can be any positive real.
+
+## Theorem 2
+
+[UniformLaw.original and FixedLaw.original](uniform/RESULTS.md)
+give the two probability estimates and both fixed-length leading
+terms with explicit errors. SparseLaw.original gives the conditional
+limit 1/3 along arbitrary sequences of odd primes and lengths
+with n tending to infinity and n^2/p tending to zero.
+The comparison starts at the original labelled word counts.
